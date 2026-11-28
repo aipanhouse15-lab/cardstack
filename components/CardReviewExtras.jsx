@@ -2,6 +2,26 @@ import Link from "next/link";
 import details from "@/data/featured-card-details.json";
 
 export function CardCashbackExample({ cardId }) {
+  if (cardId === "axis-privilege") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What ₹2.5 lakh of qualifying spend can unlock</h2>
+        <p>If every purchase qualifies under both sets of terms and earns in complete ₹200 blocks, ₹2.5 lakh can earn 12,500 ordinary points and 10,000 milestone points. That’s <strong>22,500 EDGE Reward Points</strong> before redemption.</p>
+        <p>This reaches the points milestone. The ₹1,770 renewal cost including 18% GST can still apply because the standard fee waiver requires ₹5 lakh in eligible annual spending. Compare actual redemption value and any redemption charge.</p>
+      </section>
+    );
+  }
+
+  if (cardId === "axis-iocl") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What happens after ₹5,000 of eligible fuel</h2>
+        <p>Two qualifying IndianOil fills of ₹2,000 and ₹3,000 in one calendar month can earn <strong>1,000 EDGE Reward Points</strong>, worth ₹200 at Axis’s illustrative ₹0.20 per point before redemption charges. Further fuel spending in that calendar month earns no points.</p>
+        <p>For the same fills in one statement cycle, a 1% surcharge would total ₹50 before GST. If both fills qualify for the waiver, that would use the whole ₹50 waiver allowance. Check your statement for the actual surcharge.</p>
+      </section>
+    );
+  }
+
   if (cardId === "au-zenith") {
     return (
       <section id="cashback-example" className="side-box">

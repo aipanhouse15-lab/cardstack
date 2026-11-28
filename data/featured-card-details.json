@@ -2851,6 +2851,399 @@
           "altCard": "hdfc-millennia"
         }
       ]
+    },
+    "axis-privilege": {
+      "summary": "The 10,000-point milestone, fee waiver, movie discount and lounge visits each have their own qualifying spend rule.",
+      "quickFacts": {
+        "waiver": "₹5 lakh eligible annual spend",
+        "lounge": "Up to 2 domestic visits per quarter",
+        "network": "Check issued network"
+      },
+      "values": [
+        "Lifestyle credit card with EDGE Reward Points and domestic lounge access",
+        "Confirm the issued network. Axis advertises separate network and relationship offers.",
+        "N/A on the standard Privilege card",
+        "Check the issued variant and Axis’s UPI terms.",
+        "Issuer approval and documentation apply. Verify any promotional eligibility.",
+        "Check add-on pricing. Axis includes eligible add-on spending for the milestone.",
+        "₹1,500 plus tax under standard pricing. Confirm any fee offer.",
+        "₹1,500 plus tax under standard pricing.",
+        "₹5 lakh in eligible spend in the preceding card anniversary year.",
+        "Axis advertises a separate eligible Visa offer through 31 December 2026. Check application terms.",
+        "3.5% under the standard Axis retail schedule.",
+        "3.5% where applicable from 28 August 2026, plus applicable tax.",
+        "See the published finance charges and late-fee schedule.",
+        "See the current Axis Privilege schedule.",
+        "See Axis’s repayment and cash advance terms.",
+        "Axis EDGE Reward Points",
+        "10 points per ₹200 on eligible domestic and international purchases.",
+        "No standard accelerated earn tier identified. Welcome and milestone awards are separate.",
+        "No general earn cap verified. Separate limits apply to lounge, movie, surcharge and transfer benefits.",
+        "Utilities and telecom, insurance, rent, fuel, education, government, wallets, jewellery, gift cards and tolls. EMI conversions reverse points.",
+        "No fixed statement-cashback value verified.",
+        "Check Travel EDGE options and required point balance.",
+        "See the current EDGE Rewards catalogue. Axis values selected voucher examples at ₹0.20 per point.",
+        "Axis lists Privilege in its partner transfer table. Ratios and limits vary by partner.",
+        "Axis lists a redemption fee. Check the current charge for the route.",
+        "Check current EDGE Rewards expiry and closure terms.",
+        "12,500 points after the joining fee is charged and a qualifying first transaction within 30 days. Free, first-year-free and priority-segment cards are excluded.",
+        "Standard annual fee can be reversed after qualifying spend.",
+        "10,000 points after ₹2.5 lakh in eligible card-anniversary-year spending.",
+        "Two visits per calendar quarter after ₹50,000 eligible spend in the previous three calendar months. Check new-card and lounge terms.",
+        "No standard international lounge benefit listed.",
+        "No complimentary guest quota verified. Check the lounge terms.",
+        "No standard benefit verified.",
+        "Eligible international purchases can earn ordinary points. Compare the forex fee separately.",
+        "Axis lists travel cover, including baggage benefits. Policy terms and claims conditions apply.",
+        "No standard benefit verified.",
+        "Check the current Axis Dining Delights terms.",
+        "District: up to ₹250 off the second ticket once per month. Since 1 November 2026, ₹25,000 in eligible settled spend over the preceding three calendar months, subject to new-card grace.",
+        "Check participating Axis offers.",
+        "Up to ₹400 per statement cycle on qualifying ₹400–₹4,000 fills. GST on the surcharge is excluded.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check the issued card.",
+        "Check available Axis EMI plans and costs. Conversion reverses points.",
+        "See Axis’s current offers and terms.",
+        "Use the Axis app or Credit Card Control Center for supported settings.",
+        "See Axis’s reporting requirements and liability terms.",
+        "Axis lists purchase protection up to ₹1 lakh, subject to policy terms.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "Axis Privilege product, fees and benefits",
+          "https://www.axis.bank.in/cards/credit-card/privilege-credit-card-with-unlimited-benefits"
+        ],
+        [
+          "Axis Privilege August and November 2026 revisions",
+          "https://campaign.axis.bank.in/generic/terms-and-conditions-privilege.pdf"
+        ],
+        [
+          "Axis Privilege District and rewards terms",
+          "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-privilege-credit-card.pdf"
+        ],
+        [
+          "Axis domestic lounge programme",
+          "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf"
+        ],
+        [
+          "Axis Privilege 10,000-point milestone terms",
+          "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card/axis-privilege-credit-card-milestone-benefit-terms-and-conditions.pdf"
+        ],
+        [
+          "Axis Travel EDGE partner transfer rules",
+          "https://traveledge.axis.bank.in/travel/common/termsandcondition"
+        ],
+        [
+          "Axis Key Fact Sheet and schedule of charges",
+          "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card/sosc-credit-cards.pdf"
+        ],
+        [
+          "Axis current application offers",
+          "https://www.axis.bank.in/cards/credit-card"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Axis Privilege + Axis Cashback",
+          "fee": "₹2,500 in standard renewal fees before tax and waivers",
+          "reason": "Keep enough eligible spending on Privilege to meet the lounge test if you use it. Compare Cashback for eligible online purchases using its statement-month tiers. Check how splitting purchases affects the Privilege milestone or fee waiver.",
+          "cardId": "axis-cashback"
+        },
+        {
+          "combo": "Axis Privilege + IndianOil Axis",
+          "fee": "₹2,000 in standard renewal fees before tax and waivers",
+          "reason": "Compare the IndianOil card’s fuel points and capped surcharge waiver at eligible outlets. Privilege fuel purchases earn no points. Track the Privilege lounge-spend test separately.",
+          "cardId": "axis-iocl"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I need my physical Privilege card to access a lounge?",
+          "a": "Check the particular lounge and issued network. Axis’s domestic lounge programme describes verification using the eligible card and boarding pass. Confirm the method before travelling."
+        },
+        {
+          "q": "Can I use all eight domestic lounge visits in one quarter?",
+          "a": "Axis allocates two visits per calendar quarter at select lounges with a qualifying spend test. Unused quarterly visits do not form an annual pool."
+        },
+        {
+          "q": "What waives the ₹1,500 annual fee?",
+          "a": "The standard paid card requires ₹5 lakh eligible spend in the preceding card anniversary year. The ₹2.5 lakh spend level is a points milestone. Pay attention to category exclusions and any separate offer in your application."
+        },
+        {
+          "q": "Does Privilege earn EDGE Miles or EDGE Reward Points?",
+          "a": "It earns EDGE Reward Points. Selected voucher values and partner transfers depend on the redemption route. Axis’s Travel EDGE table includes a Privilege column with partner-specific rates."
+        },
+        {
+          "q": "How do Privilege and Horizon compare for domestic trips?",
+          "a": "Compare the quarters you travel in and whether you qualify. Privilege lists up to two domestic visits per quarter after its spend test. Horizon charges a higher standard fee and publishes higher domestic quotas that depend on the issued network."
+        },
+        {
+          "q": "Can I hold Axis Privilege and Axis Cashback together?",
+          "a": "Ask Axis whether an additional card is available for your account and what limits or offer rules apply. Compare the combined fee with the benefits you would actually use."
+        }
+      ],
+      "capMath": {
+        "title": "The points milestone and fee waiver are separate",
+        "body": "₹2.5 lakh in eligible card-anniversary-year purchases earns a 10,000-point milestone. The ₹1,500 fee reversal needs ₹5 lakh in eligible spending. Axis applies category exclusions to both tests. Meeting the points milestone by itself leaves the standard renewal fee payable.\n\nLounge and District eligibility look at prior months. The District change applies from 1 November 2026. Axis waives the movie-spend test in the month of new issuance and the following three calendar months. Settled transactions count toward the test. A card upgrade does not restart the grace period.",
+        "examples": {
+          "columns": [
+            "Benefit",
+            "Rule",
+            "Window"
+          ],
+          "rows": [
+            [
+              "Points milestone",
+              "10,000 points after ₹2.5 lakh eligible spend",
+              "Card anniversary year"
+            ],
+            [
+              "Renewal fee waiver",
+              "₹5 lakh eligible spend",
+              "Preceding card anniversary year"
+            ],
+            [
+              "Domestic lounge",
+              "2 visits per quarter after ₹50,000 eligible spend",
+              "Previous three calendar months"
+            ],
+            [
+              "District movie discount",
+              "Up to ₹250 once a month after ₹25,000 eligible spend",
+              "Previous three calendar months, subject to grace"
+            ],
+            [
+              "Fuel surcharge waiver",
+              "Up to ₹400 on eligible ₹400–₹4,000 fills",
+              "Statement cycle"
+            ]
+          ]
+        },
+        "source": [
+          "Axis Privilege August and November 2026 revisions",
+          "https://campaign.axis.bank.in/generic/terms-and-conditions-privilege.pdf"
+        ]
+      },
+      "avoidFor": [
+        {
+          "category": "Everyday eligible online shopping",
+          "reason": "Compare Privilege’s actual redemption value with the eligible Axis Cashback rate and cap for your purchase channel.",
+          "altCard": "axis-cashback"
+        },
+        {
+          "category": "Frequent lounge visits and travel rewards",
+          "reason": "Compare Horizon’s network-specific quotas and direct-airline earning with the higher annual fee.",
+          "altCard": "axis-horizon"
+        },
+        {
+          "category": "Frequent Swiggy orders",
+          "reason": "Compare the Swiggy BLCK rate on eligible app orders and its cap with the ordinary Privilege points route.",
+          "altCard": "hdfc-swiggy-blck"
+        },
+        {
+          "category": "IndianOil fuel",
+          "reason": "Privilege fuel earns no points. Check the IndianOil card’s fuel earn, outlet rules and capped surcharge waiver.",
+          "altCard": "axis-iocl"
+        }
+      ]
+    },
+    "axis-iocl": {
+      "summary": "Earn accelerated EDGE Reward Points on eligible IndianOil fills. Online shopping and the fuel surcharge waiver have their own caps.",
+      "quickFacts": {
+        "waiver": "₹3.5 lakh eligible annual spend",
+        "lounge": "No standard lounge benefit listed",
+        "network": "Check issued network"
+      },
+      "values": [
+        "Standard IndianOil co-branded fuel card earning EDGE Reward Points",
+        "Axis advertises a RuPay variant. Confirm the issued network.",
+        "N/A on this standard card. IndianOil Easy is a separate product.",
+        "Use an eligible RuPay variant for supported merchant UPI. Check reward and transaction eligibility.",
+        "Axis lists Indian residents and NRIs under its eligibility and paperwork rules. Credit limit and approval depend on the bank.",
+        "Check add-on pricing. The first-fuel benefit applies to the primary card.",
+        "₹500 plus tax on standard pricing.",
+        "₹500 plus tax from year two on standard pricing.",
+        "₹3.5 lakh in eligible previous card-anniversary-year spend under the Key Fact Sheet and fee-waiver terms.",
+        "No standard lifetime-free pricing listed for this variant. Check the application disclosure.",
+        "3.5% under the standard Axis retail schedule.",
+        "3.5% where applicable from 28 August 2026, plus applicable tax.",
+        "See the Axis finance charges and late-fee schedule.",
+        "2.5% with a ₹500 minimum on the published fee schedule.",
+        "See the repayment and cash withdrawal terms.",
+        "Axis EDGE Reward Points",
+        "1 point per ₹100 on eligible ordinary purchases.",
+        "20 points per ₹100 on eligible ₹400–₹4,000 IndianOil fills. Eligible ₹100–₹5,000 online purchases earn 5 points per ₹100.",
+        "Each accelerated bucket applies to ₹5,000 of eligible spend per calendar month. IndianOil fuel earns zero once its cap is reached.",
+        "Non-IndianOil fuel earns no points. Utilities, rent, insurance, gold and jewellery, education, government, wallet and gift-card purchases, and tolls are also excluded.",
+        "No fixed statement-cashback route verified for ordinary points.",
+        "See the current EDGE Rewards catalogue and Travel EDGE eligibility.",
+        "Axis illustrates ₹0.20 per point for its 4% fuel value. Check the actual redemption route.",
+        "Check Axis’s current eligible-card transfer terms. The IndianOil Premium column is for a separate product.",
+        "Check the current redemption charge for your route.",
+        "Check EDGE Rewards expiry and closure terms.",
+        "Up to 1,250 points on the first qualifying primary-card fuel transaction within 30 days of issuance.",
+        "Annual-fee waiver available after qualifying spend.",
+        "No standard points milestone verified. The movie spend test is separate.",
+        "No standard domestic lounge benefit verified for this card. IndianOil Premium has its own terms.",
+        "No standard international lounge benefit listed.",
+        "N/A",
+        "No standard benefit verified.",
+        "Check forex charges and transaction eligibility.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check current Axis Dining Delights offers and dates.",
+        "BookMyShow 10% off up to ₹100 monthly. From 1 November 2026, ₹25,000 in eligible settled spend in the previous three calendar months, subject to new-card grace.",
+        "5 points per ₹100 on qualifying ₹100–₹5,000 online purchases, within the separate eligible spend cap.",
+        "Up to ₹50 per statement cycle for qualifying ₹400–₹4,000 fills. The Key Fact Sheet specifies authorized IndianOil outlets. GST is not refunded.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Axis advertises a contactless RuPay variant. Check your issued card.",
+        "Check charges, eligible purchases and treatment under the waiver rules.",
+        "See the current Axis offer and terms.",
+        "Use the Axis app or Credit Card Control Center for supported settings.",
+        "See the liability and reporting terms.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "IndianOil Axis product and fees",
+          "https://www.axis.bank.in/cards/credit-card/indianoil-axis-bank-credit-card"
+        ],
+        [
+          "IndianOil Axis fuel points, surcharge and fee waiver terms",
+          "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card/terms-and-conditions-indian-oil-credit-card.pdf"
+        ],
+        [
+          "IndianOil Axis August and November 2026 revisions",
+          "https://campaign.axis.bank.in/generic/terms-and-conditions-for-iocl.pdf"
+        ],
+        [
+          "Axis Key Fact Sheet and schedule of charges",
+          "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card/sosc-credit-cards.pdf"
+        ],
+        [
+          "Axis IndianOil RuPay launch and network",
+          "https://www.axis.bank.in/about-us/press-releases/axis-bank-and-indian-oil-launch-co-branded-rupay-contactless-credit-card"
+        ],
+        [
+          "Separate IndianOil Premium product terms",
+          "https://www.axis.bank.in/cards/credit-card/indianoil-premium-credit-card"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "IndianOil Axis + Axis Cashback",
+          "fee": "₹1,500 in standard renewal fees before tax and waivers",
+          "reason": "Use IndianOil Axis for eligible fuel within the monthly limit. Compare Axis Cashback for other qualifying online purchases, accounting for statement-month tiers and exclusions.",
+          "cardId": "axis-cashback"
+        },
+        {
+          "combo": "IndianOil Axis + Axis Horizon",
+          "fee": "₹3,500 in standard renewal fees before tax and waivers",
+          "reason": "Compare IndianOil Axis at qualifying fuel outlets and Horizon for direct airline or Travel EDGE bookings. Horizon has its own network-specific quarterly lounge quotas.",
+          "cardId": "axis-horizon"
+        },
+        {
+          "combo": "IndianOil Axis + HDFC Swiggy BLCK",
+          "fee": "₹1,500 in standard renewal fees before tax and waivers",
+          "reason": "Use IndianOil Axis when fuel qualifies. Compare BLCK for eligible Swiggy app spending under its separate cashback cap.",
+          "cardId": "hdfc-swiggy-blck"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does every IndianOil purchase earn the accelerated rate?",
+          "a": "Eligible fuel purchases must be at a qualifying IndianOil outlet, settle between ₹400 and ₹4,000 and fit within the monthly cap. The issuer uses transaction eligibility and merchant coding."
+        },
+        {
+          "q": "Is there a ₹200 cap on each fuel purchase?",
+          "a": "The standard card applies a ₹400–₹4,000 transaction band and a calendar-month ceiling of 1,000 points. ₹200 is the illustrative redemption value of those 1,000 points at ₹0.20 per point."
+        },
+        {
+          "q": "Is the fuel surcharge waiver unlimited?",
+          "a": "Axis caps the waiver at ₹50 per statement cycle on qualifying ₹400–₹4,000 fills, with no GST reversal. The Key Fact Sheet specifies authorized IndianOil outlets. Because some Axis material describes other outlets differently, confirm eligibility before relying on a waiver away from IndianOil."
+        },
+        {
+          "q": "Does this card include eight lounge visits?",
+          "a": "Axis does not list a standard lounge benefit on this product page. Its separate IndianOil Axis Premium card publishes its own lounge entitlement. Check the exact product name on your account."
+        },
+        {
+          "q": "Is the card useful if I mainly buy CNG or refuel elsewhere?",
+          "a": "Check whether your usual outlet and purchase qualify. If the fuel does not earn accelerated points, compare the card based on the eligible online and movie benefits you would actually use and the renewal fee."
+        },
+        {
+          "q": "What income or credit limit should I expect?",
+          "a": "Axis lists application criteria and asks for documentation. Approval and credit limit are determined individually. Confirm the offer terms rather than assuming a published limit."
+        }
+      ],
+      "capMath": {
+        "title": "IndianOil fuel points and the surcharge waiver reset separately",
+        "body": "The fuel rate requires qualifying ₹400–₹4,000 transactions and applies to up to ₹5,000 in eligible fuel spend per calendar month. Once the 1,000-point ceiling is reached, further IndianOil fuel spending earns no points. The online shopping tier uses its own ₹5,000 calendar-month spend limit.\n\nThe surcharge waiver uses the statement cycle, with a separate ₹50 ceiling. The BookMyShow spend test applies from 1 November 2026. Axis waives the movie-spend test in the month of new issuance and the following three calendar months. Settled transactions count toward the test. A card upgrade does not restart the grace period.",
+        "examples": {
+          "columns": [
+            "Benefit",
+            "Rule",
+            "Window"
+          ],
+          "rows": [
+            [
+              "IndianOil fuel earning",
+              "20 points per ₹100 on eligible ₹400–₹4,000 fills. Up to 1,000 points.",
+              "Calendar month"
+            ],
+            [
+              "Eligible online shopping",
+              "5 points per ₹100 on qualifying ₹100–₹5,000 transactions. ₹5,000 eligible spend limit.",
+              "Calendar month"
+            ],
+            [
+              "Fuel surcharge waiver",
+              "₹50 maximum on qualifying fills. GST excluded.",
+              "Statement cycle"
+            ],
+            [
+              "BookMyShow discount",
+              "10% up to ₹100 monthly after ₹25,000 eligible spend",
+              "Previous three calendar months, subject to grace"
+            ],
+            [
+              "Annual fee waiver",
+              "₹3.5 lakh eligible spend",
+              "Previous card anniversary year"
+            ]
+          ]
+        },
+        "source": [
+          "IndianOil Axis fuel points, surcharge and fee waiver terms",
+          "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card/terms-and-conditions-indian-oil-credit-card.pdf"
+        ]
+      },
+      "avoidFor": [
+        {
+          "category": "Fuel at other brands",
+          "reason": "Non-IndianOil fuel does not earn ordinary points on this card. Compare what your usual outlet qualifies for before choosing a fuel card."
+        },
+        {
+          "category": "General online and offline retail",
+          "reason": "Compare the capped online rate and low ordinary earn with the separate Axis Cashback rates.",
+          "altCard": "axis-cashback"
+        },
+        {
+          "category": "Frequent Swiggy orders",
+          "reason": "Check the BLCK cashback rate, eligible app orders and cap.",
+          "altCard": "hdfc-swiggy-blck"
+        },
+        {
+          "category": "Airline bookings and airport lounges",
+          "reason": "Compare Horizon for qualifying direct airline and Travel EDGE bookings and its stated lounge quotas.",
+          "altCard": "axis-horizon"
+        }
+      ]
     }
   }
 }

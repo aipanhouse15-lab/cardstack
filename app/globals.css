@@ -384,8 +384,8 @@ footer { border-top: 1px solid var(--hair); background: #0A090D; padding: 70px 0
 @media (max-width: 880px) { .qf-in { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 560px) {
   .qf-in { grid-template-columns: repeat(2, 1fr); }
-  .qfacts-sapphiro .qf-in { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .qfacts-sapphiro .qf { overflow-wrap: anywhere; }
+  .qfacts-wrap .qf-in { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .qfacts-wrap .qf { overflow-wrap: anywhere; }
 }
 .qf { padding: 26px 22px; border-right: 1px solid var(--hair); }
 .qf:last-child { border: none; }
@@ -395,6 +395,16 @@ footer { border-top: 1px solid var(--hair); background: #0A090D; padding: 70px 0
 
 /* ── reward grid ── */
 .rgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; }
+.reward-category-note {
+  margin-top: 16px;
+  padding: 14px 20px;
+  border: 1px solid var(--hair);
+  border-radius: 13px;
+  background: var(--raise);
+}
+.reward-category-note h2 { margin-bottom: 6px; color: var(--gold); }
+.reward-category-note p { color: var(--mut); font-size: 14px; line-height: 1.6; }
+
 @media (max-width: 880px) { .rgrid { grid-template-columns: repeat(2, 1fr); } }
 .rcell { background: var(--raise); border: 1px solid var(--hair); border-radius: 14px; padding: 20px; text-align: center; transition: .2s; }
 .rcell:hover { border-color: var(--hair2); transform: translateY(-3px); }
@@ -435,6 +445,28 @@ footer { border-top: 1px solid var(--hair); background: #0A090D; padding: 70px 0
 }
 @media (max-width: 760px) { .verd { grid-template-columns: 1fr; padding: 38px 30px; gap: 30px; } }
 .verd::before { content: ''; position: absolute; top: -160px; right: -120px; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(circle, rgba(62,224,143,.12), transparent 65%); }
+.review-verdict-compact {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  padding: clamp(20px, 3vw, 36px);
+}
+.review-verdict-compact::before {
+  top: 0;
+  right: 0;
+  width: min(340px, 100%);
+  height: 240px;
+  border-radius: 0;
+  background: radial-gradient(ellipse at top right, rgba(62,224,143,.12), transparent 66%);
+  pointer-events: none;
+}
+.review-verdict-compact .score { width: 92px; height: 92px; }
+.review-verdict-compact .score .sn { font-size: 14px !important; }
+.review-verdict-compact > div > div:last-child { align-items: start; }
+@media (max-width: 560px) {
+  .review-verdict-compact { grid-template-columns: minmax(0, 1fr); }
+}
+
 .score { position: relative; width: 148px; height: 148px; display: grid; place-items: center; }
 .score svg { position: absolute; inset: 0; transform: rotate(-90deg); }
 .score .sn { font-family: var(--disp); font-size: 44px; font-style: italic; color: var(--green); }
@@ -634,7 +666,7 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
   --mut: #211d24;
   --dim: #392f3d;
 }
-:root[data-theme="light"] .chero:has(.reviewed-card-art, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration) h1 span {
+:root[data-theme="light"] .chero:has(.reviewed-card-art, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .axis-privilege-illustration, .axis-iocl-illustration) h1 span {
   color: var(--ivory) !important;
 }
 .chero:has(.reviewed-card-art) {
@@ -764,7 +796,7 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
   border-left-color: #9b5ad4;
   border-bottom-color: #d64d8e;
 }
-.bigcard:is(.emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration) {
+.bigcard:is(.emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .axis-privilege-illustration, .axis-iocl-illustration) {
   color: #f5f9f6;
   border: 1px solid var(--card-edge);
   overflow: hidden;
@@ -833,6 +865,35 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
   box-shadow: 0 0 0 12px #08040925;
   transform: rotate(-19deg);
 }
+.bigcard.axis-privilege-illustration {
+  --card-edge: #526e96;
+  background: linear-gradient(145deg, #227ba3, #13567d 44%, #112b50 84%);
+  color: #fff7fa;
+}
+.axis-privilege-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: repeating-linear-gradient(53deg, #330a3770 0 1px, transparent 1px 8px),
+    linear-gradient(90deg, #4e1a40, #9a2557 69%, #61143d 70%);
+  clip-path: polygon(38% 100%, 78% 9%, 100% 60%, 100% 100%);
+}
+.bigcard.axis-iocl-illustration {
+  --card-edge: #80505f;
+  background: linear-gradient(145deg, #291b22, #120e17 65%, #101a30);
+  color: #fff1ec;
+}
+.axis-iocl-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 13% -13% 8% 34%;
+  transform: rotate(-26deg);
+  background: radial-gradient(ellipse at 49% 61%, transparent 38%, #7b2654 40%, #e6875c 43%, #7b2654 47%, transparent 53%),
+    radial-gradient(ellipse at 54% 54%, #632751, transparent 73%);
+}
+
 .card-illustration-chip {
   display: block;
   width: 32px;
@@ -846,7 +907,7 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
 }
 .card-illustration-label { color: var(--mut); font: 11px var(--mono); }
 @media (max-width: 560px) {
-  .bigcard:is(.simplyclick-illustration, .simplysave-illustration, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration) { width: min(300px, 90%); padding: 17px; border-radius: 14px; }
+  .bigcard:is(.simplyclick-illustration, .simplysave-illustration, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .axis-privilege-illustration, .axis-iocl-illustration) { width: min(300px, 90%); padding: 17px; border-radius: 14px; }
   .card-illustration-chip { margin-top: 14px; }
 }
 /* Axis supplies the Atlas image already angled, with transparent corners. */

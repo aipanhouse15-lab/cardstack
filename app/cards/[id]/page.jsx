@@ -16,6 +16,8 @@ const cardIllustrations = {
   "au-lit": "lit-illustration",
   "au-zenith": "zenith-illustration",
   "idfc-select": "first-select-illustration",
+  "axis-privilege": "axis-privilege-illustration",
+  "axis-iocl": "axis-iocl-illustration",
 };
 
 /* ── Static generation ── */
@@ -55,7 +57,7 @@ function tocSections(card, ed) {
   if (ed?.verdict) items.push({ id: "verdict", label: "Verdict" });
   if (cardReviewDetails.cards[card.id]) items.push({
     id: "cashback-example",
-    label: ({ "sbi-simplyclick": "Voucher value example", "idfc-wow": "Travel and points example", "amex-mrcc": "Monthly points example", "axis-atlas": "Travel miles example", "icici-coral": "Movie and lounge example", "sbi-simplysave": "Reward points example", "hdfc-infinia": "Redemption value example", "axis-airtel": "Bill cashback example", "hdfc-regalia": "Redemption value example", "axis-flipkart": "Quarterly cap example", "hdfc-diners-black": "Redemption value example", "icici-sapphiro": "Benefit eligibility example", "icici-emeralde": "Foreign-currency example", "au-lit": "Feature cashback example", "au-zenith": "Utility cap example", "idfc-select": "Reward tiers example" })[card.id] || "Cashback example",
+    label: ({ "sbi-simplyclick": "Voucher value example", "idfc-wow": "Travel and points example", "amex-mrcc": "Monthly points example", "axis-atlas": "Travel miles example", "icici-coral": "Movie and lounge example", "sbi-simplysave": "Reward points example", "hdfc-infinia": "Redemption value example", "axis-airtel": "Bill cashback example", "hdfc-regalia": "Redemption value example", "axis-flipkart": "Quarterly cap example", "hdfc-diners-black": "Redemption value example", "icici-sapphiro": "Benefit eligibility example", "icici-emeralde": "Foreign-currency example", "au-lit": "Feature cashback example", "au-zenith": "Utility cap example", "idfc-select": "Reward tiers example", "axis-privilege": "Milestone and fee example", "axis-iocl": "Fuel points example" })[card.id] || "Cashback example",
   });
   items.push({ id: "rewards", label: "Reward rates" });
   if (ed?.capMath) items.push({ id: "caps", label: "Cap terms" });
@@ -84,6 +86,7 @@ export default function CardPage({ params }) {
   const maxRate = sorted[0]?.[1] || 0;
   const bestCategory = sorted[0]?.[0] || "";
   const details = cardReviewDetails.cards[card.id];
+  const separateRewardNote = card.id === "axis-privilege" && card.rewardAssumptions?.utilities;
   const editorial = reviewedEditorial(card) || card.editorial || null;
   const ed = editorial && {
     ...editorial,
@@ -189,7 +192,7 @@ export default function CardPage({ params }) {
               {!/credit card/i.test(card.name) && <span style={{ color: "var(--dim)" }}> Credit Card</span>}
             </h1>
             <p style={{ color: "var(--mut)", fontSize: 16, lineHeight: 1.6, maxWidth: 480, marginBottom: 20 }}>
-              {ed?.verdict?.headline || `${card.bank} ${card.type.toLowerCase()} card: compare earn rules, redemption choices and renewal costs.`}
+              {details?.summary || ed?.verdict?.headline || `${card.bank} ${card.type.toLowerCase()} card: compare earn rules, redemption choices and renewal costs.`}
             </p>
             <p className="mono" style={{ fontSize: 12, color: "var(--dim)", letterSpacing: ".06em" }}>
               By <span style={{ color: "var(--mut)" }}>Ash</span> · {sourceReviewed ? `Issuer source linked ${card.reviewedAt}` : "Issuer-source review pending"}
@@ -203,7 +206,7 @@ export default function CardPage({ params }) {
               style={illustrationClass ? undefined : { background: `linear-gradient(140deg, ${card.color}cc 0%, ${card.color} 50%, ${card.color}99 115%)` }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
                 <span className="mono" style={{ fontSize: 11, opacity: 0.7, letterSpacing: ".12em" }}>{card.bank}</span>
-                {!["flipkart-illustration", "emeralde-illustration", "lit-illustration", "zenith-illustration", "first-select-illustration"].includes(illustrationClass) && (
+                {!["flipkart-illustration", "emeralde-illustration", "lit-illustration", "zenith-illustration", "first-select-illustration", "axis-privilege-illustration", "axis-iocl-illustration"].includes(illustrationClass) && (
                   <span className="mono" style={{ fontSize: 10, opacity: 0.6, letterSpacing: ".12em" }}>{card.network}</span>
                 )}
               </div>
@@ -245,7 +248,7 @@ export default function CardPage({ params }) {
       )}
 
       {/* ═══ QUICK FACTS ═══ */}
-      <div className={card.id === "icici-sapphiro" ? "qfacts qfacts-sapphiro" : "qfacts"}>
+      <div className={(details?.quickFacts || card.id === "icici-sapphiro") ? "qfacts qfacts-wrap" : "qfacts"}>
         <div className="wrap">
           <div className="qf-in">
             <div className="qf">
@@ -257,7 +260,7 @@ export default function CardPage({ params }) {
             </div>
             <div className="qf">
               <div className="l">Fee Waiver</div>
-              <div className="v" style={{ fontSize: 18 }}>{card.feeWaiver || "N/A"}</div>
+              <div className="v" style={{ fontSize: 18 }}>{details?.quickFacts?.waiver || card.feeWaiver || "N/A"}</div>
             </div>
             <div className="qf">
               <div className="l">Best Rate</div>
@@ -266,11 +269,11 @@ export default function CardPage({ params }) {
             </div>
             <div className="qf">
               <div className="l">Lounge Access</div>
-              <div className="v" style={{ fontSize: 18 }}>{card.lounge || "None"}</div>
+              <div className="v" style={{ fontSize: 18 }}>{details?.quickFacts?.lounge || card.lounge || "None"}</div>
             </div>
             <div className="qf">
               <div className="l">Network</div>
-              <div className="v" style={{ fontSize: 18 }}>{card.network}</div>
+              <div className="v" style={{ fontSize: 18 }}>{details?.quickFacts?.network || card.network}</div>
             </div>
           </div>
         </div>
@@ -292,7 +295,7 @@ export default function CardPage({ params }) {
 
             {/* ── VERDICT ── */}
             {ed?.verdict && (
-              <div id="verdict" className="verd" style={{ marginBottom: 56 }}>
+              <div id="verdict" className={details?.quickFacts ? "verd review-verdict-compact" : "verd"} style={{ marginBottom: 56 }}>
                 <div className="score">
                   <svg viewBox="0 0 148 148">
                     <circle cx="74" cy="74" r="58" fill="none" stroke="var(--green)" strokeWidth="5" />
@@ -339,11 +342,17 @@ export default function CardPage({ params }) {
                         {rate}%
                       </div>
                       <div className="rc">{cat?.label || catId}</div>
-                      {card.rewardAssumptions?.[catId] && <p style={{ fontSize: 12, color: "var(--mut)", lineHeight: 1.5, marginTop: 8 }}>{card.rewardAssumptions[catId]}</p>}
+                      {card.rewardAssumptions?.[catId] && !(separateRewardNote && catId === "utilities") && <p style={{ fontSize: 12, color: "var(--mut)", lineHeight: 1.5, marginTop: 8 }}>{card.rewardAssumptions[catId]}</p>}
                     </div>
                   );
                 })}
               </div>}
+              {estimateReady && separateRewardNote && (
+                <div className="reward-category-note">
+                  <h2 className="k">Excluded spending</h2>
+                  <p>{separateRewardNote}</p>
+                </div>
+              )}
               {card.calculationSourceUrl && <p style={{ marginTop: 16, fontSize: 13 }}><a href={card.calculationSourceUrl} target="_blank" rel="noopener noreferrer">Issuer earning and redemption terms</a>. Category values assume eligible transactions; caps and redemption charges can reduce the final return.</p>}
 
               {/* Points info */}
@@ -634,8 +643,8 @@ export default function CardPage({ params }) {
               <div className="row"><span>Type</span> <b>{card.type}</b></div>
               <div className="row"><span>Fee</span> <b>{card.fee === 0 ? "FREE" : `₹${card.fee.toLocaleString()}`}</b></div>
               <div className="row"><span>Modelled value</span> <b className="g">{estimateReady ? `${maxRate}%` : "See earn rules"}</b></div>
-              <div className="row"><span>Network</span> <b>{card.network}</b></div>
-              <div className="row"><span>Lounge</span> <b>{card.lounge || "None"}</b></div>
+              <div className="row"><span>Network</span> <b>{details?.quickFacts?.network || card.network}</b></div>
+              <div className="row"><span>Lounge</span> <b>{details?.quickFacts?.lounge || card.lounge || "None"}</b></div>
               <div className="row"><span>Status</span> <b className={sourceReviewed ? "g" : "r"}>{sourceReviewed ? `Reviewed ${card.reviewedAt}` : "Review pending"}</b></div>
             </div>
 
