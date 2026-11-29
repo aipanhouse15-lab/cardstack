@@ -18,6 +18,9 @@ const cardIllustrations = {
   "idfc-select": "first-select-illustration",
   "axis-privilege": "axis-privilege-illustration",
   "axis-iocl": "axis-iocl-illustration",
+  "axis-flipkart-supercoin": "axis-superelite-illustration",
+  "hdfc-tata-neu-plus": "neu-plus-illustration",
+  "hdfc-tata-neu-infinity": "neu-infinity-illustration",
 };
 
 /* ── Static generation ── */
@@ -57,7 +60,7 @@ function tocSections(card, ed) {
   if (ed?.verdict) items.push({ id: "verdict", label: "Verdict" });
   if (cardReviewDetails.cards[card.id]) items.push({
     id: "cashback-example",
-    label: ({ "sbi-simplyclick": "Voucher value example", "idfc-wow": "Travel and points example", "amex-mrcc": "Monthly points example", "axis-atlas": "Travel miles example", "icici-coral": "Movie and lounge example", "sbi-simplysave": "Reward points example", "hdfc-infinia": "Redemption value example", "axis-airtel": "Bill cashback example", "hdfc-regalia": "Redemption value example", "axis-flipkart": "Quarterly cap example", "hdfc-diners-black": "Redemption value example", "icici-sapphiro": "Benefit eligibility example", "icici-emeralde": "Foreign-currency example", "au-lit": "Feature cashback example", "au-zenith": "Utility cap example", "idfc-select": "Reward tiers example", "axis-privilege": "Milestone and fee example", "axis-iocl": "Fuel points example" })[card.id] || "Cashback example",
+    label: ({ "sbi-simplyclick": "Voucher value example", "idfc-wow": "Travel and points example", "amex-mrcc": "Monthly points example", "axis-atlas": "Travel miles example", "icici-coral": "Movie and lounge example", "sbi-simplysave": "Reward points example", "hdfc-infinia": "Redemption value example", "axis-airtel": "Bill cashback example", "hdfc-regalia": "Redemption value example", "axis-flipkart": "Quarterly cap example", "hdfc-diners-black": "Redemption value example", "icici-sapphiro": "Benefit eligibility example", "icici-emeralde": "Foreign-currency example", "au-lit": "Feature cashback example", "au-zenith": "Utility cap example", "idfc-select": "Reward tiers example", "axis-privilege": "Milestone and fee example", "axis-iocl": "Fuel points example", "axis-flipkart-supercoin": "SuperCoin example", "hdfc-swiggy-blck": "Three cashback buckets example", "hdfc-swiggy-ornge": "Shared cashback example", "hdfc-tata-neu-plus": "Earn and claim example", "hdfc-tata-neu-infinity": "Grocery cap example", "hdfc-moneyback-plus": "From CashPoints to cashback" })[card.id] || "Cashback example",
   });
   items.push({ id: "rewards", label: "Reward rates" });
   if (ed?.capMath) items.push({ id: "caps", label: "Cap terms" });
@@ -92,6 +95,7 @@ export default function CardPage({ params }) {
     ...editorial,
     capMath: details?.capMath ?? editorial.capMath,
     pairWith: details?.pairWith ?? editorial.pairWith,
+    bestFor: details?.bestFor ? [...details.bestFor, ...(editorial.bestFor || [])] : editorial.bestFor,
     avoidFor: details?.avoidFor ? [...(editorial.avoidFor || []), ...details.avoidFor] : editorial.avoidFor,
   };
   const toc = tocSections(card, ed);
@@ -206,7 +210,7 @@ export default function CardPage({ params }) {
               style={illustrationClass ? undefined : { background: `linear-gradient(140deg, ${card.color}cc 0%, ${card.color} 50%, ${card.color}99 115%)` }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
                 <span className="mono" style={{ fontSize: 11, opacity: 0.7, letterSpacing: ".12em" }}>{card.bank}</span>
-                {!["flipkart-illustration", "emeralde-illustration", "lit-illustration", "zenith-illustration", "first-select-illustration", "axis-privilege-illustration", "axis-iocl-illustration"].includes(illustrationClass) && (
+                {!["flipkart-illustration", "emeralde-illustration", "lit-illustration", "zenith-illustration", "first-select-illustration", "axis-privilege-illustration", "axis-iocl-illustration", "axis-superelite-illustration", "neu-plus-illustration", "neu-infinity-illustration"].includes(illustrationClass) && (
                   <span className="mono" style={{ fontSize: 10, opacity: 0.6, letterSpacing: ".12em" }}>{card.network}</span>
                 )}
               </div>
@@ -263,9 +267,9 @@ export default function CardPage({ params }) {
               <div className="v" style={{ fontSize: 18 }}>{details?.quickFacts?.waiver || card.feeWaiver || "N/A"}</div>
             </div>
             <div className="qf">
-              <div className="l">Best Rate</div>
-              <div className="v" style={{ color: "var(--green)" }}>{estimateReady ? `${maxRate}%` : "See earn rules"}</div>
-              <div className="mono" style={{ fontSize: 10, color: "var(--dim)", marginTop: 2 }}>{estimateReady ? bestCategory : "Merchant and redemption conditions apply"}</div>
+              <div className="l">{details?.quickFacts?.rateLabel ?? "Best Rate"}</div>
+              <div className="v" style={{ color: "var(--green)" }}>{details?.quickFacts?.rateValue ?? (estimateReady ? `${maxRate}%` : "See earn rules")}</div>
+              <div className="mono" style={{ fontSize: 10, color: "var(--dim)", marginTop: 2 }}>{details?.quickFacts?.rateNote ?? (estimateReady ? bestCategory : "Merchant and redemption conditions apply")}</div>
             </div>
             <div className="qf">
               <div className="l">Lounge Access</div>

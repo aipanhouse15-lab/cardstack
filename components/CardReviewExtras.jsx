@@ -2,6 +2,60 @@ import Link from "next/link";
 import details from "@/data/featured-card-details.json";
 
 export function CardCashbackExample({ cardId }) {
+  if (cardId === "hdfc-tata-neu-infinity") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">When the grocery cap changes your return</h2>
+        <p>₹30,000 in eligible non-EMI Tata grocery purchases in one month can earn 1,500 card NeuCoins at 5%. With no other grocery rewards that month, a further eligible ₹20,000 would use the remaining 500 in the bucket. The month ends at <strong>2,000 card NeuCoins</strong>, or 4% in eligible Tata savings on the ₹50,000.</p>
+        <p>This assumes the stated rate, qualifying merchant coding and no transaction rounding. It excludes any separately eligible NeuPass offer. Claim card-earned NeuCoins before using them.</p>
+      </section>
+    );
+  }
+  if (cardId === "hdfc-moneyback-plus") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What the full 10X cap is worth on your statement</h2>
+        <p>₹25,000 of qualifying named-merchant purchases in complete ₹200 blocks in one calendar month reaches 2,500 CashPoints, assuming no narrower cap applies. At ₹0.20 per point, that’s <strong>₹500 before the redemption charge</strong>.</p>
+        <p>One ₹50 statement-redemption fee plus 18% GST leaves <strong>₹441</strong>, or about 1.76% on that spend. This example excludes other spending, the quarterly voucher and any merchant credits or reversals.</p>
+      </section>
+    );
+  }
+  if (cardId === "hdfc-swiggy-ornge") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">Two 5% spending groups, one ceiling</h2>
+        <p>₹12,000 in eligible Swiggy purchases and ₹22,000 at listed online merchants would earn ₹1,700 before the cap. The shared limit brings that to <strong>₹1,500</strong>.</p>
+        <p>Another ₹8,000 in other eligible purchases would add ₹80 for a <strong>₹1,580 total</strong>. This assumes that every purchase meets its tier’s minimum, posts in the same cycle and stays eligible after refunds.</p>
+      </section>
+    );
+  }
+  if (cardId === "hdfc-tata-neu-plus") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">From a Tata purchase to usable NeuCoins</h2>
+        <p>An eligible ₹5,000 non-EMI card purchase at a Tata partner can earn <strong>100 card NeuCoins</strong> at 2%, assuming the relevant cap is available. If the purchase independently qualifies for the full 5% NeuPass bonus, it can earn another 250 NeuCoins under those terms.</p>
+        <p>For the 100 card-earned coins, check the claimable balance after the statement. Open NeuCard in the Tata Neu app to claim them, then use the credited coins on eligible purchases before their expiry.</p>
+      </section>
+    );
+  }
+  if (cardId === "axis-flipkart-supercoin") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What a ₹5,000 Flipkart order earns</h2>
+        <p>In complete ₹100 blocks, ₹2,500 of qualifying Flipkart spend reaches the card’s per-purchase cap. A ₹5,000 eligible order still earns up to 300 additional SuperCoins with Plus, or 150 without Plus.</p>
+        <p>These figures show the card award. Any SuperCoins Flipkart offers on the order follow their own terms.</p>
+      </section>
+    );
+  }
+  if (cardId === "hdfc-swiggy-blck") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What the three cashback buckets earn in one cycle</h2>
+        <p>₹16,000 in eligible Swiggy orders earns ₹1,500 after the cap. ₹12,000 at listed online merchants earns ₹600, and ₹10,000 of other eligible spending earns ₹100, for a total of ₹2,200.</p>
+        <p>Each purchase has to meet its bucket’s minimum. The example counts each purchase once and assumes all purchases post in the same statement cycle.</p>
+      </section>
+    );
+  }
   if (cardId === "axis-privilege") {
     return (
       <section id="cashback-example" className="side-box">

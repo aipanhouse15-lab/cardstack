@@ -3244,6 +3244,1236 @@
           "altCard": "axis-horizon"
         }
       ]
+    },
+    "axis-flipkart-supercoin": {
+      "summary": "Axis calls this the Flipkart SuperElite card. Earn SuperCoins on eligible purchases, with different per-purchase limits for Plus and non-Plus members.",
+      "quickFacts": {
+        "waiver": "Over ₹2 lakh in eligible annual spend",
+        "network": "Check issued network"
+      },
+      "values": [
+        "Flipkart co-branded shopping card earning SuperCoins",
+        "Check the issued network.",
+        "N/A on the standard reviewed card",
+        "Check the issued network and Axis’s UPI eligibility.",
+        "Issuer approval and documentation apply. Link a Flipkart account with the same mobile number to receive coins.",
+        "Axis lists nil joining and annual fees for add-on cards.",
+        "₹500 plus applicable tax on standard pricing.",
+        "₹500 plus applicable tax from year two.",
+        "Annual spend must exceed ₹2 lakh under the product terms. Rent, wallet loads and other listed exclusions do not count.",
+        "No standard lifetime-free offer verified. Check the application fee disclosure.",
+        "Check the current Axis fee schedule.",
+        "Axis lists 3.5% for eligible INR conversion transactions. Check the current schedule and applicable tax.",
+        "See the Axis finance charges and late-fee schedule.",
+        "2.5% of the withdrawal, with a ₹500 minimum under the published schedule.",
+        "See Axis’s repayment and cash advance terms.",
+        "Flipkart SuperCoins credited to a linked Flipkart account.",
+        "2 SuperCoins per ₹100 on eligible spending outside Flipkart.",
+        "On eligible Flipkart purchases, up to 12 additional coins per ₹100 for Plus members and 6 for non-Plus members.",
+        "Per Flipkart transaction: 300 additional card coins for Plus or 150 for non-Plus. Eligible earn outside Flipkart is listed as uncapped.",
+        "Fuel, Flipkart gift cards, wallet loads, rent, jewellery, cash advances, EMI and exclusions including some third-party integrations. Check current revisions.",
+        "N/A for SuperCoins.",
+        "Check eligible Flipkart redemption and any separate Flipkart Flights offer.",
+        "Redeem through available Flipkart SuperCoin offers. Check the value, usage limits and eligible items at checkout.",
+        "No standard airline miles transfer verified.",
+        "Check the terms of the selected Flipkart redemption.",
+        "Check expiry in Flipkart. Axis also lists forfeiture on cancellation or conversion to another card.",
+        "Axis lists 500 SuperCoins on activation, subject to account-linking terms.",
+        "No standard renewal reward verified.",
+        "Eligible annual spending above ₹2 lakh for the fee waiver. This is separate from the per-purchase coin limits.",
+        "No standard domestic lounge access listed.",
+        "No standard international lounge access listed.",
+        "N/A",
+        "No standard benefit verified.",
+        "No dedicated overseas accelerator verified. Check charges and eligible spend.",
+        "No standard cover verified.",
+        "No standard benefit verified.",
+        "Check current merchant offers.",
+        "No standard card-specific benefit verified.",
+        "Accelerated coins apply to eligible Flipkart purchases. Axis lists separate promotional Myntra and Flipkart Flights offers with their own terms.",
+        "Fuel earns no SuperCoins. Check the issuer’s fee schedule for any separate surcharge benefit.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Axis lists separate welcome trials or memberships. Confirm current eligibility and availability.",
+        "Check the issued card.",
+        "Eligible EMI options may be available. EMI conversions can reverse SuperCoins.",
+        "See Axis’s available offers and charges.",
+        "Use Axis’s supported card controls and Flipkart to check the SuperCoin balance.",
+        "See the Axis reporting requirements and liability terms.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "Axis Bank SuperElite product and fees",
+          "https://www.axis.bank.in/cards/credit-card/flipkart-axis-bank-super-elite-credit-card"
+        ],
+        [
+          "Axis Bank SuperElite SuperCoin terms",
+          "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-flipkart-superelite-axis-bank-credit-card.pdf"
+        ],
+        [
+          "Axis Bank August 2026 credit card revisions",
+          "https://campaign.axis.bank.in/generic/terms-and-conditions-generic-all.pdf"
+        ],
+        [
+          "Axis current fee schedule",
+          "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card/sosc-credit-cards.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Flipkart SuperElite + HDFC Swiggy BLCK",
+          "fee": "₹1,500 in standard renewal fees before tax and waivers",
+          "reason": "Use SuperElite for qualifying Flipkart purchases when the coins are useful to you. Compare BLCK for eligible Swiggy app orders within its separate billing-cycle limit.",
+          "cardId": "hdfc-swiggy-blck"
+        },
+        {
+          "combo": "Flipkart SuperElite + IndianOil Axis",
+          "fee": "₹1,000 in standard renewal fees before tax and waivers",
+          "reason": "Keep the shopping and fuel rewards separate. Compare the IndianOil card’s qualifying fills, monthly points cap and statement-cycle waiver at the outlets you use.",
+          "cardId": "axis-iocl"
+        },
+        {
+          "combo": "Flipkart SuperElite + Axis Horizon",
+          "fee": "₹3,500 in standard renewal fees before tax and waivers",
+          "reason": "Compare SuperElite on Flipkart purchases and Horizon on eligible direct airline and Travel EDGE bookings. Horizon has its own network-specific lounge quotas and transfer rules.",
+          "cardId": "axis-horizon"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How are Flipkart purchase rewards capped?",
+          "a": "Axis caps the additional card award on each qualifying transaction at 300 SuperCoins for Plus or 150 for non-Plus. There is no ₹2,000 monthly cashback bucket in the published SuperElite rules."
+        },
+        {
+          "q": "Do Myntra, PhonePe and other Flipkart Group purchases earn the Flipkart rate?",
+          "a": "The published higher rate is for eligible Flipkart purchases. Axis lists separate Myntra and Flipkart Flights offers with their own conditions. Check the specific merchant, payment route and offer before assuming Group purchases qualify."
+        },
+        {
+          "q": "Do card-earned SuperCoins go to my existing Flipkart balance?",
+          "a": "Axis says qualifying card coins are credited to the Flipkart account using the same mobile number. The card award is separate from any coins Flipkart itself offers on the order. Check the pending balance, expiry and redemption terms in Flipkart."
+        },
+        {
+          "q": "How should I compare this with another card that rewards Flipkart?",
+          "a": "Identify the exact card and issuer first. SuperElite earns SuperCoins, while products such as the separate Flipkart Axis cashback card use a cashback schedule. Compare available redemption, caps and fees. Axis’s terms allow one Flipkart Axis variant at a time."
+        },
+        {
+          "q": "Can the ₹500 annual fee be waived?",
+          "a": "The product page says eligible annual spend needs to exceed ₹2 lakh. Rent and wallet loads are excluded, and the current issuer revision also excludes gift-card purchases. Check your renewal terms and fees."
+        },
+        {
+          "q": "Do insurance, government payments or education fees automatically earn coins?",
+          "a": "No flat general return is promised for these categories. The card terms list excluded transactions and can be revised. Confirm the specific category with Axis before counting on any coins."
+        },
+        {
+          "q": "Should I use SuperElite or Axis Cashback as my everyday card?",
+          "a": "Compare eligible channels, fees and what you can actually redeem. SuperElite offers 2 coins per ₹100 outside Flipkart on qualifying spend. Axis Cashback has separate online tiers and offline and utility rules."
+        }
+      ],
+      "capMath": {
+        "title": "The Flipkart bonus caps apply to each purchase",
+        "body": "On an eligible Flipkart purchase, the card adds up to 12 SuperCoins per ₹100 for Plus members or 6 for non-Plus. The card award tops out at 300 or 150 per transaction, so the cap is reached at ₹2,500 of qualifying spend in complete ₹100 blocks. This excludes any separate award Flipkart offers for the order.\n\nAxis lists 2 SuperCoins per ₹100 on eligible purchases outside Flipkart, with no cap shown for that route. Merchant eligibility, returns, refunds and EMI conversions affect the coins you keep.",
+        "examples": {
+          "columns": [
+            "Benefit",
+            "Rule",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "Flipkart Plus card award",
+              "12 additional SuperCoins per ₹100",
+              "300 additional coins per transaction"
+            ],
+            [
+              "Flipkart non-Plus card award",
+              "6 additional SuperCoins per ₹100",
+              "150 additional coins per transaction"
+            ],
+            [
+              "Other eligible purchases",
+              "2 SuperCoins per ₹100",
+              "No published cap for this route"
+            ],
+            [
+              "Activation",
+              "500 SuperCoins on eligible activation",
+              "One time, with linked account"
+            ],
+            [
+              "Standard renewal waiver",
+              "More than ₹2 lakh in eligible spending",
+              "Annual spend"
+            ]
+          ]
+        },
+        "source": [
+          "Axis Bank SuperElite SuperCoin terms",
+          "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-flipkart-superelite-axis-bank-credit-card.pdf"
+        ]
+      },
+      "avoidFor": [
+        {
+          "category": "Amazon and general online shopping",
+          "reason": "Compare Axis Cashback on qualifying online spend if you prefer statement cashback. Check its progressive tiers and exclusions.",
+          "altCard": "axis-cashback"
+        },
+        {
+          "category": "Regular Swiggy orders",
+          "reason": "Compare BLCK’s eligible app cashback and cap with the redeemable value of ordinary SuperCoins.",
+          "altCard": "hdfc-swiggy-blck"
+        },
+        {
+          "category": "Airline bookings and lounges",
+          "reason": "Horizon offers EDGE Miles on qualifying airline and portal spend with separate lounge terms.",
+          "altCard": "axis-horizon"
+        },
+        {
+          "category": "IndianOil fuel purchases",
+          "reason": "Fuel does not earn SuperCoins. Compare the fuel points and surcharge rules for the IndianOil card.",
+          "altCard": "axis-iocl"
+        }
+      ]
+    },
+    "hdfc-swiggy-blck": {
+      "summary": "Food Delivery, Instamart and Dineout share one Swiggy cashback cap. Listed online purchases and other eligible spending have separate billing-cycle limits.",
+      "quickFacts": {
+        "waiver": "₹2 lakh in eligible annual spend",
+        "lounge": "No standard lounge benefit listed"
+      },
+      "values": [
+        "Cashback card for eligible Swiggy app purchases",
+        "Mastercard World under HDFC’s current BLCK terms.",
+        "N/A on this standard card",
+        "N/A on the published Mastercard World card",
+        "HDFC lists net monthly income above ₹1 lakh for salaried applicants or annual ITR above ₹12 lakh for self-employed applicants. Age, residency and credit assessment apply.",
+        "Check current HDFC add-on pricing and benefit eligibility.",
+        "₹1,000 plus applicable tax on standard pricing. Eligible ₹75,000 spend in 90 days can waive it. A separate Swiggy-channel first-year offer may apply.",
+        "₹1,000 plus applicable tax from year two on standard pricing.",
+        "₹2 lakh in eligible annual spending before renewal. Cash on Call, balance transfers and cash withdrawals are excluded.",
+        "No standard lifetime-free offer verified. The limited Swiggy-channel offer is first-year free only.",
+        "Check the current HDFC fee schedule for foreign-currency transactions.",
+        "HDFC’s MITC lists 1.75% on eligible INR transactions at overseas or internationally registered merchants, plus applicable tax.",
+        "See the HDFC finance charges and late-fee schedule.",
+        "See HDFC’s current cash advance charges.",
+        "Up to 50 days, subject to the transaction posting date and repayment terms.",
+        "Cashback posted to the card statement.",
+        "1% on other eligible purchases of ₹100 or more, up to ₹1,000 per billing cycle.",
+        "10% on eligible Food Delivery, Instamart and Dineout at ₹249 minimum. 5% on listed online purchases at ₹100 minimum.",
+        "₹1,500 each for the 10% Swiggy and 5% eligible online categories, plus ₹1,000 for other eligible spend per billing cycle.",
+        "Fuel, rent, government, jewellery, wallet, gift cards, EMI, gaming, education, SmartBuy and SmartPay are among the exclusions. Swiggy Money Wallet and Swiggy Liquor are excluded from 10%.",
+        "Automatic credit against eligible card outstanding. It does not offset finance charges.",
+        "N/A for ordinary cashback. Check separate Cleartrip offers.",
+        "N/A for ordinary cashback.",
+        "N/A for ordinary cashback.",
+        "No separate redemption request is needed for automatic statement cashback.",
+        "Check HDFC’s rules for pending cashback on cancellation or conversion.",
+        "Three months of Swiggy BLCK membership on eligible activation within 37 days and claim in the app.",
+        "No standard recurring BLCK membership verified.",
+        "The ₹75,000 first-year spending test and ₹2 lakh renewal waiver are separate.",
+        "No standard domestic lounge benefit listed.",
+        "No standard international lounge benefit listed.",
+        "N/A",
+        "No standard benefit verified.",
+        "Check foreign transaction charges and eligible merchant rules.",
+        "No standard benefit verified.",
+        "No standard airline or hotel status verified.",
+        "Eligible Dineout purchases can share the 10% cap. The issuer also lists a separate birthday-week Dineout offer.",
+        "Listed online movie merchants can qualify for 5% subject to HDFC’s terms.",
+        "5% on listed channels and eligible merchant categories. Temporary Cleartrip and Nykaa instant discounts have separate conditions.",
+        "Fuel earns no cashback. HDFC’s fee schedule lists no standard fuel surcharge waiver for BLCK.",
+        "HDFC lists four complimentary green-fee rounds per calendar year and 12 complimentary lessons per year, subject to Mastercard golf terms.",
+        "No standard benefit verified.",
+        "Swiggy BLCK welcome membership is for three months and requires eligible activation and an in-app claim.",
+        "HDFC lists contactless payments.",
+        "SmartEMI is available on eligible transactions. EMI conversion reverses cashback.",
+        "Check current HDFC terms. Balance transfers do not count toward the renewal waiver.",
+        "Use HDFC card controls for supported settings and transaction limits.",
+        "HDFC lists zero liability for eligible unauthorized transactions after prompt reporting, subject to its terms.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "HDFC Bank Swiggy BLCK product and fees",
+          "https://www.hdfc.bank.in/credit-cards/swiggy-blck-hdfc-bank-credit-card"
+        ],
+        [
+          "HDFC Bank 12 November 2026 terms and first-year offer",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/combined-tncs-ornge-and-blck-1211.pdf"
+        ],
+        [
+          "HDFC Bank card charges and MITC",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
+        ],
+        [
+          "Swiggy membership and offer terms",
+          "https://www.swiggy.com/terms-and-conditions"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "HDFC Swiggy BLCK + Axis Airtel",
+          "fee": "₹1,500 in standard renewal fees before tax and waivers",
+          "reason": "Compare BLCK for eligible Swiggy orders. Axis Airtel has separate Airtel Thanks bill rules and partner wallet offers including eligible Zomato and Blinkit orders. Check the active offer and payment route.",
+          "cardId": "axis-airtel"
+        },
+        {
+          "combo": "HDFC Swiggy BLCK + Axis Cashback",
+          "fee": "₹2,000 in standard renewal fees before tax and waivers",
+          "reason": "Use BLCK where its eligible Swiggy or selected online tier fits. Compare Axis Cashback for other eligible online purchases after applying its progressive bands and cap.",
+          "cardId": "axis-cashback"
+        },
+        {
+          "combo": "HDFC Swiggy BLCK + Axis Horizon",
+          "fee": "₹4,000 in standard renewal fees before tax and waivers",
+          "reason": "Compare BLCK for eligible Swiggy app purchases and Horizon for qualifying airline or Travel EDGE bookings. Horizon’s Miles and lounge visits have their own terms.",
+          "cardId": "axis-horizon"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do Swiggy and eligible online travel share the ₹1,500 cap?",
+          "a": "They have separate ₹1,500 billing-cycle buckets. Qualifying online travel shares the 5% bucket with other listed online purchases. A third bucket caps eligible 1% cashback at ₹1,000."
+        },
+        {
+          "q": "Does Instamart have a separate cashback cap from Food Delivery?",
+          "a": "No. Qualifying Instamart, Food Delivery and Dineout purchases of ₹249 or more share the 10% Swiggy cap for the billing cycle."
+        },
+        {
+          "q": "Which network does HDFC list for BLCK?",
+          "a": "HDFC’s terms currently list Mastercard World. Confirm the issued card and check the terms of any Mastercard benefit you plan to use."
+        },
+        {
+          "q": "What changes if I switch from Zomato to Swiggy?",
+          "a": "Eligible Swiggy Food Delivery orders of at least ₹249 can earn 10% within the Swiggy cap. Zomato does not enter that bucket. Check which rate your other purchases qualify for."
+        },
+        {
+          "q": "Where does BLCK cashback get credited?",
+          "a": "HDFC automatically applies it against eligible card outstanding as statement credit. It does not offset finance charges. Posting dates, returns and EMI conversions can change what you see on the statement."
+        },
+        {
+          "q": "How much eligible Swiggy spend covers the standard annual fee?",
+          "a": "At 10%, ₹11,800 of eligible Swiggy purchases across the year would generate ₹1,180 in cashback if every purchase qualifies and stays within its billing-cycle cap. Compare against the priced renewal after 18% GST, or your own confirmed fee terms."
+        },
+        {
+          "q": "When does Dineout qualify for the 10% rate?",
+          "a": "Qualifying Dineout payments through Swiggy of at least ₹249 share the 10% cap with Food Delivery and Instamart. A restaurant payment outside the qualifying route does not qualify for this tier. HDFC’s current list does not include Genie."
+        },
+        {
+          "q": "Is Swiggy BLCK first-year free?",
+          "a": "HDFC lists a limited offer for eligible applications through the Swiggy app from 13 November 2026. The registration must match the mobile number held by HDFC, and recent Swiggy app sign-ups are excluded. Standard renewal fees can apply from year two."
+        }
+      ],
+      "capMath": {
+        "title": "The three cashback caps reset with your billing cycle",
+        "body": "Eligible Food Delivery, Instamart and Dineout use one ₹1,500 cap at 10%. Listed online spend including qualifying travel uses a separate ₹1,500 cap at 5%. Other eligible spend has its own ₹1,000 cap at 1%. Apply the minimum to each transaction before counting it.\n\nCashback follows posting dates. Refunds and EMI conversions can reverse it. Cleartrip and Nykaa instant discounts have separate terms and availability. Check the statement and confirm the merchant category on unfamiliar purchases.",
+        "examples": {
+          "columns": [
+            "Benefit",
+            "Rate and minimum",
+            "Limit or timing"
+          ],
+          "rows": [
+            [
+              "Eligible Swiggy app purchases",
+              "10%, ₹249 minimum per transaction",
+              "₹1,500 per billing cycle"
+            ],
+            [
+              "Listed online purchases",
+              "5%, ₹100 minimum per transaction",
+              "₹1,500 per billing cycle"
+            ],
+            [
+              "Other eligible purchases",
+              "1%, ₹100 minimum per transaction",
+              "₹1,000 per billing cycle"
+            ],
+            [
+              "Standard joining-fee waiver",
+              "₹75,000 eligible spending",
+              "First 90 days. Separate eligible first-year-free offer may apply."
+            ],
+            [
+              "Standard renewal-fee waiver",
+              "₹2 lakh eligible spending",
+              "Year before renewal"
+            ]
+          ]
+        },
+        "source": [
+          "HDFC Bank 12 November 2026 terms and first-year offer",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/combined-tncs-ornge-and-blck-1211.pdf"
+        ]
+      },
+      "avoidFor": [
+        {
+          "category": "Regular Zomato orders",
+          "reason": "Compare Axis Airtel’s eligible partner wallet benefit and route restrictions. BLCK’s 10% Swiggy rate does not cover Zomato.",
+          "altCard": "axis-airtel"
+        },
+        {
+          "category": "Airport lounge visits",
+          "reason": "Compare Axis Privilege’s spend-gated domestic lounge access and standard renewal fee.",
+          "altCard": "axis-privilege"
+        },
+        {
+          "category": "IndianOil fuel",
+          "reason": "Fuel is excluded from BLCK cashback. Compare the eligible IndianOil fuel earn and separate surcharge waiver.",
+          "altCard": "axis-iocl"
+        },
+        {
+          "category": "BigBasket and other non-Swiggy groceries",
+          "reason": "Do not assume the Instamart rate applies. Compare actual eligible payment routes. Airtel lists a separate Blinkit offer.",
+          "altCard": "axis-airtel"
+        }
+      ]
+    },
+    "hdfc-swiggy-ornge": {
+      "summary": "Earn 5% on eligible Swiggy orders and select online purchases. Both draw from the same ₹1,500 billing-cycle cap. Other eligible spending has its own 1% tier.",
+      "quickFacts": {
+        "waiver": "₹1.5 lakh in eligible annual spend on priced cards",
+        "lounge": "No standard lounge benefit listed"
+      },
+      "values": [
+        "Cashback card for Swiggy and select online purchases.",
+        "Mastercard World under the published ORNGE terms.",
+        "N/A on the standard card.",
+        "N/A on Mastercard World.",
+        "HDFC considers income, credit profile and location. Check the eligibility criteria for your application.",
+        "Confirm fees and eligibility with HDFC.",
+        "₹500 plus applicable tax on priced cards.",
+        "₹500 plus applicable tax from year two on priced cards.",
+        "₹1.5 lakh or more in eligible spend before renewal. Cash on Call, balance transfers and cash withdrawals are excluded.",
+        "Terms list eligible Swiggy-portal applications from 1 July 2026 and a separate limited offer for select corporate applicants through HDFC. Confirm the pricing offered.",
+        "Check HDFC’s current foreign-currency fees before spending abroad.",
+        "HDFC’s MITC lists a 1.75% charge plus tax for eligible INR transactions at overseas or internationally registered merchants.",
+        "See HDFC’s current finance-charge and late-payment schedule.",
+        "See HDFC’s current cash withdrawal fee and finance charges.",
+        "Up to 50 days, subject to submission and repayment terms.",
+        "Cashback posted to the card account.",
+        "1% on other eligible purchases of ₹100 or more.",
+        "5% on eligible Swiggy Food Delivery, Instamart and Dineout, and select listed online spending. ₹249 minimum per purchase.",
+        "Shared ₹1,500 cap on 5% earnings and separate ₹1,000 cap on the 1% tier per billing cycle.",
+        "Rent, fuel, jewellery, wallet loads, gift cards, government payments, gaming, education, EMI, SmartPay and SmartBuy are among the exclusions. Swiggy Money Wallet and Liquor are outside the 5% app tier.",
+        "Automatically offsets eligible card outstanding. Finance charges are excluded.",
+        "N/A for normal cashback. Check separate Cleartrip offer terms.",
+        "N/A for normal cashback.",
+        "N/A.",
+        "No separate request is needed for automatic cashback.",
+        "Check the issuer’s rules for pending cashback on cancellation or conversion.",
+        "12 months of Swiggy One after qualifying activation and in-app claim.",
+        "No standard recurring Swiggy One benefit verified.",
+        "Eligible ₹1.5 lakh annual spend can waive the standard renewal charge.",
+        "No standard domestic lounge benefit listed.",
+        "No standard international lounge benefit listed.",
+        "N/A with the standard lounge benefits.",
+        "No standard railway lounge access verified.",
+        "No separate international rewards tier listed.",
+        "No standard travel insurance verified.",
+        "No standard airline or hotel status verified.",
+        "Eligible in-app Dineout spend is in the shared 5% bucket. HDFC lists a separate birthday-week offer with its own conditions.",
+        "Listed online merchants such as BookMyShow can qualify under the 5% terms.",
+        "Listed channels and eligible merchant codes qualify. Cleartrip and Nykaa have separately conditional instant offers.",
+        "Fuel earns no cashback. No standard surcharge waiver verified on ORNGE.",
+        "HDFC lists Mastercard World golf benefits. Check current allowance and booking terms.",
+        "No standard concierge benefit verified.",
+        "12-month Swiggy One welcome membership subject to activation and claim.",
+        "Contactless payments are supported.",
+        "SmartEMI is available on eligible purchases. Check interest, fees and reward adjustments.",
+        "Check HDFC’s current balance transfer terms.",
+        "Use HDFC card controls to manage supported channels and transaction limits.",
+        "HDFC lists zero liability for eligible unauthorised transactions after prompt reporting.",
+        "No standard purchase protection verified.",
+        "No standard extended warranty verified."
+      ],
+      "sources": [
+        [
+          "HDFC Swiggy ORNGE product, pricing and benefits",
+          "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card"
+        ],
+        [
+          "HDFC ORNGE reward terms, Table 1.1 on PDF page 15",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/combined-tncs-ornge-and-blck-1211.pdf#page=15"
+        ],
+        [
+          "HDFC ORNGE limited fee offers and dates",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/fyf-offer-tncs.pdf"
+        ],
+        [
+          "HDFC Bank card fees and MITC",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Swiggy ORNGE + HDFC Swiggy BLCK",
+          "fee": "Compare the variants before paying for overlap",
+          "reason": "Both reward eligible Swiggy purchases. BLCK offers 10% on eligible app orders and separate Swiggy and select-online caps. Check the fee on the actual offer, as well as membership eligibility on conversion.",
+          "cardId": "hdfc-swiggy-blck"
+        },
+        {
+          "combo": "Swiggy ORNGE + Axis Airtel",
+          "fee": "₹1,000 in standard annual/renewal fees before taxes and waivers",
+          "reason": "Use ORNGE where its Swiggy or online rate applies. Check Axis Airtel’s separate Airtel Thanks bill rules and eligible partner wallet offers for Zomato or Blinkit.",
+          "cardId": "axis-airtel"
+        },
+        {
+          "combo": "Swiggy ORNGE + Amazon Pay ICICI",
+          "fee": "₹500 in standard annual/renewal fees before taxes and waivers",
+          "reason": "Compare your eligible Amazon rate, Prime status and remaining ORNGE cap. An eligible Amazon purchase can earn on the Amazon card without using ORNGE’s shared limit.",
+          "cardId": "amazon-icici"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is the ₹1,500 cashback cap shared?",
+          "a": "HDFC’s ORNGE table places eligible Swiggy and select online purchases under one ₹1,500 cap per billing cycle. The separate 1% tier has its own ₹1,000 cap."
+        },
+        {
+          "q": "Do all restaurant payments earn 5%?",
+          "a": "Eligible Food Delivery, Instamart and Dineout in the Swiggy app can earn 5% with a ₹249 transaction minimum. Direct restaurant payments do not automatically qualify."
+        },
+        {
+          "q": "Is HDFC Swiggy ORNGE lifetime free?",
+          "a": "HDFC’s terms list lifetime-free pricing on eligible applications via Swiggy from 1 July 2026. HDFC also publishes a separate limited corporate offer and a past first-year-free offer. Check the price on your own application or migration notice."
+        },
+        {
+          "q": "How do I claim Swiggy One?",
+          "a": "Activate your card and claim the membership inside the Swiggy app. HDFC lists 12 months for qualifying cardholders. An existing subscription or variant conversion can change when the claim becomes available."
+        },
+        {
+          "q": "Where does the cashback go?",
+          "a": "It is applied against eligible card outstanding and does not offset finance charges. Posting dates, refunds and reversals can affect the amount."
+        }
+      ],
+      "capMath": {
+        "title": "One cap for the two 5% groups",
+        "body": "HDFC’s Table 1.1 groups eligible Swiggy app purchases and select online purchases under one ₹1,500 limit per billing cycle. That limit is reached at ₹30,000 in eligible 5% spend. The purchase minimum still applies to each transaction. Cleartrip and Nykaa instant discounts run under their own conditions and are excluded from the worked example.\n\nOther eligible purchases have a separate 1% limit. The issuer uses the date a transaction posts. Refunds and reversals can reduce the credit.",
+        "examples": {
+          "columns": [
+            "Benefit",
+            "Earn or eligibility rule",
+            "Limit or timing"
+          ],
+          "rows": [
+            [
+              "Swiggy Food Delivery, Instamart and Dineout",
+              "5%, minimum ₹249 per transaction",
+              "Shares ₹1,500 with listed online purchases"
+            ],
+            [
+              "Listed online purchases",
+              "5%, minimum ₹249 per transaction",
+              "Uses the same ₹1,500 billing-cycle cap"
+            ],
+            [
+              "Other eligible purchases",
+              "1%, minimum ₹100 per transaction",
+              "Separate ₹1,000 per billing cycle"
+            ],
+            [
+              "Swiggy One",
+              "Claim after eligible card activation",
+              "12 months on qualifying issuance"
+            ],
+            [
+              "Standard renewal waiver",
+              "₹1.5 lakh in qualifying spend",
+              "Year before renewal on priced cards"
+            ]
+          ]
+        },
+        "source": [
+          "HDFC ORNGE reward terms, Table 1.1 on PDF page 15",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-ornge-hdfc-bank-credit-card/pdf/combined-tncs-ornge-and-blck-1211.pdf#page=15"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Swiggy Food Delivery, Instamart and Dineout",
+          "reason": "Use the app for orders of ₹249 or more and track the shared limit with eligible online purchases."
+        },
+        {
+          "category": "Select online merchants",
+          "reason": "Check HDFC’s list for eligible sellers and merchant codes. It includes selected electronics, travel and entertainment purchases."
+        },
+        {
+          "category": "Standard fee and membership",
+          "reason": "₹500 plus tax is ₹590 at 18% GST. ₹11,800 of eligible 5% spend, spread within caps, can cover that price before membership value. Confirm your actual fee and eligibility before renewal."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Higher eligible Swiggy spending",
+          "reason": "Compare BLCK’s 10% rate, separate caps and actual renewal charge. Check membership terms before converting.",
+          "altCard": "hdfc-swiggy-blck"
+        }
+      ]
+    },
+    "hdfc-tata-neu-plus": {
+      "summary": "Earn NeuCoins on eligible Tata purchases and claim the coins earned on your card in the Tata Neu app. A separate NeuPass bonus applies to selected routes, and RuPay UPI has its own rates and cap.",
+      "quickFacts": {
+        "waiver": "₹1 lakh in eligible annual spend",
+        "lounge": "1 domestic voucher per quarter after ₹50,000 eligible quarterly spend"
+      },
+      "values": [
+        "Co-branded Tata Neu rewards card.",
+        "Confirm the issued network. The HDFC lounge terms refer to Visa and RuPay, with credit card UPI on RuPay.",
+        "N/A on the standard card.",
+        "Eligible RuPay UPI earns 0.25% from HDFC. Eligible Tata Neu UPI ID payments can add 0.75%, under the 500-NeuCoin calendar-month limit.",
+        "HDFC lists income and age requirements for salaried and self-employed applicants. Approval depends on its assessment.",
+        "Check HDFC’s add-on conditions. The primary cardholder’s registered number controls NeuPass eligibility.",
+        "₹499 plus applicable tax on standard pricing.",
+        "₹499 plus applicable tax on standard pricing.",
+        "₹1 lakh or more of eligible spending during the year before renewal.",
+        "Limited HDFC digital offer from 10 November 2026 to 31 January 2027 for eligible new customers applying without bank staff assistance. Confirm the offer before applying.",
+        "Check HDFC’s current foreign-currency fees before spending abroad.",
+        "HDFC’s MITC lists a 1.75% charge plus tax for eligible INR transactions at overseas or internationally registered merchants.",
+        "See HDFC’s current finance-charge and late-payment schedule.",
+        "See HDFC’s current cash withdrawal fee and finance charges.",
+        "Refer to HDFC’s MITC. The available period depends on posting date and repayment.",
+        "NeuCoins redeemable on qualifying Tata partner purchases.",
+        "1% on eligible non-Tata and merchant EMI spending. UPI has a separate earn route.",
+        "2% on eligible non-EMI Tata partner spend. Selected NeuPass purchases can add 5% when the specified route and enrolment rules are met.",
+        "Grocery up to 1,000 per month. UPI up to 500 per calendar month. Utility, telecom/cable and insurance each have a 2,000-NeuCoin monthly limit.",
+        "Fuel, rent, wallets, government payments, third-party education payments and online skill gaming are among the exclusions. Select Tata brands are ineligible for the extra NeuPass bonus.",
+        "N/A for NeuCoins.",
+        "Check eligible Tata travel partners, such as Air India Express and IHCL, and their booking rules.",
+        "No separate general rewards catalogue verified. Use eligible Tata partner redemption routes.",
+        "N/A for NeuCoins.",
+        "No separate claim fee listed. HDFC currently lists a minimum of 100 NeuCoins per claim.",
+        "Claim within 12 months of the earning statement. After credit, check the separate validity shown in Tata Neu. Promotions follow their own dates.",
+        "499 NeuCoins on eligible paid cards after the first qualifying transaction within 30 days. Claim within the issuer window. Free variants are excluded.",
+        "No standard recurring bonus verified.",
+        "₹50,000 of eligible quarterly spend for a lounge voucher. ₹1 lakh of eligible yearly spend for fee waiver.",
+        "One eligible lounge voucher per calendar quarter after ₹50,000 eligible spend. Claim within 120 days of qualification and use within 180 days of voucher issuance.",
+        "No standard international lounge access listed.",
+        "No standard guest allowance verified.",
+        "No standard railway lounge access verified.",
+        "Check overseas acceptance and foreign-currency charges for your issued network.",
+        "No standard travel insurance verified.",
+        "No standard airline or hotel status verified.",
+        "No standard dining-specific rate listed. Eligible Tata brand terms may apply.",
+        "No standard movie ticket benefit verified.",
+        "Selected NeuPass routes can add 5%. Some partner routes require activation before purchase.",
+        "1% surcharge waiver on fuel transactions of ₹400–₹5,000, up to ₹250 per statement cycle. Fuel earns no NeuCoins.",
+        "No standard golf benefit verified.",
+        "No standard concierge benefit verified.",
+        "NeuPass enrolment and matching mobile numbers apply to selected extra earnings.",
+        "Contactless payments are supported.",
+        "SmartEMI is available on eligible purchases. Check interest, fees and reward adjustments.",
+        "Check HDFC’s current balance transfer terms.",
+        "Use HDFC card controls to manage supported channels and transaction limits.",
+        "HDFC lists zero liability for eligible unauthorised transactions after prompt reporting.",
+        "No standard purchase protection verified.",
+        "No standard extended warranty verified."
+      ],
+      "sources": [
+        [
+          "HDFC Tata Neu Plus product, fees and lounge terms",
+          "https://www.hdfc.bank.in/credit-cards/tata-neu-plus-hdfc-bank-credit-card"
+        ],
+        [
+          "HDFC NeuCoins claim and redemption notice",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdfs/TataNeuCC_neucoins_Claim.pdf"
+        ],
+        [
+          "HDFC eligible Tata partners",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf"
+        ],
+        [
+          "HDFC NeuPass activation and extra rewards terms",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/tata-neu-pass-neucoins-tnc.pdf"
+        ],
+        [
+          "HDFC Bank card fees and MITC",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Tata Neu Plus + Amazon Pay ICICI",
+          "fee": "₹499 in standard annual fees before tax and waivers",
+          "reason": "Use Tata Neu Plus for qualifying BigBasket, Croma, Westside or Tata 1mg purchases. Compare Amazon Pay ICICI for Amazon orders according to Prime status and exclusions.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "Tata Neu Plus + ICICI HPCL Coral",
+          "fee": "₹999 in standard annual fees before tax and waivers",
+          "reason": "Use Tata Neu Plus where Tata rewards qualify. Check HPCL Coral’s eligible fuel route, surcharge waiver and limits for petrol purchases.",
+          "cardId": "icici-hpcl-coral"
+        },
+        {
+          "combo": "Tata Neu Plus or Tata Neu Infinity",
+          "fee": "Compare ₹499 and ₹1,499 standard renewal fees before tax",
+          "reason": "Consider Infinity as an upgrade when the extra Tata-brand earnings and benefits you would use cover the difference. Check caps and the actual offer.",
+          "cardId": "hdfc-tata-neu-infinity"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do the NeuCoins I earn on the card expire?",
+          "a": "For statements from 25 November 2026, the primary cardholder must claim card-earned NeuCoins in Tata Neu within 12 months of the earning statement. After credit, they have their own validity window shown in the app. Welcome and promotional coins have separate terms."
+        },
+        {
+          "q": "Can I use Tata Neu Plus overseas?",
+          "a": "International acceptance and controls depend on the issued network. Check acceptance and the applicable foreign currency charge before travelling. The extra NeuPass award has its own eligible brands and routes."
+        },
+        {
+          "q": "Is the full 7% automatic?",
+          "a": "The card earns 2% on eligible non-EMI purchases at Tata partners. The additional 5% requires qualifying NeuPass purchases and matching mobile numbers. Certain partner routes require prior activation. A listed Tata partner can qualify for the 2% component without the extra 5%."
+        },
+        {
+          "q": "What is the annual fee waiver condition?",
+          "a": "The standard ₹499 renewal fee is waived after ₹1 lakh or more of eligible spending in the year before renewal. The quarterly lounge threshold and eligible new-customer free-card offer have separate terms."
+        },
+        {
+          "q": "How do I claim and spend NeuCoins?",
+          "a": "Sign in with your bank-registered number and open NeuCard, then Claim NeuCoins. HDFC lists a 100-coin minimum and up to three successful claims per day. New coins become claimable within seven working days of the statement and can take another seven working days to credit. Each credited coin saves ₹1 on eligible partner purchases."
+        },
+        {
+          "q": "Does Tanishq earn the additional 5%?",
+          "a": "HDFC excludes Tanishq from the additional NeuPass 5%. Its partner list includes Tanishq for eligible Tata partner card earn. Confirm the purchase route, EMI status and any restrictions before relying on a rate."
+        },
+        {
+          "q": "How is Tata Neu UPI different from a card payment?",
+          "a": "Using an eligible linked RuPay card through UPI earns 0.25% from HDFC, with a possible additional 0.75% via an eligible Tata Neu UPI ID. A bank-account UPI payment follows any separate app offer, and the card’s standard partner rates do not automatically apply to the UPI route."
+        }
+      ],
+      "capMath": {
+        "title": "NeuCoins caps and the claim deadline",
+        "body": "The RuPay UPI limit is 500 NeuCoins per calendar month. Grocery earnings have a 1,000-NeuCoin monthly ceiling. Utility, telecom/cable and insurance have separate 2,000-NeuCoin limits. These HDFC earning caps are separate from any NeuPass partner benefit.\n\nSince 25 November 2026, ordinary card-earned NeuCoins need a manual claim. Check NeuCard after the statement posts. The app shows the claimable balance after reversals or earlier claims. Eligible credits in your Tata Neu account then have their own expiry.",
+        "examples": {
+          "columns": [
+            "Benefit",
+            "Earn or eligibility rule",
+            "Limit or timing"
+          ],
+          "rows": [
+            [
+              "Eligible RuPay UPI",
+              "0.25% card earn, plus 0.75% via eligible Tata Neu UPI ID",
+              "500 NeuCoins per calendar month"
+            ],
+            [
+              "Grocery card earn",
+              "Eligible purchase and merchant coding",
+              "1,000 NeuCoins per month"
+            ],
+            [
+              "Utility, telecom/cable and insurance",
+              "Each spend group has its own cap",
+              "2,000 NeuCoins per group per month"
+            ],
+            [
+              "Card-earned NeuCoins claim",
+              "100 coins per claim under published terms. Up to 3 successful claims daily.",
+              "Within 12 months of the earning statement"
+            ],
+            [
+              "Domestic lounge voucher",
+              "₹50,000 in qualifying spend",
+              "One per calendar quarter, up to four per year"
+            ]
+          ]
+        },
+        "source": [
+          "HDFC NeuCoins claim and redemption notice",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdfs/TataNeuCC_neucoins_Claim.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "BigBasket groceries",
+          "reason": "Compare eligible partner card earn and any separate NeuPass grocery offer. Check the 1,000-NeuCoin card grocery cap and confirm the qualifying basket in Tata Neu."
+        },
+        {
+          "category": "Croma electronics",
+          "reason": "Check both the cash price and the eligible card or NeuPass route. A merchant EMI purchase follows its own reward rule."
+        },
+        {
+          "category": "Tata 1mg orders",
+          "reason": "Tata 1mg appears on HDFC’s partner list. Confirm the product, payment route and any extra NeuPass benefit on the order."
+        },
+        {
+          "category": "Westside clothing",
+          "reason": "Check the partner and activation terms for the purchase channel. Card-earned NeuCoins must be claimed before redemption."
+        },
+        {
+          "category": "Air India and Air India Express flights",
+          "reason": "HDFC lists both as partners. Air India is excluded from the extra 5% in the card terms. Check each carrier’s eligible booking channel and current app offer."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Amazon and Flipkart shopping",
+          "reason": "Compare dedicated merchant cards. Prime status and the merchant’s exclusions affect the Amazon Pay ICICI rate.",
+          "altCard": "amazon-icici"
+        },
+        {
+          "category": "Fuel and utility payments",
+          "reason": "Tata Neu Plus earns no NeuCoins on fuel. It has a surcharge waiver within limits and separate utility reward rules. Compare HPCL Super Saver on eligible fuel routes.",
+          "altCard": "icici-hpcl-super-saver"
+        },
+        {
+          "category": "Dining and restaurant spending",
+          "reason": "For frequent restaurant orders, compare ORNGE or BLCK on eligible Swiggy and Dineout spend with their minimums and caps.",
+          "altCard": "hdfc-swiggy-ornge"
+        },
+        {
+          "category": "Broad spending outside Tata",
+          "reason": "Compare the actual reward and redemption terms of a general-purpose card such as IDFC FIRST Millennia.",
+          "altCard": "idfc-millennia"
+        }
+      ]
+    },
+    "hdfc-tata-neu-infinity": {
+      "summary": "Infinity gives 5% in NeuCoins on eligible Tata partner purchases, with a separate 5% NeuPass bonus on selected routes. Claim card-earned coins in the Tata Neu app and track lounge voucher eligibility separately.",
+      "quickFacts": {
+        "waiver": "₹3 lakh in eligible annual spend",
+        "lounge": "2 domestic vouchers per qualifying quarter",
+        "network": "Visa or RuPay"
+      },
+      "values": [
+        "Premium Tata Neu rewards card.",
+        "Visa or RuPay under HDFC’s lounge terms. Confirm the variant issued.",
+        "N/A on the standard card.",
+        "Eligible UPI earns 0.5% from HDFC. An eligible Tata Neu UPI ID can add 1%, subject to the 500-NeuCoin monthly cap.",
+        "HDFC lists ₹1 lakh monthly income for salaried applicants or ITR above ₹12 lakh for self-employed applicants. Age and credit checks apply.",
+        "Check HDFC’s add-on conditions. The primary cardholder’s registered number controls NeuPass eligibility.",
+        "₹1,499 plus applicable tax on standard pricing.",
+        "₹1,499 plus applicable tax on standard pricing.",
+        "₹3 lakh or more of eligible spending before renewal.",
+        "The public product page describes an expired 2024 offer. Check your own approval for any personalised pricing.",
+        "Check HDFC’s current foreign-currency fees before spending abroad.",
+        "HDFC’s MITC lists a 1.75% charge plus tax for eligible INR transactions at overseas or internationally registered merchants.",
+        "See HDFC’s current finance-charge and late-payment schedule.",
+        "See HDFC’s current cash withdrawal fee and finance charges.",
+        "Refer to HDFC’s MITC. The available period depends on posting date and repayment.",
+        "NeuCoins redeemable on qualifying Tata partner purchases.",
+        "1.5% on eligible non-Tata and merchant EMI. Separate terms apply to RuPay UPI.",
+        "5% on eligible non-EMI Tata partners. Selected NeuPass routes can add another 5%, with their own activation, merchant and account rules.",
+        "500 NeuCoins per calendar month on UPI. Separate 2,000-NeuCoin limits for grocery, utility, telecom/cable and insurance. 50,000 per statement cycle for categories without their own cap.",
+        "Fuel, rent, wallets, government payments, third-party education payments and online skill gaming are among the exclusions. Select Tata brands are ineligible for the extra NeuPass bonus.",
+        "N/A for NeuCoins.",
+        "Check eligible Tata travel partners, such as Air India Express and IHCL, and their booking rules.",
+        "No separate general rewards catalogue verified. Use eligible Tata partner redemption routes.",
+        "N/A for NeuCoins.",
+        "No separate claim fee listed. HDFC currently lists a minimum of 100 NeuCoins per claim.",
+        "Claim within 12 months of the earning statement. After credit, check the separate validity shown in Tata Neu. Promotions follow their own dates.",
+        "1,499 NeuCoins on eligible paid cards after the first qualifying transaction within 30 days. Claim in the app. Free variants are excluded.",
+        "No standard recurring bonus verified.",
+        "₹50,000 eligible quarterly spend for domestic lounge vouchers. ₹3 lakh in eligible yearly spend for renewal waiver.",
+        "Two vouchers per qualifying calendar quarter (up to eight per year) after ₹50,000 eligible same-quarter spend. Claim within the stated window.",
+        "Up to four outside India, one per quarter, under variant-specific terms. Visa uses Priority Pass on request and RuPay has its own lounge list.",
+        "No complimentary guest allowance verified. HDFC lists US$27 plus GST per Priority Pass guest visit.",
+        "No standard railway lounge access verified.",
+        "Check overseas acceptance and foreign-currency charges for your issued network.",
+        "HDFC lists up to ₹1 crore accidental air death cover and ₹15 lakh emergency overseas hospitalisation. See insurer eligibility, exclusions and claim terms.",
+        "No standard airline or hotel status verified.",
+        "No standard dining-specific rate listed. Eligible Tata brand terms may apply.",
+        "No standard movie ticket benefit verified.",
+        "Selected NeuPass routes can add 5%. Some partner routes require activation before purchase.",
+        "1% waiver on eligible ₹400–₹5,000 fuel purchases, capped at ₹500 per statement cycle. Fuel earns no NeuCoins.",
+        "No standard golf benefit verified.",
+        "No standard concierge benefit verified.",
+        "NeuPass enrolment and matching mobile numbers apply to selected extra earnings.",
+        "Contactless payments are supported.",
+        "SmartEMI is available on eligible purchases. Check interest, fees and reward adjustments.",
+        "Check HDFC’s current balance transfer terms.",
+        "Use HDFC card controls to manage supported channels and transaction limits.",
+        "Report immediately. HDFC lists lost-card cover up to ₹9 lakh, subject to its terms.",
+        "No standard purchase protection verified.",
+        "No standard extended warranty verified."
+      ],
+      "sources": [
+        [
+          "HDFC Tata Neu Infinity product and fees",
+          "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card"
+        ],
+        [
+          "HDFC Tata Neu Infinity card terms and eligible brands",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-infinity-credit-card/pdf/tata_neu_infinity_card_tnc.pdf"
+        ],
+        [
+          "HDFC earning and redemption FAQ",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-infinity-credit-card/pdf/tata_neu_infinity_card_faq.pdf"
+        ],
+        [
+          "HDFC NeuCoins claim and redemption notice",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdfs/TataNeuCC_neucoins_Claim.pdf"
+        ],
+        [
+          "HDFC domestic lounge voucher terms",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-infinity-credit-card/pdf/milestone_lounge_tataneu-cc.pdf"
+        ],
+        [
+          "HDFC NeuPass eligibility and activation",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/tata-neu-pass-neucoins-tnc.pdf"
+        ],
+        [
+          "HDFC Diners Club Privilege lounge changes",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/common/Credit-Cards/Diners-Privilege-Product-Feature-Change.pdf"
+        ],
+        [
+          "HDFC Bank card fees and MITC",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Tata Neu Infinity + Amazon Pay ICICI",
+          "fee": "₹1,499 in standard annual fees before tax and waivers",
+          "reason": "Use Infinity on qualifying Tata partners and compare Amazon Pay ICICI for eligible Amazon orders. Its rate depends on Prime status and the purchase.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "Tata Neu Infinity + ICICI HPCL Super Saver",
+          "fee": "₹1,999 in standard annual fees before taxes and waivers",
+          "reason": "Infinity has a limited surcharge waiver and earns no NeuCoins on fuel. Super Saver has a separate qualifying HPCL route, caps and redemption terms.",
+          "cardId": "icici-hpcl-super-saver"
+        },
+        {
+          "combo": "Tata Neu Infinity + HDFC Diners Club Privilege",
+          "fee": "Compare each card’s renewal cost and any waiver",
+          "reason": "Consider the dining benefits you would use and compare lounge eligibility on both cards. Diners Privilege requires ₹60,000 of qualifying spend in the preceding calendar quarter for its vouchers; Infinity’s domestic milestone uses the same quarter.",
+          "cardId": null
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I need NeuPass to earn 10%?",
+          "a": "The card can earn 5% on qualifying non-EMI Tata partner spending. The extra 5% uses selected NeuPass routes. Log in with the primary cardholder’s registered number and check whether that partner needs activation before purchase."
+        },
+        {
+          "q": "Which Tata purchases miss the extra 5%?",
+          "a": "HDFC excludes Tata Pay bill payments, Tanishq, cult.fit, Air India and Tata Play from the additional 5%. Some can still earn the standard eligible partner card rate."
+        },
+        {
+          "q": "What happens to NeuCoins if I close the card?",
+          "a": "Since 25 November 2026, claim ordinary card-earned coins before closure. HDFC says claims are unavailable on closed or blocked cards. Once they’re in your Tata Neu account, use its displayed balance and expiry."
+        },
+        {
+          "q": "Does the ₹50,000 lounge spend target reset each quarter?",
+          "a": "Yes. Domestic vouchers use qualifying spending in the same calendar quarter. Once qualified, claim within HDFC’s window. International access has its own network-specific rules."
+        },
+        {
+          "q": "Can NeuCoins transfer to airline miles?",
+          "a": "There is no published airline-miles transfer route. You can use credited NeuCoins on eligible Tata partners at ₹1 in savings per coin. Booking and redemption eligibility differ by merchant."
+        },
+        {
+          "q": "Which network should I check for travel or UPI?",
+          "a": "HDFC publishes lounge rules for Visa and RuPay. Confirm the network on your issued card. Only the eligible RuPay version follows the credit-card UPI earning route."
+        },
+        {
+          "q": "Does Infinity earn enough extra to justify its fee over Plus?",
+          "a": "On ₹5,000 per month of eligible non-EMI Tata purchases, the 5% versus 2% card rates differ by 150 NeuCoins a month before caps. Over a year that’s 1,800 coins, worth up to ₹1,800 in eligible partner savings. Compare actual fees, use of coins and lounge access. Keeping the fee difference in savings or a deposit has no merchant redemption requirement."
+        },
+        {
+          "q": "How do I claim ordinary card-earned NeuCoins?",
+          "a": "Use your bank-registered number to sign in to Tata Neu, then open NeuCard and choose Claim NeuCoins. Balances generally appear within seven working days of the statement, and credit can take another seven. File within 12 months of the earning statement. The published minimum is 100 coins per claim, up to three successful requests per day."
+        }
+      ],
+      "capMath": {
+        "title": "The NeuCoin caps and lounge voucher use different clocks",
+        "body": "Grocery, utility, telecom/cable and insurance each have a 2,000-NeuCoin monthly limit. RuPay UPI has a separate 500-NeuCoin calendar-month limit. HDFC’s 50,000-NeuCoin statement-cycle ceiling covers categories without a separate fair-usage cap. Check partner eligibility and any NeuPass terms separately.\n\nThe domestic lounge milestone uses the calendar quarter. Card-earned coins can be claimed within 12 months of the statement in which they were earned. Once transferred, check their new expiry in Tata Neu.",
+        "examples": {
+          "columns": [
+            "Benefit",
+            "Earn or eligibility rule",
+            "Limit or timing"
+          ],
+          "rows": [
+            [
+              "Grocery",
+              "Eligible grocery card rewards",
+              "2,000 NeuCoins per month"
+            ],
+            [
+              "Utility, telecom/cable and insurance",
+              "Separate eligible groups",
+              "2,000 NeuCoins per group per month"
+            ],
+            [
+              "Eligible RuPay UPI",
+              "0.5% card earn and up to 1% extra with eligible Tata Neu UPI ID",
+              "500 NeuCoins per calendar month"
+            ],
+            [
+              "Other eligible earning",
+              "Categories without their own fair-usage cap",
+              "50,000 NeuCoins per statement cycle"
+            ],
+            [
+              "Domestic airport lounge",
+              "₹50,000 eligible same-quarter spend",
+              "Two vouchers each qualifying calendar quarter"
+            ],
+            [
+              "Card-earned NeuCoins",
+              "Separate claim before redemption",
+              "Within 12 months of the earning statement"
+            ]
+          ]
+        },
+        "source": [
+          "HDFC earning and redemption FAQ",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-infinity-credit-card/pdf/tata_neu_infinity_card_faq.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "BigBasket groceries",
+          "reason": "Confirm the eligible basket, merchant route and remaining 2,000-NeuCoin grocery cap. Only independently qualifying purchases earn the extra NeuPass rate."
+        },
+        {
+          "category": "Croma electronics and appliances",
+          "reason": "Eligible non-EMI spend can earn 5% in card NeuCoins. Check the separate NeuPass activation and purchase terms before counting another 5%."
+        },
+        {
+          "category": "Tata 1mg healthcare purchases",
+          "reason": "Tata 1mg is an eligible partner. Verify the products and checkout route because not every item qualifies for an extra award."
+        },
+        {
+          "category": "Westside and Tata CLiQ fashion",
+          "reason": "Compare the actual price and applicable reward. Claim card-earned coins before using them on eligible Tata purchases."
+        },
+        {
+          "category": "Calendar-quarter lounge vouchers",
+          "reason": "Value lounge visits at what you would actually pay. Track ₹50,000 in eligible spending each quarter and claim any vouchers you qualify for."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Tanishq jewellery",
+          "reason": "Tanishq is excluded from the extra NeuPass 5%. HDFC includes Tanishq on the eligible Tata card earn list under its fair-usage terms. Check the exact purchase before comparing another card."
+        },
+        {
+          "category": "Flights outside the Tata network",
+          "reason": "Compare Axis Atlas’s qualifying direct airline and Travel EDGE routes. Check value by redemption route.",
+          "altCard": "axis-atlas"
+        },
+        {
+          "category": "OTT and Tata Play subscriptions",
+          "reason": "Tata Play is excluded from the extra 5%. Compare Axis Flipkart’s current fee and reward terms on the subscription merchant.",
+          "altCard": "axis-flipkart"
+        },
+        {
+          "category": "General offline shopping and dining",
+          "reason": "Compare SBI Cashback where eligible. Its online and offline cashback have separate caps and exclusions.",
+          "altCard": "sbi-cashback"
+        }
+      ]
+    },
+    "hdfc-moneyback-plus": {
+      "summary": "MoneyBack+ earns 10X CashPoints on five named merchants and 2 CashPoints per ₹200 on other eligible purchases. Check the earning cap and redemption value before treating points as cashback.",
+      "quickFacts": {
+        "waiver": "₹50,000 in eligible annual spend",
+        "lounge": "No standard lounge benefit listed",
+        "network": "Check issued network",
+        "rateLabel": "Named-merchant rate",
+        "rateValue": "20 per ₹200",
+        "rateNote": "CashPoints on eligible purchases, before the cap"
+      },
+      "values": [
+        "Entry-level HDFC CashPoints card.",
+        "HDFC’s terms cover RuPay and refer to Visa and Mastercard merchant coding. Confirm the issued network.",
+        "N/A on the standard card.",
+        "Eligible RuPay UPI earns 2 CashPoints per ₹200, capped at 500 per calendar month.",
+        "HDFC lists salaried monthly income above ₹20,000 or self-employed annual ITR above ₹6 lakh. Age and approval conditions apply.",
+        "Check current availability and terms with HDFC.",
+        "₹500 plus applicable tax on standard pricing.",
+        "₹500 plus applicable tax on standard pricing.",
+        "₹50,000 in eligible spend in the year before renewal.",
+        "No blanket offer verified. Check your individual pricing.",
+        "Check HDFC’s current foreign-currency fees before spending abroad.",
+        "HDFC’s MITC lists a 1.75% charge plus tax for eligible INR transactions at overseas or internationally registered merchants.",
+        "See HDFC’s current finance-charge and late-payment schedule.",
+        "See HDFC’s current cash withdrawal fee and finance charges.",
+        "Up to 50 days depending on the merchant submission date and repayment terms.",
+        "CashPoints with statement, travel, catalogue and eligible air-mile redemption routes.",
+        "2 CashPoints per ₹200 on other eligible spends. ₹0.20 per point on statement credit gives 0.20% before fees.",
+        "20 CashPoints per ₹200 at eligible Amazon, BigBasket, Flipkart, Reliance Smart SuperStore and Swiggy merchant IDs.",
+        "10X capped at 2,500 CashPoints per calendar month. The overall statement-cycle ceiling is 15,000. Separate category and UPI ceilings apply.",
+        "Fuel, rent, government, EMI, wallet, gift and prepaid loads are among the exclusions. Third-party education payments are excluded.",
+        "HDFC’s product page lists ₹0.20 per point and requires a ₹500 equivalent balance. A redemption charge applies.",
+        "Up to ₹0.25 per CashPoint on eligible SmartBuy flights or hotels. Points pay up to half the booking. Monthly limit applies.",
+        "Up to ₹0.25 per CashPoint. Selected vouchers or products allow up to 70% payment in points. Handling fees apply.",
+        "HDFC’s product page lists 0.25 air miles per CashPoint. Check current partners and terms.",
+        "₹50 plus applicable tax for statement credit and ₹99 plus applicable tax for catalogue requests.",
+        "Two years from accumulation, subject to programme terms.",
+        "500 CashPoints if the joining fee is paid.",
+        "The card terms list 500 CashPoints if the renewal fee is paid.",
+        "₹500 eligible gift voucher after ₹50,000 qualifying spend in a calendar quarter.",
+        "No standard domestic lounge access listed.",
+        "No standard international lounge access listed.",
+        "N/A with standard lounge benefits.",
+        "No standard railway lounge access verified.",
+        "HDFC lists a separately activated Global Value Proposition with its own cashback, spend milestones and fees. Check programme terms.",
+        "No standard travel insurance verified.",
+        "No standard airline or hotel status verified.",
+        "HDFC lists a Swiggy Dineout offer, subject to current coupon and booking terms.",
+        "No standard movie ticket benefit verified.",
+        "Eligible SmartBuy or PayZapp purchases use the standard point rule unless a separate offer applies.",
+        "1% waiver on qualifying ₹400–₹5,000 fuel purchases, up to ₹250 per statement cycle. Fuel earns no CashPoints.",
+        "No standard golf benefit verified.",
+        "No standard concierge benefit verified.",
+        "No standard subscription benefit verified.",
+        "Contactless payments are supported.",
+        "SmartEMI is available on eligible purchases. Check interest, fees and reward adjustments.",
+        "Check HDFC’s current balance transfer terms.",
+        "Use HDFC card controls to manage supported channels and transaction limits.",
+        "HDFC lists zero liability for eligible unauthorised transactions after prompt reporting.",
+        "No standard purchase protection verified.",
+        "No standard extended warranty verified."
+      ],
+      "sources": [
+        [
+          "HDFC MoneyBack+ product, fees and statement-credit value",
+          "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card"
+        ],
+        [
+          "HDFC MoneyBack+ CashPoints and limits, effective 15 May 2026",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf"
+        ],
+        [
+          "HDFC May 2026 reward changes",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf"
+        ],
+        [
+          "HDFC MoneyBack+ fee schedule",
+          "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card/fees-and-charges"
+        ],
+        [
+          "HDFC Bank card fees and MITC",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "MoneyBack+ + Amazon Pay ICICI",
+          "fee": "₹500 in standard annual fees before tax and waivers",
+          "reason": "Compare Amazon Pay ICICI for eligible Amazon orders and the MoneyBack+ voucher or merchant rewards elsewhere. The 10X tier uses a shared limit, and CashPoints require eligible redemption.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "MoneyBack+ + IDFC FIRST Millennia",
+          "fee": "₹500 in standard annual fees before tax and waivers",
+          "reason": "Compare user-specific value on general retail and online spending. IDFC FIRST Millennia has points tiers, exclusions and redemption rules of its own.",
+          "cardId": "idfc-millennia"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much is one MoneyBack+ CashPoint worth?",
+          "a": "HDFC’s product page shows ₹0.20 as statement credit, up to ₹0.25 for eligible catalogue or travel redemption, and 0.25 air miles. For cashback, check the minimum balance and fee before placing the request."
+        },
+        {
+          "q": "Can I upgrade from MoneyBack+?",
+          "a": "Check eligible upgrade offers in HDFC NetBanking or ask the bank about options such as Millennia, Regalia Gold or Tata Neu Plus. Approval depends on the bank. Compare fees and how any existing points transfer."
+        },
+        {
+          "q": "How is the annual fee waived?",
+          "a": "HDFC lists a ₹500 renewal fee plus tax and waives it on ₹50,000 or more of eligible spending in the preceding year. The quarterly voucher uses a separate qualifying-spend period."
+        },
+        {
+          "q": "Does MoneyBack+ offer no-cost EMI?",
+          "a": "Check the specific merchant offer, processing fee, tax and instalment terms at checkout. HDFC’s current terms exclude EMI from standard CashPoints and the former 5X EMI feature was removed."
+        },
+        {
+          "q": "Does MoneyBack+ include airport lounges?",
+          "a": "HDFC does not list a standard domestic or international lounge allowance. Compare Tata Neu Plus if you can meet its quarterly domestic voucher threshold."
+        },
+        {
+          "q": "Can MoneyBack+ earn on UPI?",
+          "a": "Eligible RuPay UPI purchases earn 2 CashPoints per ₹200, capped at 500 per calendar month. Check your issued network and the eligible merchant route."
+        }
+      ],
+      "capMath": {
+        "title": "Track the merchant cap before converting CashPoints to rupees",
+        "body": "HDFC’s May 2026 terms give 20 CashPoints per ₹200 on eligible non-EMI purchases at the five named merchants. The shared 2,500-CashPoint cap is reached at ₹25,000 if the purchases earn in complete ₹200 blocks and no narrower category limit applies. The terms say extra spending over this tier’s cap does not earn within that feature.\n\nThe broader 15,000-CashPoint limit uses a statement cycle. Check the calendar-month caps and transaction settlement, as well as the fee and minimum for your redemption route.",
+        "examples": {
+          "columns": [
+            "Benefit",
+            "Earn or eligibility rule",
+            "Limit or timing"
+          ],
+          "rows": [
+            [
+              "Five named merchants",
+              "20 CashPoints per ₹200 in complete blocks",
+              "2,500 CashPoints per calendar month"
+            ],
+            [
+              "Card reward earning",
+              "Overall CashPoints cap",
+              "15,000 per statement cycle"
+            ],
+            [
+              "Grocery and utilities",
+              "Separate category caps and merchant coding",
+              "1,000 grocery and 2,000 utility per month"
+            ],
+            [
+              "Eligible RuPay UPI",
+              "2 CashPoints per ₹200",
+              "500 CashPoints per calendar month"
+            ],
+            [
+              "Quarterly gift voucher",
+              "₹50,000 qualifying calendar-quarter spend",
+              "₹500 voucher. Claim under issuer terms."
+            ]
+          ]
+        },
+        "source": [
+          "HDFC MoneyBack+ CashPoints and limits, effective 15 May 2026",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Fee waiver on regular spending",
+          "reason": "Check which purchases count toward the ₹50,000 annual renewal threshold. The ₹500 quarterly voucher is a separate milestone."
+        },
+        {
+          "category": "Named-merchant purchases",
+          "reason": "Track settlement across the five merchants and use the statement or travel conversion value when comparing alternatives."
+        },
+        {
+          "category": "Existing HDFC customers",
+          "reason": "Use NetBanking or MyCards to manage your card and check upgrade eligibility. An upgrade depends on the bank."
+        },
+        {
+          "category": "Backup card and account management",
+          "reason": "If you already use HDFC banking, check statements, card settings and repayment options in its tools."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Amazon shopping",
+          "reason": "Compare the eligible Amazon Pay ICICI rate against MoneyBack+ after the shared cap and redemption fee.",
+          "altCard": "amazon-icici"
+        },
+        {
+          "category": "Everyday retail",
+          "reason": "Compare IDFC FIRST Millennia’s actual points tiers, fees and redemption.",
+          "altCard": "idfc-millennia"
+        },
+        {
+          "category": "Travel bookings",
+          "reason": "Compare the eligible MakeMyTrip ICICI routes, rewards and expiry rules.",
+          "altCard": "icici-mmt"
+        },
+        {
+          "category": "Fuel purchases",
+          "reason": "MoneyBack+ waives a limited surcharge. It does not earn fuel points. Compare eligible HPCL Coral fuel rewards and the surcharge-waiver conditions.",
+          "altCard": "icici-hpcl-coral"
+        }
+      ]
     }
   }
 }
