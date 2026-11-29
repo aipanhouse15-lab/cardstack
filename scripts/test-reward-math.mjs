@@ -95,7 +95,7 @@ assert.match(card('icici-sapphiro').sourceUrl,/sapphiro-card$/);
 assert.ok(!card('icici-rubyx').pros.some(p=>p.includes('BOGO')));
 assert.match(card('icici-hpcl-coral').pointsInfo,/minimum qualifying purchase ₹500/);
 assert.match(card('icici-hpcl-coral').lounge,/None/);
-assert.match(card('icici-hpcl-super-saver').pointsInfo,/400 points\/month/);
+assert.match(card('icici-hpcl-super-saver').pointsInfo,/400 points per statement cycle/);
 assert.match(card('icici-emeralde').network,/not Emeralde Private Metal/);
 for(const c of CARDS) {
   for(const spend of [0,1,10000,1000000]) {

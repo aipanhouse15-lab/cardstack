@@ -2,6 +2,60 @@ import Link from "next/link";
 import details from "@/data/featured-card-details.json";
 
 export function CardCashbackExample({ cardId }) {
+  if (cardId === "icici-mmt") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">The same spend earns differently by booking type</h2>
+        <p>An eligible ₹20,000 MakeMyTrip hotel booking earns 1,200 myCash. A separate ₹20,000 flight booking earns 600 if eligible. An overseas purchase outside MakeMyTrip earns none under the 10 November terms.</p>
+        <p>That’s <strong>1,800 myCash</strong> for the two eligible bookings, assuming the full amounts were charged to the card. New rewards expire two years from credit.</p>
+      </section>
+    );
+  }
+  if (cardId === "icici-hpcl-super-saver") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What ₹6,000 of HPCL fills earns after the cap</h2>
+        <p>Three eligible ₹2,000 fills in one month would earn ₹240 at 4% before the cap. The card pays <strong>₹200 in fuel cashback</strong>.</p>
+        <p>If all three fills also qualify for a full 1% surcharge waiver, that saves up to ₹60 of surcharge separately. Any eligible HP Pay Happy Coins are posted to their own balance.</p>
+      </section>
+    );
+  }
+  if (cardId === "hdfc-ultimo") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What three eligible payment routes earn</h2>
+        <p>₹12,000 in eligible PhonePe purchases earns 1,000 points after the cap. Another ₹8,000 at eligible online brands earns 400, and ₹4,000 in qualifying merchant QR payments earns 40.</p>
+        <p>With each purchase counted once, that’s <strong>1,440 points</strong>, worth ₹1,440 if redeemed as statement credit at ₹1 per point. Insurance premiums earn no points under HDFC’s terms.</p>
+      </section>
+    );
+  }
+  if (cardId === "icici-rubyx") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">₹50,000 can clear the movie gate and miss the lounge gate</h2>
+        <p>If ₹50,000 qualifies within the preceding spend window, it clears the ₹25,000 BookMyShow threshold but falls ₹25,000 short of the domestic airport lounge requirement.</p>
+        <p>On an eligible ₹800 ticket booking, 25% would be ₹200 before the cap. The <strong>₹150 booking limit</strong> sets the maximum discount, subject to ticket, variant and monthly limits.</p>
+      </section>
+    );
+  }
+  if (cardId === "hdfc-paytm") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What posts to your HDFC card account</h2>
+        <p>In one calendar month, ₹20,000 in eligible 3% Paytm purchases reaches the 500-CashPoint cap. Another ₹10,000 in the separate 2% Paytm tier earns 200, and ₹6,000 of eligible other retail earns 60.</p>
+        <p>That gives <strong>760 CashPoints</strong> before the separate spend milestone. Check your available balance and statement-redemption terms after posting.</p>
+      </section>
+    );
+  }
+  if (cardId === "hdfc-freedom") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">Why a full 10X month may still leave you short</h2>
+        <p>₹50,000 of eligible 10X purchases in complete ₹200 blocks reaches the shared 2,500-point cap, assuming no narrower limit applies. At ₹0.15 per point, that represents <strong>₹375 in statement value</strong>.</p>
+        <p>Starting from zero, you still need 834 more CashPoints to request statement credit. Redeeming 3,334 points would leave about <strong>₹441</strong> after one ₹50 fee and 18% GST on that fee.</p>
+      </section>
+    );
+  }
   if (cardId === "hdfc-tata-neu-infinity") {
     return (
       <section id="cashback-example" className="side-box">
@@ -72,6 +126,88 @@ export function CardCashbackExample({ cardId }) {
         <h2 className="card-review-heading">What happens after ₹5,000 of eligible fuel</h2>
         <p>Two qualifying IndianOil fills of ₹2,000 and ₹3,000 in one calendar month can earn <strong>1,000 EDGE Reward Points</strong>, worth ₹200 at Axis’s illustrative ₹0.20 per point before redemption charges. Further fuel spending in that calendar month earns no points.</p>
         <p>For the same fills in one statement cycle, a 1% surcharge would total ₹50 before GST. If both fills qualify for the waiver, that would use the whole ₹50 waiver allowance. Check your statement for the actual surcharge.</p>
+      </section>
+    );
+  }
+
+  if (cardId === "axis-myzone") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What two Swiggy orders and a movie can save</h2>
+        <p>Two qualifying ₹600 Swiggy orders can save <strong>₹240</strong> in total. If you also qualify for District and buy two ₹325 tickets, the second-ticket discount is capped at <strong>₹200</strong>, for a combined ₹440 before any booking fees.</p>
+        <p>For the standard paid card, compare the ₹590 renewal cost at 18% GST with discounts you would use anyway. The lounge visit has its own spend test, and the first-year SonyLIV offer does not establish an annual subscription saving.</p>
+      </section>
+    );
+  }
+
+  if (cardId === "axis-neo") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What three qualifying checkout discounts can save</h2>
+        <p>A ₹600 eligible Zomato item total saves ₹120. A ₹1,200 eligible Blinkit order saves ₹120, and an ₹800 eligible Paytm recharge saves ₹40. That is <strong>₹280</strong> if each offer is available and you have a use left.</p>
+        <p>Compare the savings from purchases you already plan to make against the standard ₹295 renewal cost at 18% GST. Keep the once-only utility bill cashback and spend-gated movie discount separate.</p>
+      </section>
+    );
+  }
+
+  if (cardId === "axis-horizon") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What changes when you book the same flight elsewhere?</h2>
+        <p>A qualifying ₹8,000 direct airline booking earns <strong>400 EDGE Miles</strong>. An eligible ₹8,000 online travel agency booking earns <strong>160 EDGE Miles</strong>.</p>
+        <p>For hotels, compare the price and booking conditions on Travel EDGE with other sites before counting the extra Miles. For the ₹3,540 renewal cost at 18% GST, count the Miles and lounge visits you expect to use.</p>
+      </section>
+    );
+  }
+
+  if (cardId === "axis-magnus") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What ₹2 lakh of eligible retail spending earns</h2>
+        <p>In one calendar month, the first ₹1.5 lakh earns 9,000 EDGE Reward Points. The next ₹50,000 earns 8,750 points at 35 per ₹200 if the full amount qualifies and is within the credit-limit-based ceiling. Total: <strong>17,750 points</strong>.</p>
+        <p>This example excludes Travel EDGE, UPI and other separately capped routes and assumes complete ₹200 earning blocks. At a participating partner offering 5:2, 17,750 points can convert into 7,100 partner units, subject to the transfer minimum and available quota.</p>
+      </section>
+    );
+  }
+
+  if (cardId === "rbl-shoprite") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What ₹10,000 of eligible groceries earns</h2>
+        <p>The first ₹5,000 earns 1,000 points. The next ₹5,000 earns 50 points at the regular rate. That’s <strong>1,050 points, worth up to ₹262.50</strong> before redemption charges.</p>
+        <p>This assumes complete ₹100 earning blocks within one cap period. The ₹500 annual fee is ₹590 including 18% GST before any waiver. Compare it with points you can redeem at a useful value and any movie or fuel benefits you actually use.</p>
+      </section>
+    );
+  }
+
+  if (cardId === "axis-cashback") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What the online tiers pay on ₹70,000</h2>
+        <p>On ₹70,000 of eligible net online spending, the first ₹5,000 earns ₹100, the next ₹35,000 earns ₹1,750, and the final ₹30,000 earns ₹2,100. That’s <strong>₹3,950 before transaction rounding</strong>, or about 5.64%.</p>
+        <p>At ₹80,000, the online cap limits cashback to ₹4,000, an effective rate of 5% before rounding. The standard renewal fee is ₹1,180 at 18% GST before any waiver. Compare that cost with the cashback from your usual spending.</p>
+      </section>
+    );
+  }
+
+  if (cardId === "bob-eterna") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What a ₹10,000 purchase earns after the cap</h2>
+        <p>A qualifying ₹10,000 purchase earns <strong>1,500 points</strong> when there is enough room under the accelerated cap. Once that shared cap is used up, the same eligible purchase earns <strong>300 points</strong> at the regular rate.</p>
+        <p>At the issuer’s ₹0.25 cashback value per point, that is ₹375 with room under the cap or ₹75 at the regular rate, before any redemption charges.</p>
+        <p>From year two, the ₹2,499 fee is ₹2,948.82 at 18% GST before any waiver. Compare what you can actually redeem from qualifying dining, travel and online purchases with that cost. A large travel purchase can use cap room you were counting on for other purchases in the same statement.</p>
+      </section>
+    );
+  }
+
+  if (cardId === "kotak-811") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">How the same ₹15,000 can earn ₹100 or ₹300</h2>
+        <p>One eligible ₹15,000 purchase qualifies for the billing-cycle spend threshold. The ₹100 transaction limit reduces its cashback from ₹300 to <strong>₹100</strong>.</p>
+        <p>Three separate eligible ₹5,000 non-UPI purchases in the same cycle can earn <strong>₹300</strong> in total. Both examples assume the account and payment terms are met, with room under the overall cap.</p>
+        <p>If you’re considering this as a first credit card, check how long the deposit will be held as collateral. For occasional online purchases, compare what you normally spend in a billing cycle with the ₹15,000 threshold before counting on any cashback.</p>
       </section>
     );
   }

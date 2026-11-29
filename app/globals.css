@@ -666,7 +666,7 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
   --mut: #211d24;
   --dim: #392f3d;
 }
-:root[data-theme="light"] .chero:has(.reviewed-card-art, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration) h1 span {
+:root[data-theme="light"] .chero:has(.reviewed-card-art, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .kotak-dream-illustration, .axis-cashback-illustration, .axis-horizon-illustration, .axis-magnus-illustration, .axis-myzone-illustration, .axis-neo-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration, .paytm-illustration, .ultimo-illustration, .mmt-illustration, .hpcl-super-saver-illustration) h1 span {
   color: var(--ivory) !important;
 }
 .chero:has(.reviewed-card-art) {
@@ -796,7 +796,7 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
   border-left-color: #9b5ad4;
   border-bottom-color: #d64d8e;
 }
-.bigcard:is(.emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration) {
+.bigcard:is(.emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .kotak-dream-illustration, .axis-cashback-illustration, .axis-horizon-illustration, .axis-magnus-illustration, .axis-myzone-illustration, .axis-neo-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration, .paytm-illustration, .ultimo-illustration, .mmt-illustration, .hpcl-super-saver-illustration) {
   color: #f5f9f6;
   border: 1px solid var(--card-edge);
   overflow: hidden;
@@ -865,6 +865,94 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
   box-shadow: 0 0 0 12px #08040925;
   transform: rotate(-19deg);
 }
+.bigcard.kotak-dream-illustration {
+  --card-edge: #bd354f;
+  background: linear-gradient(145deg, #263d4c, #172936 68%, #101f2a);
+  color: #e9f4fc;
+}
+.kotak-dream-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: radial-gradient(ellipse at 11% -37%, transparent 0 60%, #adc6d244 60.4% 60.8%, transparent 61.3%),
+    radial-gradient(ellipse at 90% 130%, #64869a22 0 51%, #adc6d244 51.4% 51.8%, transparent 52.3%);
+}
+.bigcard.axis-cashback-illustration {
+  --card-edge: #723550;
+  background: linear-gradient(142deg, #22141d, #100e12 68%);
+  color: #fff1f7;
+}
+.axis-cashback-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 7% 7% 2% 52%;
+  border-radius: 54% 42% 51% 41%;
+  transform: rotate(-14deg);
+  background: conic-gradient(from 52deg at 48% 55%, #2e1024, #a73572 25%, #39172c 34%, #751b50 57%, #321324 66%, #963263 88%, #2e1024);
+  mask-image: radial-gradient(ellipse, #000 38%, #000b 57%, transparent 76%);
+}
+
+.bigcard.axis-horizon-illustration {
+  --card-edge: #743151;
+  background: linear-gradient(144deg, #25111f, #0c0a0e 72%);
+  color: #fff0f6;
+}
+.axis-horizon-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: radial-gradient(ellipse at 68% 39%, #c32b7699, transparent 45%);
+  clip-path: polygon(0 0, 100% 0, 100% 17%, 0 95%);
+}
+.bigcard.axis-magnus-illustration {
+  --card-edge: #563147;
+  background: linear-gradient(142deg, #1a1319, #08080b 70%);
+  color: #fbf3f7;
+}
+.axis-magnus-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 17% 4% 13% 41%;
+  transform: rotate(-35deg);
+  border-radius: 67% 20% 65% 31%;
+  background: repeating-linear-gradient(82deg, #db489434 0 1px, transparent 2px 5px),
+    radial-gradient(ellipse at 43% 49%, #a12765, #57143d 49%, #1d101a 75%);
+  mask-image: radial-gradient(ellipse, #000 24%, #000b 58%, transparent 76%);
+}
+
+.bigcard.axis-myzone-illustration {
+  --card-edge: #75314f;
+  background: linear-gradient(142deg, #24141d, #09090d 70%);
+  color: #fff1f6;
+}
+.axis-myzone-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -20% 0 -25% 36%;
+  transform: rotate(25deg);
+  background: radial-gradient(ellipse at 58% 70%, #14111b 0 17%, #c34b80 18%, #57142f 23%, transparent 24%),
+    radial-gradient(ellipse at 52% 44%, transparent 31%, #7d2650 32%, #ce4c87 38%, #401025 48%, transparent 49%);
+}
+.bigcard.axis-neo-illustration {
+  --card-edge: #6c2c47;
+  background: linear-gradient(138deg, #1f111a, #09080d 78%);
+  color: #fff4f8;
+}
+.axis-neo-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 8% 4% 13% 35%;
+  transform: rotate(-13deg);
+  background: radial-gradient(ellipse 38% 61% at 46% 62%, #2d202b 0 55%, #ae3d6c 57%, #5c1539 63%, transparent 67%),
+    radial-gradient(ellipse 33% 54% at 82% 37%, #2a1a24 0 56%, #9e2a59 58%, #601b40 64%, transparent 68%);
+}
+
 .bigcard.axis-privilege-illustration {
   --card-edge: #526e96;
   background: linear-gradient(145deg, #227ba3, #13567d 44%, #112b50 84%);
@@ -949,6 +1037,70 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
   font: 600 clamp(112px, 15vw, 230px) var(--disp);
 }
 
+.bigcard.paytm-illustration {
+  --card-edge: #a59ea2;
+  background: linear-gradient(140deg, #faf8f4, #ddd9d6 63%, #bab8b9);
+  color: #292234;
+}
+.paytm-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -20% -5% -26% 30%;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, transparent 0 11px, #75697e38 12px 13px, transparent 14px 17px),
+    repeating-conic-gradient(from 12deg, transparent 0deg 11deg, #75697e1c 12deg 15deg, transparent 16deg 24deg);
+  mask-image: radial-gradient(circle, #000 18%, #0009 45%, transparent 67%);
+}
+.bigcard.paytm-illustration .card-illustration-chip {
+  border-color: #949097;
+  background: linear-gradient(90deg, transparent 30%, #706d76 31% 33%, transparent 34% 66%, #706d76 67% 69%, transparent 70%),
+    linear-gradient(145deg, #f8f6fa, #aaa8ae);
+}
+
+.bigcard.ultimo-illustration {
+  --card-edge: #726341;
+  background: linear-gradient(145deg, #212018, #111012 59%, #25232a);
+  color: #fbf1d0;
+}
+.ultimo-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: radial-gradient(ellipse at 90% 110%, #d0a55245, transparent 49%),
+    linear-gradient(146deg, transparent 61%, #bdae734d 61.2% 61.7%, transparent 62% 66%, #d1ac5440 66.2% 66.5%, transparent 67%);
+}
+
+.bigcard.mmt-illustration {
+  --card-edge: #a9693d;
+  background: radial-gradient(circle at 76% 28%, #ffd569 0 11%, transparent 11.5%),
+    linear-gradient(155deg, #b34619, #ed8c31 52%, #582521 81%);
+  color: #fff4db;
+}
+.mmt-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 20% 0 0;
+  background: linear-gradient(155deg, #9b4328, #2a1a24 75%);
+  clip-path: polygon(0 55%, 22% 30%, 35% 42%, 54% 22%, 64% 43%, 79% 15%, 100% 43%, 100% 100%, 0 100%);
+}
+.bigcard.hpcl-super-saver-illustration {
+  --card-edge: #647583;
+  background: linear-gradient(125deg, #1c303e 22%, #254955 65%, #2d3658);
+  color: #f0f5fa;
+}
+.hpcl-super-saver-illustration::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -2% -5% 0 37%;
+  background: repeating-linear-gradient(0deg, #10182699 0 1px, transparent 2px 25%),
+    repeating-linear-gradient(90deg, #10182699 0 1px, transparent 2px 20%),
+    linear-gradient(130deg, #a06545, #48797d 41%, #27538a 67%, #76536d);
+  mask-image: linear-gradient(90deg, transparent, #000 55%);
+}
 
 .card-illustration-chip {
   display: block;
@@ -963,7 +1115,7 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
 }
 .card-illustration-label { color: var(--mut); font: 11px var(--mono); }
 @media (max-width: 560px) {
-  .bigcard:is(.simplyclick-illustration, .simplysave-illustration, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration) { width: min(300px, 90%); padding: 17px; border-radius: 14px; }
+  .bigcard:is(.simplyclick-illustration, .simplysave-illustration, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .kotak-dream-illustration, .axis-cashback-illustration, .axis-horizon-illustration, .axis-magnus-illustration, .axis-myzone-illustration, .axis-neo-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration, .paytm-illustration, .ultimo-illustration, .mmt-illustration, .hpcl-super-saver-illustration) { width: min(300px, 90%); padding: 17px; border-radius: 14px; }
   .card-illustration-chip { margin-top: 14px; }
 }
 /* Axis supplies the Atlas image already angled, with transparent corners. */

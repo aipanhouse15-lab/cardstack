@@ -1132,7 +1132,7 @@ But 0.5-0.75% reward rates on a ₹10,000/year card are hard to justify on spend
   },
 
   { id: "rbl-shoprite", name: "RBL ShopRite", bank: "RBL", img: "🧺", color: "#c026d3", fee: 500, feeWaiver: "₹1.5L eligible purchases in the membership year", type: "Grocery", verified: true, reviewedAt: "2 October 2026", sourceUrl: "https://www.rbl.bank.in/personal-banking/cards/credit-cards/shoprite-credit-card", rewardSourceUrl: "https://webassets.rbl.bank.in/document/credit-cards/tnc-shoprite-credit-card.pdf",
-    rewardAssumptions: { default: "Illustrative maximum catalogue value of ₹0.25/point, not statement cashback. Assumes eligible retail MCCs; point rounding and redemption charges are not modelled.", groceries: "Treats entered spend as issuer-listed grocery MCCs (5411, 5422, 5441, 5451 or 5499); first 1,000 accelerated points per billing cycle earn 20 points/₹100, then 1 point/₹100. Actual merchant coding and ₹0.25 maximum-value redemption route apply." },
+    rewardAssumptions: { default: "Illustrative maximum catalogue value of ₹0.25/point, not statement cashback. Assumes eligible retail MCCs; point rounding and redemption charges are not modelled.", groceries: "Treats entered spend as issuer-listed grocery MCCs (5411, 5422, 5441, 5451 or 5499); models 20 points/₹100 up to 1,000 accelerated points per billing cycle, then 1 point/₹100. RBL uses both calendar-month and billing-cycle wording for the reset. Actual merchant coding and ₹0.25 maximum-value redemption route apply." },
     rewards: { dining: 0.25, travel: 0.25, online: 0.25, groceries: 5, fuel: 0, utilities: 0, entertainment: 0.25, shopping: 0.25, default: 0.25 },
     caps: { monthlyPoints: 1000, pointValue: 0.25, spendPer: 100, pointsPer: 20, capPeriod: "billing cycle", groceryPointsAboveCap: 1 },
     partnerRates: [
@@ -1140,10 +1140,10 @@ But 0.5-0.75% reward rates on a ₹10,000/year card are hard to justify on spend
       { name: "BookMyShow movies", rate: "10% ticket discount, up to ₹100; 15 uses/year (offer terms apply)" },
       { name: "Other eligible retail", rate: "1 point/₹100 (up to 0.25% redemption value)" },
     ],
-    pointsInfo: "20 reward points/₹100 on eligible grocery MCCs up to 1,000 accelerated points per billing cycle, then 1 point/₹100 on grocery spend above the cap; each point redeems for up to ₹0.25. Other eligible retail earns 1 point/₹100. Fuel earns no reward points; a separate surcharge waiver applies to eligible ₹500–₹4,000 purchases up to ₹100 per calendar month.",
-    highlights: ["20 points/₹100 on eligible grocery MCCs, up to 1,000 points/billing cycle", "Points are worth up to ₹0.25 each; rewards are not cash", "₹500 annual fee waived at ₹1.5L eligible membership-year spend", "Separate fuel-surcharge waiver has its own terms"],
+    pointsInfo: "20 reward points/₹100 on eligible grocery MCCs up to 1,000 accelerated points per billing cycle in the site’s estimate. RBL’s terms use both calendar-month and billing-cycle wording for the reset. Eligible grocery spend above the cap earns 1 point/₹100. Each point redeems for up to ₹0.25. Other eligible retail earns 1 point/₹100. Fuel earns no reward points; a separate surcharge waiver applies to eligible ₹500–₹4,000 purchases up to ₹100 per calendar month.",
+    highlights: ["20 points/₹100 on eligible grocery MCCs, up to 1,000 accelerated points per cap period", "Points are worth up to ₹0.25 each; rewards are not cash", "₹500 annual fee waived at ₹1.5L eligible membership-year spend", "Separate fuel-surcharge waiver has its own terms"],
     pros: ["Grocery reward applies to eligible online and in-store grocery MCCs", "Up to 5% value back before the monthly points cap", "₹1.5L eligible annual-fee waiver threshold"],
-    cons: ["Only first 1,000 monthly grocery points earn at 20 points/₹100; then 1 point/₹100", "Reward value depends on redemption and points are not direct cash", "Fuel, utility, and other listed categories are excluded from reward points"],
+    cons: ["Only the first 1,000 grocery points in the cap period earn at 20 points/₹100; then 1 point/₹100", "Reward value depends on redemption and points are not direct cash", "Fuel, utility, and other listed categories are excluded from reward points"],
     network: "Visa/Mastercard/RuPay", lounge: "None",
 
     editorial: {
@@ -1211,13 +1211,13 @@ Other eligible purchases earn 1 point per ₹100. A separate BookMyShow offer gi
     highlights: ["Progressive eligible-online cashback up to 7%; ₹4,000 accelerated cap per statement month", "0.75% on eligible offline POS and issuer-defined travel transactions", "0.5% on utility MCCs 4816, 4899 and 4900, capped at ₹100 per statement", "Annual fee waiver at ₹4 lakh eligible anniversary-year spend"],
     pros: ["Progressive cashback tiers with a published statement-month cap", "₹1,000 welcome EDGE Reward Points for eligible new-to-card customers after a first spend within 30 days", "Cashback automatically posts to the next statement"],
     cons: ["Online, offline/travel and utility cashback use different eligibility rules", "Insurance, education, jewellery, government, wallet, rent, fuel and gift-card MCCs are excluded", "₹4,000 cap applies to accelerated cashback; transaction-level rounding and reversals affect credited value"],
-    network: "Visa", lounge: "None" },
+    network: "Mastercard shown by issuer; confirm the issued network", lounge: "None" },
 
-  { id: "axis-horizon", name: "Axis Horizon Credit Card", bank: "Axis", img: "🌅", color: "#0369a1", fee: 3000, feeWaiver: "₹3,000 + GST joining and annual fees; a lifetime-free offer is limited to eligible Burgundy customers under issuer conditions", type: "Travel", verified: true, reviewedAt: "2 October 2026", sourceUrl: "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card", rewardSourceUrl: "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-horizon-credit-card.pdf",
+  { id: "axis-horizon", name: "Axis Horizon Credit Card", bank: "Axis", img: "🌅", color: "#0369a1", fee: 3000, joiningFee: 3000, feeWaiver: "₹3,000 + GST joining and annual fees; a lifetime-free offer is limited to eligible Burgundy customers under issuer conditions", type: "Travel", verified: true, reviewedAt: "2 October 2026", sourceUrl: "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card", rewardSourceUrl: "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-horizon-credit-card.pdf",
     rewards: { dining: 2, travel: 5, online: 2, groceries: 2, fuel: 0, utilities: 0, entertainment: 2, shopping: 2, default: 2 },
     rewardAssumptions: { travel: "5 EDGE Miles/₹100 applies only on Axis Travel EDGE and eligible airline MCC transactions (airline-owned sites, counters and helplines); travel agents, corporate agencies and OTAs earn 2/₹100. Generic travel input cannot separate these routes; no estimate is enabled.", utilities: "Utilities and telecom are excluded from rewards." },
     partnerRates: [
-      { name: "Travel EDGE portal", rate: "5 EDGE Miles/₹100 (5%)" },
+      { name: "Travel EDGE portal", rate: "5 EDGE Miles/₹100 on eligible bookings" },
     ],
     pointsInfo: "5 EDGE Miles/₹100 on Axis Travel EDGE and eligible airline MCCs (airline-owned websites, counters and helplines); travel agents/OTAs earn 2/₹100. Other eligible spends earn 2/₹100. Utilities/telecom, insurance, education, government, wallet/gift cards, rent, fuel and transport/tolls are excluded. Welcome: 5,000 Miles when the first transaction is at least ₹1,000 within 30 days (paid cards only); 1,500 renewal Miles from year two for the primary cardholder. EDGE Miles are a programme currency, not cash.",
     highlights: ["5 EDGE Miles/₹100 only on Travel EDGE and eligible airline MCCs; OTAs earn 2/₹100", "2 EDGE Miles/₹100 on other eligible spend; issuer exclusions apply", "Quarterly lounge access varies by network: 8 domestic Visa / 6 Mastercard and 2 international", "5,000 welcome Miles on first ₹1,000+ transaction within 30 days (paid cards only); 1,500 renewal Miles from year two"],
@@ -1226,48 +1226,48 @@ Other eligible purchases earn 1 point per ₹100. A separate BookMyShow offer gi
     redemptionNote: "The Horizon terms specify different redemption routes (Travel EDGE bookings, catalogue and partner-mile transfers); minimum redemption and current conversion/availability conditions apply. EDGE Miles should not be treated as cash or statement credit.",
     network: "Visa/Mastercard", lounge: "Visa: 8 domestic visits/calendar quarter; Mastercard: 6 domestic/calendar quarter; 2 international/calendar quarter. Primary card only; eligible lounges and network terms apply." },
 
-  { id: "axis-magnus", name: "Axis Magnus Credit Card", bank: "Axis", img: "👑", color: "#7e22ce", fee: 12500, feeWaiver: "₹25L annual spend", type: "Super Premium", verified: true, reviewedAt: "September 2026", sourceUrl: "https://www.axis.bank.in/cards/credit-card/axis-bank-magnus-credit-card",
+  { id: "axis-magnus", name: "Axis Magnus Credit Card", bank: "Axis", img: "👑", color: "#7e22ce", fee: 12500, joiningFee: 12500, feeWaiver: "₹25 lakh in eligible purchases in the preceding card anniversary year. Rent, utilities, telecom and other issuer-listed exclusions do not count.", type: "Super Premium", verified: true, reviewedAt: "September 2026", sourceUrl: "https://www.axis.bank.in/cards/credit-card/axis-bank-magnus-credit-card", rewardSourceUrl: "https://www.axis.bank.in/cards/credit-card/axis-bank-magnus-credit-card/more-benefits",
     rewards: { dining: 1.2, travel: 5, online: 1.2, groceries: 1.2, fuel: 0, utilities: 1.2, entertainment: 1.2, shopping: 1.2, default: 1.2 },
     caps: { monthlyPoints: 50000, pointValue: 0.20, spendPer: 200, pointsPer: 12 },
     partnerRates: [
-      { name: "Travel EDGE portal", rate: "5X EDGE Miles" },
-      { name: "20+ airline/hotel partners", rate: "5:2 transfer ratio" },
-      { name: "Oberoi/Trident Hotels", rate: "15% off + complimentary nights" },
+      { name: "Travel EDGE portal", rate: "60 EDGE Reward Points/₹200 through the first ₹2 lakh in a calendar month; Axis lists 35/₹200 above that band" },
+      { name: "Eligible airline and hotel partners", rate: "Standard 5:2 transfer ratio, subject to partner terms and exceptions" },
+      { name: "Oberoi/Trident Hotels", rate: "Axis has published terms for this offer. Confirm current availability and participating properties before booking." },
     ],
-    pointsInfo: "12 EDGE Reward Points/₹200 on eligible spends up to ₹1.5L/calendar month; 35/₹200 on eligible incremental spend above ₹1.5L subject to issuer limits. Travel EDGE has separate accelerated rates. Verify exclusions and redemption value in current terms.",
-    highlights: ["12 points/₹200 up to ₹1.5L eligible monthly spend; 35/₹200 on eligible incremental spend", "Travel EDGE earns at a separate accelerated rate", "Current Axis page advertises unlimited domestic and international lounge access", "₹12,500 annual fee; issuer terms govern waiver and Burgundy eligibility"],
+    pointsInfo: "Earn 12 EDGE Reward Points per ₹200 on eligible spending up to ₹1.5 lakh per calendar month. Eligible incremental spend can earn 35 per ₹200 until total eligible spend reaches the assigned credit limit plus ₹1.5 lakh. The rate then returns to 12 per ₹200. Travel EDGE, eligible RuPay UPI and rent have separate limits. Utility and telecom payments, fuel and insurance are among the exclusions.",
+    highlights: ["12 points/₹200 up to ₹1.5L eligible monthly spend; 35/₹200 on eligible incremental spend", "Travel EDGE earns at a separate accelerated rate", "Unlimited eligible lounge visits under separate domestic spend and international Priority Pass rules", "₹12,500 annual fee; issuer terms govern waiver and Burgundy eligibility"],
     pros: ["Premium travel and transfer-partner benefits", "Current issuer page advertises unlimited lounge access", "Higher earn on eligible spend above ₹1.5L/month"],
     cons: ["₹12,500 fee", "₹25L spend for waiver", "Many categories excluded from rewards", "Recent devaluations"],
-    redemptionNote: "Best value through airline/hotel transfer partners at 5:2 ratio. Catalog redemption at ₹0.20/point gives lower effective rate.",
-    network: "Visa", lounge: "Unlimited domestic and international access advertised; current issuer/network conditions apply" },
+    redemptionNote: "Axis publishes a standard 5:2 transfer ratio for eligible partners and ₹0.20 per point on the EDGE portal. Check the current partner, actual redemption value and calendar-year transfer caps.",
+    network: "Check issued variant", lounge: "Domestic: unlimited after ₹50,000 in eligible spend in the previous three calendar months. International: unlimited eligible cardholder visits with Priority Pass." },
 
-  { id: "axis-myzone", name: "Axis MyZone Credit Card", bank: "Axis", img: "🎭", color: "#db2777", fee: 500, joiningFee: 500, feeWaiver: "₹500 annual fee; no standard waiver listed in Axis's 17 September 2026 Key Fact Sheet", type: "Lifestyle", verified: true, reviewedAt: "2 October 2026", sourceUrl: "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card", rewardSourceUrl: "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-myzone-credit-card.pdf?sfvrsn=6b8ed8a4_17", offerSourceUrl: "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card/sosc-credit-cards.pdf?sfvrsn=e31b3c52_8",
+  { id: "axis-myzone", name: "Axis MyZone Credit Card", bank: "Axis", img: "🎭", color: "#db2777", fee: 500, joiningFee: 500, feeWaiver: "No standard spend-based annual waiver. Axis lists a limited Visa lifetime-free offer through 31 December 2026, subject to application terms.", type: "Lifestyle", verified: true, reviewedAt: "2 October 2026", sourceUrl: "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card", rewardSourceUrl: "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-myzone-credit-card.pdf?sfvrsn=6b8ed8a4_17", offerSourceUrl: "https://www.axis.bank.in/docs/default-source/default-document-library/credit-card/sosc-credit-cards.pdf?sfvrsn=e31b3c52_8",
     rewards: { dining: 0.4, travel: 0.4, online: 0.4, groceries: 0.4, fuel: 0, utilities: 0, entertainment: 0, shopping: 0.4, default: 0.4 },
     rewardAssumptions: { default: "4 EDGE Reward Points/₹200 on eligible purchases. Axis directs customers to its EDGE Rewards catalogue and lists a redemption fee, but these sources do not establish one universal point-to-rupee or statement-credit value. No cash-value estimate is enabled.", entertainment: "Movie purchases are excluded. No generic entertainment estimate is assigned.", utilities: "Utilities and telecom are excluded." },
     partnerRates: [
       { name: "Swiggy", rate: "₹120 off twice/month" },
-      { name: "Sony LIV", rate: "1-year free premium" },
-      { name: "EazyDiner", rate: "Up to 15% off" },
+      { name: "Sony LIV", rate: "One year of Premium after eligible first purchase within 30 days. Spend-based renewal ended in April 2026." },
+      { name: "Dining Delights", rate: "Check current participating restaurants and offer terms" },
     ],
     pointsInfo: "4 EDGE Reward Points/₹200 on eligible purchases; no points on movies, fuel, insurance, wallet, rent, utilities/telecom, jewellery, education, government, cash advances, repayments or EMI. Axis directs redemption through its EDGE Rewards catalogue and lists a redemption fee; one universal cash/statement value is not established. From 1 April 2026: 1,000 milestone points after ₹1.5L eligible anniversary-year spend (exclusions apply; evaluated after 60 days and credited within 90 days). One domestic lounge visit/calendar quarter requires ₹50,000 settled eligible spend in the prior 3 calendar months.",
-    highlights: ["4 EDGE Reward Points/₹200 on eligible purchases; redemption value depends on the EDGE Rewards catalogue", "1,000-point milestone after ₹1.5L eligible anniversary-year spend from Apr 2026", "District movie BOGO up to ₹200/month; Swiggy ₹120 off per ₹500+ order, twice/month", "One domestic lounge visit/calendar quarter after ₹50K settled eligible spend in the preceding 3 calendar months", "Fuel-surcharge refund: 1% on ₹400–₹4,000 transactions, up to ₹400/statement cycle; fuel purchases earn no points"],
-    pros: ["Wide range of partner discounts", "Low/free fee", "Good for lifestyle spenders"],
-    cons: ["₹500 joining and annual fee; no standard waiver listed in the current Axis Key Fact Sheet", "The current product page lists a reward-point redemption fee but not its amount; a universal rupee value is not established", "Lounge access requires ₹50,000 eligible settled spend in the previous 3 calendar months", "Partner offers have minimum spends, monthly caps and eligibility terms"],
+    highlights: ["4 EDGE Reward Points/₹200 on eligible purchases; redemption value depends on the EDGE Rewards catalogue", "1,000-point milestone after ₹1.5L eligible anniversary-year spend from Apr 2026", "District movie BOGO up to ₹200/month after the ₹25,000 prior-three-month spend test or new-card grace; Swiggy ₹120 off per ₹500+ qualifying order, twice/month", "One domestic lounge visit/calendar quarter after ₹50K settled eligible spend in the preceding 3 calendar months", "Fuel-surcharge refund: 1% on ₹400–₹4,000 transactions, up to ₹400/statement cycle; fuel purchases earn no points"],
+    pros: ["Wide range of partner discounts", "₹500 standard fee, with a separate limited-time Visa offer", "Good for lifestyle spenders"],
+    cons: ["₹500 standard joining and annual fees plus tax unless the limited application offer applies", "The current product page lists a reward-point redemption fee but not its amount; a universal rupee value is not established", "Lounge access requires ₹50,000 eligible settled spend in the previous 3 calendar months", "Partner offers have minimum spends, monthly caps and eligibility terms"],
     redemptionNote: "EDGE Reward Points are redeemed through the issuer's EDGE Rewards catalogue. Axis's current MyZone schedule says a redemption fee applies but does not give its amount; a cash or statement-credit point value is not established by the product page and linked revision notice. Partner discounts, fuel-surcharge waivers and the spend milestone are separate from ordinary point value.",
     network: "Visa/ Mastercard", lounge: "1 domestic visit/calendar quarter to participating lounges after ₹50,000 eligible settled spend in the preceding 3 calendar months; new-card grace and access rules apply." },
 
-  { id: "axis-neo", name: "Axis Neo Credit Card", bank: "Axis", img: "💫", color: "#4f46e5", fee: 250, feeWaiver: "Lifetime free for select channels", type: "Entry", verified: true, reviewedAt: "September 2026", sourceUrl: "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+  { id: "axis-neo", name: "Axis Neo Credit Card", bank: "Axis", img: "💫", color: "#4f46e5", fee: 250, joiningFee: 250, feeWaiver: "No standard spend waiver. Axis separately advertises a limited lifetime-free application offer through 31 December 2026.", type: "Entry", verified: true, reviewedAt: "September 2026", sourceUrl: "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card", rewardSourceUrl: "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-neo-credit-card.pdf",
     rewards: { dining: 0.5, travel: 0.5, online: 0.5, groceries: 0.5, fuel: 0, utilities: 0.5, entertainment: 0.5, shopping: 0.5, default: 0.5 },
     partnerRates: [
-      { name: "Zomato", rate: "₹120 off (twice/month)" },
-      { name: "Paytm utilities", rate: "5% off (cap ₹150)" },
-      { name: "Blinkit", rate: "10% off (cap ₹250)" },
+      { name: "Zomato", rate: "₹120 off eligible orders of ₹499 or more, twice per card each month" },
+      { name: "Paytm utilities", rate: "5% off eligible Paytm payments from ₹299, up to ₹150 once monthly" },
+      { name: "Blinkit", rate: "10% off eligible orders from ₹750, up to ₹250 once per card each month" },
     ],
-    pointsInfo: "1 EDGE point/₹200 on eligible spends; this is a points earn rate, not 0.5% cashback. Conditional merchant discounts are separate from points.",
+    pointsInfo: "1 EDGE Reward Point per ₹200 on eligible purchases. Utility and telecom, fuel, wallets, gift cards, insurance and other issuer-listed transactions are excluded. Conditional merchant discounts and the first-utility-bill activation cashback are separate from ordinary points.",
     highlights: ["₹120 off Zomato (2x/month)", "5% off Paytm bills", "10% off Blinkit", "Low ₹250 fee"],
-    pros: ["Very low fee", "Good partner discounts for young professionals", "Activation cashback on first bill"],
+    pros: ["Very low fee", "Good partner discounts for young professionals", "First eligible utility bill can earn up to ₹300 cashback within 30 days"],
     cons: ["Low base points earn", "Discounts have conditions and caps", "No lounge access"],
-    network: "Visa", lounge: "None" },
+    network: "Check issued network", lounge: "None" },
 
   { id: "axis-privilege", name: "Axis Privilege Credit Card", bank: "Axis", img: "🎖️", color: "#1e3a5f", fee: 1500, joiningFee: 1500, feeWaiver: "₹5L eligible spend in the previous card-anniversary year. Separate eligible Visa offer through 31 December 2026; confirm your application terms.", type: "Premium", verified: true, reviewedAt: "2 October 2026", sourceUrl: "https://www.axis.bank.in/cards/credit-card/privilege-credit-card-with-unlimited-benefits",
     rewards: { dining: 1, travel: 1, online: 1, groceries: 1, fuel: 0, utilities: 0, entertainment: 1, shopping: 1, default: 1 },
@@ -1436,8 +1436,8 @@ Other eligible purchases earn 1 point per ₹100. A separate BookMyShow offer gi
     partnerRates: [
       { name: "MakeMyTrip bookings", rate: "6 myCash/₹100 hotel; 3/₹100 flight, bus and cab; 1/₹100 other retail" },
     ],
-    pointsInfo: "Current MakeMyTrip ICICI card earns up to 6% myCash on eligible MMT hotel/flight bookings and 1% on other retail; myCash does not expire. Fee ₹999, ₹3L renewal waiver threshold, 0.99% forex markup.",
-    highlights: ["Up to 6 myCash/₹100 on eligible MMT hotel bookings; 3/₹100 on flights, bus and cab; 1/₹100 other retail", "₹999 annual fee; waiver at ₹3L annual spend", "0.99% forex markup", "2 domestic lounge visits/quarter and 1 international/year; issuer terms apply"],
+    pointsInfo: "Earn myCash by eligible MakeMyTrip booking type, plus 1 myCash per ₹100 on eligible domestic retail outside MakeMyTrip.",
+    highlights: ["Up to 6 myCash/₹100 on eligible MMT hotel bookings; 3/₹100 on flights, bus and cab; 1/₹100 other retail", "₹999 annual fee; waiver at ₹3L annual spend", "0% issuer forex markup from 10 November 2026", "2 domestic lounge visits/quarter and 1 international/year; issuer terms apply"],
     pros: ["Good for MakeMyTrip users", "Decent lounge access", "Welcome points offset first year fee"],
     cons: ["myCash is most useful on MakeMyTrip", "Non-MMT earn is lower than eligible MMT booking rates", "Eligibility and lounge benefits depend on current card variant terms"],
     network: "Visa/RuPay", lounge: "2 domestic/quarter and 1 international/year; current eligibility terms apply" },
@@ -1895,12 +1895,22 @@ Object.assign(neuPlus,{reviewedAt:'29 November 2026',feeSourceUrl:'https://www.h
 neuPlus.estimateUnavailableReason='The broad categories cannot distinguish eligible Tata partner brands, NeuPass app routes and ordinary purchases; UPI, grocery, utility, telecom and insurance also have separate caps. NeuCoins are restricted ecosystem value rather than unrestricted cash, so no generic category estimate is enabled.';
 neuPlus.rewardAssumptions={default:'Reward rate depends on Tata partner MID, app route and transaction type; ordinary eligible non-Tata non-UPI spend earns 1%. No flat category estimate.',online:'Only eligible Tata partner/MID and NeuPass app transactions earn the accelerated Tata-brand rates; generic online spend does not.',travel:'Tata-brand/NeuPass routes only; generic travel merchants do not receive partner earning.',groceries:'Eligible Tata-brand grocery earning is capped at 1,000 NeuCoins per calendar month.',utilities:'Eligible utility, telecom/cable and insurance routes have separate 2,000-NeuCoin monthly caps; BBPS/payment route and MCC eligibility apply.',default:'NeuCoins redeem within the Tata Neu ecosystem, not as unrestricted cash. Transaction rounding and exclusions apply.'};
 const paytm = CARDS.find(c=>c.id==='hdfc-paytm');
-paytm.reviewedAt = '1 October 2026';
+paytm.reviewedAt = '29 November 2026';
+paytm.feeSourceUrl = 'https://www.hdfc.bank.in/credit-cards/paytm-credit-card/fees-and-charges';
+paytm.feeScheduleNote = 'HDFC lists ₹500 plus tax as the standard membership fee. Eligible non-EMI spending of ₹30,000 within the first 90 days waives the first-year fee. Eligible ₹50,000 over 12 months waives renewal.';
 paytm.joiningFee = 500;
 paytm.feeWaiver = '₹30K eligible non-EMI spending in first 90 days for first-year fee waiver; ₹50K in 12 months for renewal';
 paytm.redemptionNote = 'CashPoints redeem against the statement balance, not automatically into the Paytm wallet. Statement redemption capped at 3,000 points/calendar month; travel redemption has a separate 50,000-point limit. Selected product redemptions require at least 30% cash co-payment. Verify the current redemption handling charge.';
 paytm.estimateUnavailableReason = 'The standard ₹500 Paytm HDFC variant is matched to its 3%/2%/1% buckets. Inputs do not identify Paytm routes, and a current fixed CashPoint conversion/handling-charge model is not established. Do not substitute Digital, Select or Business variant terms.';
-CARDS.find(c=>c.id==='hdfc-freedom').reviewedAt = '1 October 2026';
+const freedom = CARDS.find(c=>c.id==='hdfc-freedom');
+freedom.reviewedAt = '29 November 2026';
+freedom.joiningFee = 500;
+freedom.feeSourceUrl = 'https://www.hdfc.bank.in/credit-cards/freedom-credit-card/fees-and-charges';
+freedom.network = 'Check issued network; HDFC lists a separate RuPay UPI tier';
+freedom.partnerRates = [
+  { name: 'BigBasket, BookMyShow, OYO, Swiggy and Uber', rate: '10 CashPoints per ₹200 on eligible non-EMI purchases, capped at 2,500 per calendar month across the five merchants' },
+  { name: 'Eligible RuPay UPI purchases', rate: '1 CashPoint per ₹200, capped at 500 per calendar month' },
+];
 CARDS.find(c=>c.id==='hsbc-platinum').joiningFee = 0;
 CARDS.find(c=>c.id==='hsbc-platinum').reviewedAt = '2 October 2026';
 const xcite = CARDS.find(c=>c.id==='au-xcite-ace');
@@ -1943,13 +1953,22 @@ hdfcMoneyback.partnerRates = [
 ];
 hdfcMoneyback.redemptionNote = 'Displayed estimates use the ₹0.25/point eligible catalogue/travel route, not statement cashback, which is ₹0.20/point from November 2025. Catalogue requests cost ₹99 + GST; cashback requests cost ₹50 + GST and require a ₹500 minimum redemption value. SmartBuy flight/hotel points cover at most 50% of booking value. CashPoints normally expire after two years; inactivity can forfeit them.';
 const ultimo = CARDS.find(c=>c.id==='hdfc-ultimo');
-ultimo.reviewedAt = '2 October 2026';
+ultimo.reviewedAt = '29 November 2026';
+ultimo.joiningFee = 999;
+ultimo.feeSourceUrl = ultimo.sourceUrl;
+ultimo.feeScheduleNote = 'HDFC lists ₹999 plus applicable tax for both joining and renewal. Eligible ₹2 lakh annual spending can waive renewal. EMI, fees and cash advances are excluded.';
+ultimo.partnerRates = [
+  { name: 'Eligible PhonePe recharges, bills and travel', rate: '10% in points; max 1,000 per calendar month' },
+  { name: 'Listed online brands', rate: '5% in points; max 500 per calendar month' },
+  { name: 'Eligible merchant QR Scan & Pay', rate: '1% in points; max 500 per calendar month' },
+];
 ultimo.lounge = 'Issuer documents conflict on the domestic lounge allowance; not used as a confirmed lounge recommendation';
 ultimo.loungeSourceConflict = true;
 ultimo.highlights[3] = '₹999 standard fee; ₹2L prior-year fee-waiver threshold; lounge allowance under source reconciliation';
 ultimo.pros = ['PhonePe ecosystem earning buckets','₹1/point statement-credit route'];
 ultimo.cons = ['App/merchant route determines earning','September MITC and linked lounge terms publish different allowances','₹999 annual fee unless prior-year ₹2L waiver is met'];
 ultimo.redemptionNote = 'Statement-credit value is ₹1/point; catalogue and cashback processing fees are waived in the September MITC. Reward points normally expire after two years. The September MITC describes two domestic visits/quarter plus two extra after ₹75,000 preceding-quarter eligible spend (extra visits exclude the issuance quarter); the product page and linked April lounge terms instead describe two spend-qualified visits/quarter. Neither conflicting allowance is counted as a confirmed benefit in comparisons.';
+ultimo.pointsInfo += ' Scan & Pay applies to eligible merchant QR payments via RuPay UPI. Insurance, EMI, fuel and other excluded transactions earn no points.';
 ultimo.rewardSourceUrl = hdfcPersonalMITC;
 CARDS.find(c=>c.id==='hdfc-infinia').name = 'HDFC Infinia Metal Edition';
 const hdfcNeu = CARDS.find(c=>c.id === 'hdfc-tata-neu-infinity');
@@ -2022,20 +2041,25 @@ scapia.minimumEligibleTransaction = 20;
 scapia.rewardAssumptions.default = 'Eligible domestic Federal Visa transactions of ₹20 or more; aggregate estimates assume each transaction qualifies. RuPay has separate ₹500 eligibility. Foreign currency, insurance, utilities, telecom, education, wallets, rent, fuel and other excluded MCCs earn no Coins. Transaction rounding is not simulated.';
 scapia.redemptionNote = 'Five Scapia Coins = ₹1 towards eligible app bookings, not cash. Coins normally expire after 36 months; account inactivity/closure can forfeit them. Booking and Coin redemption fees are excluded from these gross estimates; compare the checkout price with the same itinerary elsewhere.';
 const mmt = CARDS.find(c=>c.id==='icici-mmt');
-mmt.reviewedAt = '2 October 2026';
+mmt.reviewedAt = '29 November 2026';
 mmt.joiningFee = 999;
-mmt.feeWaiver = 'Spend over ₹3L in one year for next-year annual-fee waiver';
+mmt.feeWaiver = '₹3 lakh eligible prior anniversary-year spend under card terms; EMI excluded';
 mmt.fee = 999;
 mmt.feeSourceUrl = 'https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/makemytrip-icici-bank-credit-card';
-mmt.rewardSourceUrl = 'https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/makemytrip-icici-bank-credit-card';
-mmt.lounge = 'Two complimentary domestic airport lounge visits per quarter and one international visit per year are listed for the current MakeMyTrip card. The issuer’s general ₹75K lounge-spend gate expressly excludes MakeMyTrip cards; participating-lounge and card/network programme conditions still apply.';
-mmt.pointsInfo = 'Current MakeMyTrip ICICI card: 6 myCash/₹100 on eligible MMT hotel bookings, 3/₹100 on eligible MMT flight, bus and cab bookings, and 1/₹100 on other retail. myCash is ₹1 of MakeMyTrip wallet value per unit, usable for eligible MMT bookings/partner vouchers—not bank cash—and current-card myCash does not expire. The issuer also lists a 0.99% forex markup, MMTBLACK Gold membership, ₹1,000 joining voucher on fee payment and ₹1,000 hotel voucher on annual-fee payment. Legacy MMT Signature and Platinum cards have different benefits and expiry.';
-mmt.redemptionNote = 'Current-card myCash is credited to MakeMyTrip MyWallet at ₹1 per myCash and may be used for eligible MakeMyTrip bookings or partner vouchers. It cannot be withdrawn to a bank account; current-card myCash does not expire. Legacy Signature/Platinum cards follow different expiry and reward terms.';
-mmt.feeScheduleNote = 'Joining and annual fees are ₹999 + GST. The annual fee is waived for the next year after spending more than ₹3 lakh in one year. The issuer lists a ₹1,000 MakeMyTrip joining voucher after paying the joining fee and a ₹1,000 hotel voucher after annual-fee payment; these are conditional platform vouchers, not fee cashbacks.';
-mmt.highlights = ['6 myCash/₹100 on eligible MMT hotel bookings; 3/₹100 on eligible flights, buses and cabs; 1/₹100 on other retail','Current-card myCash does not expire, but is restricted to eligible MakeMyTrip wallet redemption','₹999 + GST joining/annual fee; next-year renewal waiver after more than ₹3L eligible annual spend','Two domestic lounge visits/quarter and one international/year listed; ICICI general ₹75K lounge gate excludes MMT cards'];
-mmt.pros = ['Travel earn is differentiated by eligible MakeMyTrip booking type','Current-card myCash is not subject to expiry and has a ₹1 wallet value','Reduced 0.99% foreign-currency markup'];
-mmt.cons = ['myCash is not cash and can only be used through eligible MakeMyTrip redemption routes','MMT booking rewards depend on merchant route and completion/credit terms','Joining, renewal, movie and lounge benefits have separate eligibility rules'];
-mmt.rewardAssumptions.default = 'Eligible myCash earning excludes rent, cash advances, fees, EMI, balance transfers and personal loans. myCash cannot be transferred to a bank account. Utility/insurance MCC earning is not established by this general retail model.';
+mmt.rewardSourceUrl = 'https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/makemytrip-icici-credit-card-terms-and-conditions.pdf';
+mmt.network = 'Mastercard + RuPay';
+mmt.lounge = 'Two domestic airport lounge visits per qualifying calendar quarter for the primary cardholder after ₹75,000 in eligible preceding spend-quarter purchases, plus one eligible international visit per calendar year.';
+mmt.pointsInfo = '6 myCash/₹100 on eligible MakeMyTrip hotels, 3/₹100 on eligible flights, holidays, buses and cabs, 25 per eligible train booking and 1/₹100 on other eligible domestic spend. Insurance is limited to 1,000 myCash per anniversary year. From 10 November 2026, the card has 0% issuer forex markup and earns no myCash on international spend outside MakeMyTrip.';
+mmt.partnerRates = [
+  {name:'Eligible MakeMyTrip hotel bookings',rate:'6 myCash per ₹100'},
+  {name:'Eligible MakeMyTrip flights, holidays, buses and cabs',rate:'3 myCash per ₹100'},
+  {name:'Eligible MakeMyTrip trains',rate:'25 myCash per booking'},
+];
+mmt.redemptionNote = 'Use 1 myCash for ₹1 of eligible personal MakeMyTrip booking value. No bank-account withdrawal. Under the 10 November 2026 terms, new rewards expire two years from credit. Earlier balances follow their original validity while the card is active. Signature and Platinum are separate products.';
+mmt.highlights = ['6 myCash/₹100 on eligible hotels and 3/₹100 on eligible MakeMyTrip flights, holidays, buses and cabs','New myCash expires two years from credit','0% issuer forex markup from 10 November; overseas spending outside MakeMyTrip earns no myCash','Domestic lounge access requires ₹75,000 in eligible preceding spend-quarter purchases'];
+mmt.pros = ['Separate earning rates for eligible MakeMyTrip bookings','0% issuer forex markup','Conditional vouchers after paying the joining or renewal fee'];
+mmt.cons = ['myCash is restricted to eligible MakeMyTrip redemption','New myCash expires two years from credit','Joining, renewal, cinema and lounge benefits have separate eligibility rules'];
+mmt.rewardAssumptions.default = 'Eligible myCash earning excludes rent, EMI, cash advances, fees, reversals and international purchases outside MakeMyTrip. myCash has an eligible wallet redemption route.';
 mmt.estimateUnavailableReason = 'Aggregate category inputs cannot separate eligible MakeMyTrip hotel, flight, bus and cab booking routes from other travel spend, and myCash is restricted wallet value rather than cash. No broad-category cash estimate is enabled.';
 // August 2, 2026 ICICI MITC distinguishes the joining charge in year one
 // from the annual charge from year two. Do not add both to a first-year bill.
@@ -2049,7 +2073,7 @@ for (const [id, joiningFee] of [['icici-coral',500],['icici-sapphiro',6500],['ic
   Object.assign(card,{joiningFee,firstYearAnnualFee:0,feeSourceUrl:iciciMITC,reviewedAt:'1 October 2026'});
   card.feeScheduleNote = `Standard schedule: year one joining fee ₹${joiningFee.toLocaleString('en-IN')} and no additional first-year annual fee; renewal ₹${card.fee.toLocaleString('en-IN')} from year two, before GST and any eligible reversal. Offer-specific pricing and add-on charges are separate.`;
 }
-Object.assign(mmt,{reviewedAt:'2 October 2026',feeSourceUrl:'https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/makemytrip-icici-bank-credit-card'});
+Object.assign(mmt,{reviewedAt:'29 November 2026',feeScheduleNote:'Year one: ₹999 joining fee plus GST. Renewal from year two: ₹999 plus GST. Card terms list ₹3 lakh of eligible prior anniversary-year spend for the renewal waiver; EMI is excluded. The ₹1,000 joining voucher and ₹1,000 paid-renewal hotel voucher have separate terms.',feeSourceUrl:'https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/makemytrip-icici-bank-credit-card'});
 const coral = CARDS.find(c=>c.id==='icici-coral');
 coral.feeWaiver = '₹1.5L eligible anniversary-year spend; EMI excluded (MITC reversal threshold)';
 coral.pointsInfo += ' Eligible HPCL fuel surcharge waiver requires a ₹400–₹4,000 transaction on an ICICI Merchant Services terminal; this is not fuel reward earning.';
@@ -2061,10 +2085,15 @@ sapphiro.pointsInfo = '2 points/₹100 domestic, 4/₹100 international, and 1/�
 sapphiro.lounge = '4 domestic visits/quarter after ₹75K previous-calendar-quarter spend, primary only; dual Mastercard/Amex: 2 visits per variant; 2 international visits/year';
 sapphiro.cons = ['₹6,500 joining and ₹3,500 renewal fee before GST/eligible reversal','Domestic lounges need ₹75K previous-calendar-quarter spend','BookMyShow needs ₹25K preceding spend-quarter spend; dual cards get one offer/month per variant','3.5% forex markup; DCC is a separate cost'];
 const rubyx = CARDS.find(c=>c.id==='icici-rubyx');
+rubyx.reviewedAt = '29 November 2026';
+rubyx.network = 'Check issued network; ICICI lists Mastercard/Amex and Visa/RuPay dual variants';
+rubyx.feeScheduleNote = 'ICICI lists a ₹3,000 joining fee in year one and a ₹2,000 renewal fee from year two, before GST. The product page says eligible spend over ₹3 lakh qualifies for the next year’s waiver. Offer-specific pricing and add-on charges are separate.';
+rubyx.redemptionNote = 'ICICI Reward Point value depends on the chosen catalogue redemption and any applicable charges. Check the award’s points cost and price when comparing routes.';
 rubyx.feeWaiver = '₹3L eligible anniversary-year spend; EMI excluded (MITC reversal threshold)';
 rubyx.partnerRates = [{name:'BookMyShow',rate:'25% off up to ₹150, twice/month; ₹25K preceding spend-quarter requirement from April 2026. Dual-network cards: one offer/month per variant.'},{name:'INOX',rate:'25% off up to ₹150, twice/month, subject to the separate booking-offer terms'}];
-rubyx.pros = ['Qualified movie-ticket discounts, not buy-one-get-one','8 railway lounge visits/year','Spend-qualified airport lounge and golf benefits'];
+rubyx.pros = ['Spend-qualified cinema discounts','8 railway lounge visits/year','Spend-qualified airport lounge and golf benefits'];
 rubyx.highlights = ['2 points/₹100 domestic; 4 international; 1 utility/insurance','2 domestic visits/quarter after ₹75K preceding spend-quarter spend, primary only','BookMyShow: 25% off up to ₹150, twice/month; ₹25K spend-quarter gate','₹3,000 joining; ₹2,000 renewal before GST'];
+rubyx.cons = ['₹3,000 joining fee and ₹2,000 renewal before GST', 'Movie, airport lounge and golf benefits use separate spend thresholds', 'Point value varies by redemption'];
 rubyx.lounge = '2 domestic visits/quarter after ₹75K preceding spend-quarter spend, primary only; dual cards: 1 per variant; 8 railway visits/year';
 rubyx.pointsInfo += ' Golf: one round/lesson per ₹50K eligible retail spending in the previous calendar month, maximum two/month. Anniversary milestones: 3,000 points at ₹3L, then 1,500 for each further ₹1L, up to 15,000 points/year.';
 const emeralde = CARDS.find(c=>c.id==='icici-emeralde');
@@ -2086,10 +2115,13 @@ hpclCoral.partnerRates = [{name:'HPCL fuel stations',rate:'2.5% cashback up to �
 hpclCoral.highlights = ['Separate fuel cashback and surcharge-waiver eligibility','₹199 standard joining and renewal before GST','BookMyShow discount has a ₹25K preceding spend-quarter gate'];
 hpclCoral.cons = ['Fuel cashback limited to ₹100/month','Surcharge waiver depends on transaction size and POS','Movie benefits are spend-qualified; no airport lounge entitlement listed'];
 const superSaver = CARDS.find(c=>c.id==='icici-hpcl-super-saver');
+superSaver.reviewedAt = '29 November 2026';
+superSaver.rewardSourceUrl = 'https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/hpcl-super-saver-credit-card-tnc-updated.pdf';
+superSaver.network = 'Check issued variant; ICICI lists RuPay-specific benefits';
 superSaver.feeWaiver = '₹1.5L eligible anniversary-year spend for next-year renewal reversal; EMI excluded';
-superSaver.pointsInfo = 'HPCL fuel: 4% cashback, maximum ₹200/month, plus a separate 1% surcharge waiver for ₹400–₹4,000 eligible purchases. HP Pay adds 1.5% Happy Coins, not bank-account cashback. Eligible utility, grocery and departmental-store purchases earn 20 points/₹100, sharing 400 points/month; other eligible retail earns 2 points/₹100. Catalogue point value is redemption-specific, so 400 points must not be described as ₹400 cashback. Insurance eligible-spend ceiling: ₹40K per statement cycle; transportation ₹10K. Roadside assistance requires paid joining/annual membership and activation; delivered fuel is charged at actual cost.';
-superSaver.lounge = '1 domestic visit/quarter after ₹75K previous-calendar-quarter spend, primary only';
-superSaver.highlights = ['HPCL: 4% cashback capped ₹200/month; surcharge waiver is separate','HP Pay Happy Coins are a separate reward currency','Essentials share a 400-point monthly limit, not ₹400 cashback','Airport lounge and BookMyShow offers have different spend gates'];
+superSaver.pointsInfo = 'HPCL fuel: 4% cashback, maximum ₹200/month, plus a separate 1% surcharge waiver for ₹400–₹4,000 eligible purchases. HP Pay adds 1.5% Happy Coins, not bank-account cashback. Eligible utility, grocery and departmental-store purchases earn 20 points/₹100, sharing 400 points per statement cycle under the card terms; other eligible retail earns 2 points/₹100. Catalogue point value is redemption-specific, so 400 points must not be described as ₹400 cashback. Insurance eligible-spend ceiling: ₹40K per statement cycle; transportation ₹10K. Roadside assistance requires paid joining/annual membership and activation; delivered fuel is charged at actual cost.';
+superSaver.lounge = '1 domestic visit/quarter after ₹75,000 eligible preceding spend-quarter spend, primary only';
+superSaver.highlights = ['HPCL: 4% cashback capped ₹200/month; surcharge waiver is separate','HP Pay Happy Coins are a separate reward currency','Essentials share a 400-point statement-cycle limit','Airport lounge and BookMyShow offers have different spend gates'];
 superSaver.partnerRates.push({name:'BookMyShow',rate:'25% off up to ₹100 on at least two tickets, twice/month; ₹25K preceding spend-quarter requirement'});
 export const BANKS = [...new Set(CARDS.map(c => c.bank))].sort();
 // This marker requires a dated source link; it does not prove every term.

@@ -214,16 +214,19 @@ assert.equal(dream.insights,null);
 const mmt=await json('/api/cards/icici-mmt');
 assert.equal(mmt.insights,null);
 assert.equal(mmt.rewards,null);
-assert.equal(mmt.reviewedAt,'2 October 2026');
+assert.equal(mmt.reviewedAt,'29 November 2026');
 assert.equal(mmt.fee,999);
-assert.match(mmt.pointsInfo,/6 myCash\/₹100 on eligible MMT hotel bookings, 3\/₹100 on eligible MMT flight, bus and cab bookings/);
-assert.match(mmt.pointsInfo,/current-card myCash does not expire/);
-assert.match(mmt.lounge,/general ₹75K lounge-spend gate expressly excludes MakeMyTrip cards/);
+assert.match(mmt.pointsInfo,/6 myCash\/₹100 on eligible MakeMyTrip hotels/);
+assert.match(mmt.pointsInfo,/0% issuer forex markup and earns no myCash on international spend outside MakeMyTrip/);
+assert.match(mmt.redemptionNote,/new rewards expire two years from credit/);
+assert.match(mmt.lounge,/₹75,000 in eligible preceding spend-quarter purchases/);
 assert.match(mmt.estimateUnavailableReason,/cannot separate eligible MakeMyTrip hotel, flight, bus and cab booking routes/);
 const mmtHtml=await (await fetch(base+'/cards/icici-mmt')).text();
-assert.match(mmtHtml,/₹999 \+ GST joining\/annual fee/);
-assert.match(mmtHtml,/Two complimentary domestic .*lounge visits per quarter/);
-assert.doesNotMatch(mmtHtml,/₹75K preceding-quarter spend|8 lounge visits|₹1,500\/year/);
+assert.match(mmtHtml,/Renewal fee \(year two onwards\)/);
+assert.match(mmtHtml,/id="card-features"/);
+assert.match(mmtHtml,/id="caps"/);
+assert.match(mmtHtml,/id="combos"/);
+assert.doesNotMatch(mmtHtml,/0\.99% forex markup|myCash does not expire|₹1,500\/year/);
 for(const [id,fee,sourcePattern,visibleText] of [
   ['axis-airtel',500,/terms-and-conditions-for-cashback-for-airtel-axis-bank-credit-card\.pdf/,'UPI is ineligible'],
   ['axis-cashback',1000,/axis-bank-cashback-credit-card-tnc\.pdf/,'rounded down per transaction/category'],
