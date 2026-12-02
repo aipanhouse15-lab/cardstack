@@ -7162,6 +7162,449 @@
           "altCard": "icici-mmt"
         }
       ]
+    },
+    "sbi-tata-neu-infinity": {
+      "summary": "Earn 5% in NeuCoins on eligible Tata purchases and 1.5% on other eligible spending. SBI transfers earned coins to NeuPass automatically. Check the individual reward caps and lounge spend requirement.",
+      "quickFacts": {
+        "waiver": "₹3 lakh eligible prior-year spend",
+        "lounge": "2 domestic/quarter after qualifying spend",
+        "network": "Visa or RuPay",
+        "rateLabel": "Eligible Tata spend",
+        "rateValue": "5% NeuCoins",
+        "rateNote": "Eligible non-EMI purchases"
+      },
+      "values": [
+        "Tata Neu co-branded rewards card.",
+        "Visa or RuPay.",
+        "N/A",
+        "Eligible RuPay UPI can earn 1.5%, up to 500 NeuCoins monthly.",
+        "Subject to SBI Card’s application and underwriting requirements.",
+        "Check the issuer’s additional card eligibility and fees. Eligible supplementary spend earns to the primary account.",
+        "₹1,499 plus applicable GST.",
+        "₹1,499 plus applicable GST.",
+        "Renewal fee reversed after ₹3 lakh qualifying net retail spend in the preceding 365 days.",
+        "No standard benefit verified.",
+        "1.99% on eligible foreign-currency transactions.",
+        "1.99% on eligible INR transactions of ₹1,000 or more under the MITC.",
+        "See the MITC for finance charges and late fees.",
+        "Cash advance fees and interest apply under the MITC.",
+        "Check the interest-free period and full-payment conditions in the MITC.",
+        "NeuCoins. One coin gives ₹1 off an eligible Tata purchase.",
+        "1.5% on other eligible purchases, including qualifying RuPay UPI.",
+        "5% on qualifying non-EMI Tata routes. Select app or web categories can qualify separately for up to 5% extra under NeuPass.",
+        "Grocery, insurance, utility, and telecom/cable each have a 2,000-NeuCoin monthly limit. UPI has a 500-NeuCoin monthly limit.",
+        "Fuel, rent, government, education, wallets, listed gift or prepaid payments, cash, fees and EMI are excluded.",
+        "N/A",
+        "Use NeuCoins on eligible Tata travel bookings where the redemption option is offered.",
+        "Use Tata Pay or the NeuCoins option on participating channels. Selected Croma, IHCL and Westside stores also accept coins under the terms.",
+        "N/A",
+        "Check partner checkout terms for any charges.",
+        "Check the NeuPass balance for the expiry date of credited coins. Pending accrual can be forfeited under SBI Card’s terms.",
+        "1,499 NeuCoins after the joining fee is realised, normally within 15 days.",
+        "Spend-qualified fee reversal.",
+        "₹3 lakh eligible annual spending for renewal reversal. Domestic lounges use a separate prior-quarter test.",
+        "8 per year, up to 2 per quarter after ₹75,000 eligible previous calendar-quarter spend. Primary cardholder. The issuance-quarter exception applies under the terms.",
+        "4 outside India per calendar year, up to 1 per quarter via Priority Pass. The product page specifies two-year validity.",
+        "Guests are chargeable. SBI lists US$27 plus GST per guest via Priority Pass.",
+        "No standard benefit verified.",
+        "1.99% forex markup. See the MITC for separate INR conversion fees.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Eligible Tata Neu or partner transactions can earn accelerated NeuCoins. Separate NeuPass offers depend on the route.",
+        "1% on eligible ₹500–₹4,000 fuel purchases, capped at ₹500 per statement cycle.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Priority Pass for eligible primary cardholders under the issuer terms.",
+        "Check the issued card and app controls.",
+        "Flexipay is available on eligible purchases. Check cost and reward treatment.",
+        "Available for eligible offers. Check fees and tenure.",
+        "Use SBI Card’s app or online account for supported card controls.",
+        "Report loss immediately and check issuer liability terms.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "Tata Neu Infinity SBI Card product page",
+          "https://www.sbicard.com/en/personal/credit-cards/tata-neu-infinity-sbi-card.html"
+        ],
+        [
+          "Tata Neu Infinity SBI Card membership terms",
+          "https://www.sbicard.com/lscs/v1/rsvnlt/nodeid/11308526461099604449"
+        ],
+        [
+          "SBI Card fees and MITC",
+          "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+        ],
+        [
+          "HDFC Bank’s Tata Neu claim notice",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdfs/TataNeuCC_neucoins_Claim.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Tata Neu Infinity SBI + Amazon Pay ICICI",
+          "fee": "₹1,499 standard annual fees before GST or waivers",
+          "reason": "Use the SBI card at eligible Tata merchants and compare Amazon order rewards based on Prime status and purchase type.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "Tata Neu Infinity SBI + SBI BPCL Octane",
+          "fee": "₹2,998 standard annual fees before GST or waivers",
+          "reason": "Keep eligible Tata purchases on Infinity and use Octane for qualifying BPCL fills. Track each card’s cap and waiver separately.",
+          "cardId": "sbi-bpcl-octane"
+        },
+        {
+          "combo": "Tata Neu Infinity SBI + IDFC FIRST Millennia",
+          "fee": "₹1,499 standard annual fees before GST or waivers",
+          "reason": "Compare the IDFC card for spending outside the Tata ecosystem. Check each card’s redemption and foreign transaction fees.",
+          "cardId": "idfc-millennia"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What are NeuCoins and how can I use them?",
+          "a": "One NeuCoin gives ₹1 in eligible Tata savings. SBI transfers card-earned coins to NeuPass within seven working days of the statement cycle, subject to account eligibility."
+        },
+        {
+          "q": "Does every Tata brand earn 5%?",
+          "a": "The 5% requires an eligible merchant identifier and non-EMI purchase on a qualifying Tata route. The booklet lists partners such as BigBasket, Croma, 1mg, Air India and Taj."
+        },
+        {
+          "q": "Does the November HDFC manual claim apply here?",
+          "a": "SBI’s Infinity terms still specify automatic transfer. HDFC’s 25 November notice applies to HDFC’s own Tata Neu cards."
+        },
+        {
+          "q": "When do the coins expire?",
+          "a": "Check the expiry shown for the credited NeuPass balance. SBI may forfeit pending accrual in specific circumstances, including some product switches and payment defaults."
+        },
+        {
+          "q": "How many domestic and international lounge visits are included?",
+          "a": "Domestic access is up to eight annually, two per quarter, with the ₹75,000 prior-quarter spend rule and issuance exception. Priority Pass lists four outside India annually, one per quarter."
+        },
+        {
+          "q": "What does the card earn outside Tata brands?",
+          "a": "Other eligible purchases earn 1.5% in NeuCoins before transaction rounding and applicable caps. Fuel and listed categories are excluded."
+        },
+        {
+          "q": "What is the welcome bonus?",
+          "a": "The issuer lists 1,499 NeuCoins within 15 days after the joining fee is realised. GST on the fee is separate."
+        },
+        {
+          "q": "What is the RuPay UPI limit?",
+          "a": "The SBI booklet lists a monthly maximum of 500 NeuCoins on eligible UPI spend."
+        }
+      ],
+      "capMath": {
+        "title": "Track the NeuCoin caps separately from the lounge spend gate",
+        "body": "The SBI booklet lists 2,000 NeuCoins per month in each of grocery, insurance, utility, and telecom or cable. Qualifying RuPay UPI has a separate 500-NeuCoin monthly limit. SBI rounds down the reward on each transaction.\n\nDomestic lounges use ₹75,000 eligible spend in the previous calendar quarter, subject to the new-issuance exception. The ₹3 lakh fee waiver looks back 365 days from the annual fee billing date.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Grocery, insurance, utility, telecom and cable",
+              "Each category has its own points ceiling",
+              "2,000 NeuCoins per category per month"
+            ],
+            [
+              "Eligible RuPay UPI",
+              "Qualifying merchant payments",
+              "500 NeuCoins per month"
+            ],
+            [
+              "Domestic lounges",
+              "₹75,000 qualifying prior calendar-quarter spend",
+              "2 visits per quarter, up to 8 annually"
+            ],
+            [
+              "International lounges",
+              "Participating Priority Pass lounges outside India",
+              "1 per quarter, up to 4 annually"
+            ],
+            [
+              "Renewal fee reversal",
+              "₹3 lakh qualifying net retail spending",
+              "365 days before annual fee billing"
+            ]
+          ]
+        },
+        "source": [
+          "Tata Neu Infinity SBI Card membership terms",
+          "https://www.sbicard.com/lscs/v1/rsvnlt/nodeid/11308526461099604449"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "BigBasket groceries",
+          "reason": "Check the merchant route and track the grocery cap before counting any separate NeuPass bonus."
+        },
+        {
+          "category": "Croma electronics",
+          "reason": "Check non-EMI eligibility and compare the cash price with any separate EMI offer."
+        },
+        {
+          "category": "Domestic and international lounges",
+          "reason": "Check the quarter’s allowance against the airport list and your eligible spend."
+        },
+        {
+          "category": "Tata 1mg purchases",
+          "reason": "Use an eligible 1mg route and check the category and redemption terms."
+        },
+        {
+          "category": "Air India or Air India Express bookings",
+          "reason": "Check the merchant and any separate airline loyalty earn before pricing the ticket."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Fuel purchases",
+          "reason": "Fuel earns no NeuCoins. Compare the terms for your usual station network.",
+          "altCard": "sbi-bpcl-octane"
+        },
+        {
+          "category": "Comparing the two Infinity cards",
+          "reason": "Compare transfer process, eligible UPI and lounge conditions. HDFC’s manual claim does not change SBI’s published automatic transfer.",
+          "altCard": "hdfc-tata-neu-infinity"
+        },
+        {
+          "category": "Foreign-currency purchases",
+          "reason": "SBI lists 1.99% forex markup. Compare actual fees and reward value on alternatives before travelling.",
+          "altCard": "idfc-millennia"
+        },
+        {
+          "category": "Marketplace orders outside Tata",
+          "reason": "Compare Amazon Pay ICICI or Flipkart SBI by retailer, fulfilment route and return eligibility.",
+          "altCard": "amazon-icici"
+        }
+      ]
+    },
+    "sbi-flipkart": {
+      "summary": "Earn 5% at eligible Flipkart and Cleartrip merchants and 7.5% at Myntra. Each accelerated bucket has its own ₹4,000 cap in the reward quarter described in SBI’s booklet.",
+      "quickFacts": {
+        "waiver": "₹3.5 lakh eligible prior-year spend",
+        "lounge": "No standard airport lounge access listed",
+        "network": "Visa or Mastercard",
+        "rateLabel": "Eligible Myntra spend",
+        "rateValue": "7.5%",
+        "rateNote": "Separate ₹4,000 reward-quarter cap"
+      },
+      "values": [
+        "Flipkart co-branded cashback card.",
+        "Visa or Mastercard, check the issued card.",
+        "N/A",
+        "N/A",
+        "Subject to SBI Card’s application and underwriting requirements.",
+        "Check the issuer’s additional card eligibility and fees.",
+        "₹500 plus GST.",
+        "₹500 plus GST.",
+        "₹3.5 lakh eligible spend in the preceding year for renewal reversal.",
+        "No standard benefit verified.",
+        "Check your issued card’s foreign currency markup in the MITC.",
+        "Check the MITC for applicable INR conversion charges.",
+        "See the MITC for finance charges and late fees.",
+        "Cash advance fees and interest apply under the MITC.",
+        "Check the interest-free period and full-payment conditions in the MITC.",
+        "SBI Card statement cashback.",
+        "1% on other eligible purchases.",
+        "5% Flipkart and 5% Cleartrip in separate buckets, 7.5% Myntra, and 4% across the designated merchant group.",
+        "₹4,000 per accelerated bucket, per card-specific reward quarter. The booklet illustrates reset on the fourth bill.",
+        "Fuel, wallet and prepaid loads, specified utility and insurance spend, rent, government, education, jewellery, gaming, EMI and other listed purchases are excluded.",
+        "Automatically credited to the card account around statement generation. Check your statement for adjustments.",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "₹250 Flipkart e-gift voucher after fee realisation. The booklet states delivery within 60 days and one-year validity.",
+        "Spend-qualified fee reversal.",
+        "₹3.5 lakh qualifying preceding-year spending for renewal reversal.",
+        "N/A",
+        "N/A",
+        "N/A",
+        "No standard benefit verified.",
+        "Check forex and INR conversion charges in the issuer fee schedule.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Accelerated cashback applies only to eligible merchant identifiers. Sale discounts and cashback have their own rules.",
+        "Separate 1% waiver on eligible fuel transactions up to ₹4,000, capped at ₹400 per statement cycle.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check the issued card and app controls.",
+        "Flexipay is available on eligible purchases. Check cost and reward treatment.",
+        "Available for eligible offers. Check fees and tenure.",
+        "Use SBI Card’s app or online account for supported card controls.",
+        "Report loss immediately and check issuer liability terms.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "Flipkart SBI Card catalogue listing",
+          "https://www.sbicard.com/en/personal/sbi-credit-card.page"
+        ],
+        [
+          "Flipkart SBI Card cashback booklet",
+          "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/Flipkart-SBI-CreditCard-TandC-Booklet.pdf"
+        ],
+        [
+          "SBI Card fees and MITC",
+          "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Flipkart SBI + Amazon Pay ICICI",
+          "fee": "₹500 standard annual fees before GST or waivers",
+          "reason": "Use the eligible co-brand at each marketplace and compare minimums, exclusions and caps.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "Flipkart SBI + SBI SimplySAVE",
+          "fee": "₹999 standard annual fees before GST or waivers",
+          "reason": "Use Flipkart SBI on qualifying merchants and compare SimplySAVE’s points on eligible dining or grocery spending.",
+          "cardId": "sbi-simplysave"
+        },
+        {
+          "combo": "Flipkart SBI + SBI BPCL Octane",
+          "fee": "₹1,999 standard annual fees before GST or waivers",
+          "reason": "Use the shopping card for eligible orders and Octane for qualifying BPCL fuel with its own points cap and redemption route.",
+          "cardId": "sbi-bpcl-octane"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is the 5% Flipkart tier capped?",
+          "a": "Yes. The eligible Flipkart tier, including qualifying Shopsy and Flipkart Travel merchant IDs, is capped at ₹4,000 per reward quarter."
+        },
+        {
+          "q": "Do Flipkart EMI purchases earn cashback?",
+          "a": "The booklet excludes merchant EMI and Flexipay. On purchases converted after payment, previously credited cashback can be reversed."
+        },
+        {
+          "q": "How does cashback arrive?",
+          "a": "It is credited to the SBI Card account. Check the billing statement and later adjustments for returns, refunds and conversions."
+        },
+        {
+          "q": "Is Axis Flipkart better than Flipkart SBI?",
+          "a": "Compare the current fees, brands, tier caps and exclusions. The outcome depends on how much you spend at eligible merchants."
+        },
+        {
+          "q": "Does Flipkart Pay Later earn the same cashback?",
+          "a": "The terms require an eligible card transaction and the correct merchant identifier. Check the payment route before assuming that repaying a Pay Later balance qualifies."
+        },
+        {
+          "q": "What is the joining voucher?",
+          "a": "The booklet lists a ₹250 Flipkart voucher within 60 days of fee realisation, valid for one year."
+        },
+        {
+          "q": "How does the fuel surcharge waiver work?",
+          "a": "The booklet lists a 1% waiver on qualifying fuel transactions up to ₹4,000, with a maximum of ₹400 per statement cycle. Fuel earns no cashback."
+        },
+        {
+          "q": "Do all four accelerated tiers share one cap?",
+          "a": "Each tier has its own ₹4,000 ceiling. The four select merchants share the one 4% bucket."
+        }
+      ],
+      "capMath": {
+        "title": "Each accelerated cashback tier has its own ₹4,000 ceiling",
+        "body": "SBI’s booklet illustrates a card-specific reward quarter anchored to the first transaction and bill generation, with a reset at the fourth bill in its example. Track the period shown for your account. A ₹100 transaction minimum, merchant-ID qualification and per-transaction rounding affect cashback.\n\nAt 5%, ₹80,000 of eligible spend reaches the cap in either Flipkart or Cleartrip. The same amount of qualifying spend in the other bucket has its own allowance. Returns can reverse cashback.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Flipkart, including eligible Shopsy and Flipkart Travel",
+              "5%",
+              "₹4,000 per reward quarter"
+            ],
+            [
+              "Cleartrip",
+              "5%",
+              "₹4,000 per reward quarter"
+            ],
+            [
+              "Myntra",
+              "7.5%",
+              "₹4,000 per reward quarter"
+            ],
+            [
+              "Four select merchants",
+              "4% across the group",
+              "₹4,000 per reward quarter"
+            ],
+            [
+              "Other eligible purchases",
+              "1%",
+              "No base cap listed in the booklet"
+            ],
+            [
+              "Fuel surcharge waiver",
+              "1% on eligible transactions up to ₹4,000",
+              "₹400 per statement cycle"
+            ]
+          ]
+        },
+        "source": [
+          "Flipkart SBI Card cashback booklet",
+          "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/Flipkart-SBI-CreditCard-TandC-Booklet.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Flipkart shopping",
+          "reason": "Track qualifying transactions in the Flipkart bucket, including eligible Shopsy and Flipkart Travel."
+        },
+        {
+          "category": "Sale-event purchases",
+          "reason": "Check the discounted amount actually charged and the payment terms. Merchant EMI is excluded."
+        },
+        {
+          "category": "Myntra fashion",
+          "reason": "Use the separate 7.5% bucket where the purchase qualifies."
+        },
+        {
+          "category": "Cleartrip travel",
+          "reason": "Check Cleartrip merchant identification and its separate cashback allowance."
+        },
+        {
+          "category": "Other retail",
+          "reason": "The 1% tier depends on eligible spending and the transaction minimum."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Comparing Flipkart co-brands",
+          "reason": "Check Axis and SBI’s own fees and caps for your expected Flipkart, Myntra and partner spending.",
+          "altCard": "axis-flipkart"
+        },
+        {
+          "category": "Dining and groceries",
+          "reason": "Compare eligible SimplySAVE points and its redemption value against the Flipkart card’s base tier.",
+          "altCard": "sbi-simplysave"
+        },
+        {
+          "category": "Foreign purchases",
+          "reason": "Compare actual card fees and international earning rules by issuer.",
+          "altCard": "idfc-millennia"
+        },
+        {
+          "category": "Amazon orders",
+          "reason": "Compare eligible cashback by Prime status and order type.",
+          "altCard": "amazon-icici"
+        }
+      ]
     }
   }
 }

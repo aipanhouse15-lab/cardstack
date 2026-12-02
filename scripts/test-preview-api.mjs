@@ -85,7 +85,7 @@ assert.equal(sbiNeu.verified,true);
 assert.equal(sbiNeu.estimateReady,false);
 assert.equal(sbiNeu.rewards,null);
 assert.equal(sbiNeu.fee,1499);
-assert.equal(sbiNeu.reviewedAt,'2 October 2026');
+assert.equal(sbiNeu.reviewedAt,'2 December 2026');
 assert.match(sbiNeu.pointsInfo,/5% NeuCoins on eligible non-EMI purchases made on Tata Neu and at listed partner Tata brands/);
 assert.match(sbiNeu.lounge,/₹75,000 eligible spend in the preceding quarter/);
 assert.match(sbiNeu.estimateUnavailableReason,/Do not apply the partner rate to all grocery, shopping or travel spend/);

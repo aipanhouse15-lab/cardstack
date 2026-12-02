@@ -339,7 +339,7 @@ assert.equal(isEstimateReady(card('phonepe-sbi-select-black')),false);
 assert.equal(card('phonepe-sbi-select-black').caps.online,1000);
 assert.equal(card('sbi-flipkart').caps.capPeriod,'personalized quarterly cycle; see card-specific terms');
 assert.equal(card('sbi-flipkart').verified,true);
-assert.equal(card('sbi-flipkart').reviewedAt,'2 October 2026');
+assert.equal(card('sbi-flipkart').reviewedAt,'2 December 2026');
 assert.equal(card('sbi-flipkart').joiningFee,500);
 assert.match(card('sbi-flipkart').feeWaiver,/₹3\.5L annual spend in the preceding year/);
 assert.match(card('sbi-flipkart').rewardSourceUrl,/Flipkart-SBI-CreditCard-TandC-Booklet\.pdf/);

@@ -2,6 +2,24 @@ import Link from "next/link";
 import details from "@/data/featured-card-details.json";
 
 export function CardCashbackExample({ cardId }) {
+  if (cardId === "sbi-tata-neu-infinity") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What a month of Tata groceries and RuPay UPI earns</h2>
+        <p>₹45,000 in eligible Tata grocery spending would earn 2,250 NeuCoins at the 5% card rate before caps and rounding. The grocery limit brings it to <strong>2,000 NeuCoins</strong>.</p>
+        <p>Another ₹10,000 in separate, eligible non-grocery RuPay UPI payments earns up to 150 NeuCoins at 1.5% before rounding. This example excludes any extra NeuPass offer. SBI transfers earned coins to NeuPass under its own statement timetable.</p>
+      </section>
+    );
+  }
+  if (cardId === "sbi-flipkart") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What happens when one cashback bucket fills</h2>
+        <p>In one reward quarter, ₹90,000 in eligible Flipkart purchases would earn ₹4,500 at 5% before caps and rounding. The Flipkart bucket pays up to <strong>₹4,000</strong>.</p>
+        <p>₹20,000 in separate, eligible Myntra purchases could still earn ₹1,500 at 7.5%. That makes up to <strong>₹5,500 in statement cashback</strong> across the two buckets, assuming qualifying transactions, no prior cashback in the quarter, and no returns or EMI conversion.</p>
+      </section>
+    );
+  }
   if (cardId === "icici-mmt") {
     return (
       <section id="cashback-example" className="side-box">
