@@ -7163,6 +7163,882 @@
         }
       ]
     },
+    "icici-hpcl-coral": {
+      "summary": "Earn 2.5% cashback on qualifying HPCL fills of ₹500 or more, capped at ₹100 a month. A separate surcharge waiver has its own purchase band and terminal requirement.",
+      "quickFacts": {
+        "waiver": "₹50,000 eligible anniversary-year spend",
+        "lounge": "No standard airport lounge access listed",
+        "network": "Check issued variant",
+        "rateLabel": "HPCL fuel cashback",
+        "rateValue": "2.5%",
+        "rateNote": "₹100 monthly cashback cap"
+      },
+      "values": [
+        "Co-branded fuel credit card.",
+        "Confirm the network printed on your issued card.",
+        "N/A",
+        "Check issued network and route eligibility.",
+        "ICICI lists ages 21–65 and income and documentation requirements. Approval is subject to underwriting.",
+        "Plus Card is available. Check the issuer’s fee schedule before requesting an add-on. Fuel cashback combines primary and add-on spend.",
+        "₹199 + GST.",
+        "₹199 + GST from the second year.",
+        "Renewal fee reversed from year two after at least ₹50,000 of eligible spend in the preceding anniversary year. EMI is excluded.",
+        "No standard benefit verified.",
+        "3.5% per the product page.",
+        "Check the separate INR conversion charge in the MITC.",
+        "Up to 3.75% monthly under the conditions in the MITC. Late fees depend on the outstanding balance.",
+        "Cash advances incur a fee and interest from the withdrawal date. See the MITC.",
+        "Check the statement and MITC for the applicable interest-free period and conditions.",
+        "Fuel cashback and ICICI Reward Points.",
+        "2 points per ₹100 on eligible domestic and international retail. The card terms list 1 point per ₹100 for selected categories including utilities, groceries and departmental stores.",
+        "2.5% cashback on qualifying HPCL fills of ₹500 or more.",
+        "₹100 monthly fuel cashback. Separate statement-cycle spending limits apply to points in specified categories.",
+        "Fuel, EMI, cash advances, balance transfers, fees and reversed transactions are excluded from regular points. Non-HPCL purchases do not qualify for fuel cashback.",
+        "Qualifying fuel cashback is credited to the card statement. Check eligible routes for points separately.",
+        "Check the available travel vouchers and points prices in the issuer catalogue.",
+        "Compare the available catalogue prices and handling charges.",
+        "No standard benefit verified.",
+        "Confirm any handling fee before redeeming.",
+        "Check the expiry of your balance in ICICI Rewards.",
+        "No standard benefit verified.",
+        "Spend-qualified annual fee reversal.",
+        "₹50,000 eligible anniversary-year spend for the next renewal. BookMyShow has a separate spend gate.",
+        "N/A",
+        "N/A",
+        "N/A",
+        "No standard benefit verified.",
+        "2 points per ₹100 on eligible international retail. The product page lists 3.5% forex markup.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "25% off up to ₹100 on at least two BookMyShow tickets, up to twice a month, after ₹25,000 eligible spend in the prior spend quarter.",
+        "No standard benefit verified.",
+        "1% waiver at HPCL on ₹400–₹4,000 using an ICICI Bank POS. HP Pay wallet loads are excluded.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "On supported issued cards. Check your app controls and limits.",
+        "Available for qualifying purchases. Compare total EMI cost before converting.",
+        "Check availability, fees and terms with ICICI.",
+        "Use iMobile or Internet Banking to manage supported card settings.",
+        "Report the loss or unrecognised payment immediately. Issuer liability rules apply.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "ICICI HPCL Coral card and fees",
+          "https://www.icici.bank.in/personal-banking/cards/credit-card/hpcl-coral-credit-card"
+        ],
+        [
+          "ICICI HPCL Coral product terms",
+          "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/updated_terms-and-conditions-for-icici-bank-hpcl-coral-credit-card.pdf"
+        ],
+        [
+          "ICICI credit-card MITC",
+          "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf"
+        ],
+        [
+          "ICICI reward programme terms",
+          "https://www.icici.bank.in/personal-banking/cards/credit-card/credit-card-services/rewards/terms-and-conditions"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "HPCL Coral + SBI Cashback",
+          "fee": "₹1,198 standard annual fees before GST or waivers",
+          "reason": "Use HPCL Coral for qualifying fills and SBI Cashback for eligible online purchases. Track each card’s caps separately.",
+          "cardId": "sbi-cashback"
+        },
+        {
+          "combo": "HPCL Coral + MakeMyTrip ICICI",
+          "fee": "₹1,198 standard annual fees before GST or waivers",
+          "reason": "Keep fuel cashback on HPCL Coral and use MakeMyTrip ICICI only where the booking earns useful myCash.",
+          "cardId": "icici-mmt"
+        },
+        {
+          "combo": "HPCL Coral + Amazon Pay ICICI",
+          "fee": "₹199 standard annual fees before GST or waivers",
+          "reason": "Split eligible HPCL fills and Amazon orders. Prime status and purchase type affect Amazon rewards.",
+          "cardId": "amazon-icici"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When does the ₹199 renewal fee get reversed?",
+          "a": "From the second year, spend at least ₹50,000 in the prior anniversary year. EMI purchases do not count. The standard joining fee is separate."
+        },
+        {
+          "q": "Does HPCL Coral include airport lounge visits?",
+          "a": "The current HPCL Coral product page lists no standard airport lounge entitlement. Compare the published spend gate and fees if you are considering HPCL Super Saver."
+        },
+        {
+          "q": "How much HPCL fuel spending reaches the ₹100 cap?",
+          "a": "₹4,000 in eligible fills reaches the monthly cashback limit at 2.5%. Each fill must meet the ₹500 minimum, and the posting date determines the statement that receives the credit."
+        },
+        {
+          "q": "How can I check the fuel station’s payment terminal?",
+          "a": "For cashback, ICICI accepts eligible transactions at HPCL on any bank POS. For the separate waiver, ask the station to use an ICICI Bank POS and keep the fill between ₹400 and ₹4,000."
+        },
+        {
+          "q": "Can I redeem ICICI Reward Points for fuel?",
+          "a": "Check which redemptions your card account offers in iMobile or Internet Banking. The product terms publish fuel cashback separately and give no fixed rupee value for points at the pump."
+        },
+        {
+          "q": "Will a UPI payment or HP Pay wallet load get the same benefit?",
+          "a": "Use the published HPCL card-payment route when relying on cashback or waiver eligibility. The product terms exclude HP Pay wallet loads from the waiver."
+        },
+        {
+          "q": "Do highway outlets and non-HPCL stations qualify?",
+          "a": "The issuer’s cashback rule applies at eligible HPCL outlets, including highway locations if processed as qualifying HPCL fuel. IndianOil, BPCL and other non-HPCL stations are outside this offer."
+        },
+        {
+          "q": "How does the BookMyShow spend quarter work?",
+          "a": "ICICI requires ₹25,000 in eligible spend within its preceding spend window. Add-on cardholders must meet the gate individually for their own offer. Check the issuer dates before booking."
+        }
+      ],
+      "capMath": {
+        "title": "The cashback cap and surcharge waiver work separately",
+        "body": "At 2.5%, ₹4,000 in eligible HPCL fuel reaches the ₹100 monthly cashback cap. Each fill must be at least ₹500. Cashback tracks the posting date, and fills made in the last two days before statement generation can be credited in the next cycle. Primary and add-on spending is counted together.\n\nThe 1% waiver has a different ₹400–₹4,000 purchase band and needs an ICICI Bank POS. Points for eligible non-fuel spend follow separate statement-cycle limits.",
+        "examples": {
+          "columns": [
+            "Benefit",
+            "Qualification",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "HPCL fuel cashback",
+              "₹500 or more per eligible fill at HPCL, any bank POS",
+              "2.5%, up to ₹100 per month"
+            ],
+            [
+              "HPCL surcharge waiver",
+              "₹400–₹4,000 per eligible fill, ICICI Bank POS",
+              "1% waiver, calculated separately"
+            ],
+            [
+              "Utility and insurance points",
+              "Issuer merchant categories",
+              "₹40,000 eligible spend each per statement cycle"
+            ],
+            [
+              "Grocery and departmental stores",
+              "Issuer merchant categories",
+              "₹20,000 eligible spend per statement cycle"
+            ],
+            [
+              "Transportation points",
+              "Issuer merchant categories",
+              "₹10,000 eligible spend per statement cycle"
+            ],
+            [
+              "BookMyShow",
+              "₹25,000 in eligible prior spend-quarter purchases",
+              "Up to ₹100 per booking, twice monthly"
+            ]
+          ]
+        },
+        "source": [
+          "ICICI HPCL Coral product terms",
+          "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/updated_terms-and-conditions-for-icici-bank-hpcl-coral-credit-card.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Regular HPCL fills",
+          "reason": "Track the ₹100 ceiling if you typically buy about ₹4,000 of qualifying fuel each month."
+        },
+        {
+          "category": "Smaller top-ups at HPCL",
+          "reason": "A ₹400–₹499 fill on the right terminal can qualify for the surcharge waiver while missing the cashback minimum."
+        },
+        {
+          "category": "Occasional cinema bookings",
+          "reason": "Confirm the prior-quarter spend gate and the minimum of two tickets."
+        },
+        {
+          "category": "Lubricants at HPCL",
+          "reason": "Treat engine oil and other shop purchases as separate from fuel. Check the outlet’s coding and issuer eligibility before including them in your fuel cashback."
+        },
+        {
+          "category": "Low-fee card for regular fuel",
+          "reason": "Budget for ₹199 plus GST unless you qualify for renewal reversal. Paying the full statement on time avoids purchase interest under the card’s repayment terms."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Higher HPCL fuel spend",
+          "reason": "Compare the higher cashback cap and renewal fee on Super Saver.",
+          "altCard": "icici-hpcl-super-saver"
+        },
+        {
+          "category": "Lounge access",
+          "reason": "Compare the current spending and visit limits on Rubyx if you need a lounge benefit.",
+          "altCard": "icici-rubyx"
+        },
+        {
+          "category": "Regular BPCL or IndianOil fills",
+          "reason": "Use station-specific terms when comparing fuel cards. SBI BPCL Octane is one option for BPCL purchases.",
+          "altCard": "sbi-bpcl-octane"
+        },
+        {
+          "category": "Amazon purchases",
+          "reason": "Check Prime status and order eligibility for Amazon Pay ICICI. HPCL Coral’s fuel rate applies at qualifying HPCL pumps.",
+          "altCard": "amazon-icici"
+        }
+      ]
+    },
+    "icici-platinum": {
+      "summary": "No standard joining or annual fee. Earn 2 points per ₹100 on eligible retail and 1 point per ₹100 on eligible utilities and insurance, subject to category spending limits.",
+      "quickFacts": {
+        "waiver": "No standard joining or annual fee",
+        "lounge": "No standard airport lounge access listed",
+        "network": "Check issued variant",
+        "rateLabel": "Eligible retail",
+        "rateValue": "2 pts / ₹100",
+        "rateNote": "Catalogue value depends on the redemption"
+      },
+      "values": [
+        "Entry-level Platinum Chip credit card.",
+        "Confirm the network printed on your issued card.",
+        "The issuer also lists a separate FD-backed Platinum offer. Check your own product terms.",
+        "Check the issued network and eligible merchant routes.",
+        "ICICI lists ages 21–65 and income and documentation requirements. Approval is subject to underwriting.",
+        "Plus Card is available. Check the issuer’s fee schedule before requesting an add-on.",
+        "₹0 on the standard Platinum Chip product.",
+        "₹0 on the standard Platinum Chip product.",
+        "N/A",
+        "No standard joining or annual fee for the Platinum Chip offer.",
+        "3.5% per the product page.",
+        "Check the separate INR conversion charge in the MITC.",
+        "Up to 3.75% monthly under the conditions in the MITC. Late fees depend on the outstanding balance.",
+        "Cash advances incur a fee and interest from the withdrawal date. See the MITC.",
+        "Check the statement and MITC for the applicable interest-free period and conditions.",
+        "ICICI Reward Points.",
+        "2 points per ₹100 of eligible retail.",
+        "1 point per ₹100 of eligible utility and insurance spending. No accelerated category is listed on the product page.",
+        "Statement-cycle eligible spending limits are ₹40,000 each for utility and insurance, ₹20,000 for grocery and departmental stores and ₹10,000 for transportation.",
+        "Fuel does not earn retail points. See the MITC and programme terms for additional excluded transactions.",
+        "Check the options and any fee shown for your card in the rewards portal.",
+        "Check the available travel vouchers and points prices in the issuer catalogue.",
+        "Compare the available catalogue prices and handling charges.",
+        "No standard benefit verified.",
+        "Confirm any handling fee before redeeming.",
+        "Check the expiry of your balance in ICICI Rewards.",
+        "No standard benefit verified.",
+        "N/A",
+        "No renewal spend requirement for the standard fee-free offer.",
+        "N/A",
+        "N/A",
+        "N/A",
+        "No standard benefit verified.",
+        "The product page lists a 3.5% forex markup.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "1% waiver on qualifying ₹400–₹4,000 HPCL fuel transactions.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "On supported issued cards. Check your app controls and limits.",
+        "Available for qualifying purchases. Compare total EMI cost before converting.",
+        "Check availability, fees and terms with ICICI.",
+        "Use iMobile or Internet Banking to manage supported card settings.",
+        "Report the loss or unrecognised payment immediately. Issuer liability rules apply.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "ICICI Platinum Chip card and fees",
+          "https://www.icici.bank.in/personal-banking/cards/credit-card/platinum-chip-credit-card"
+        ],
+        [
+          "ICICI credit-card MITC",
+          "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf"
+        ],
+        [
+          "ICICI reward programme terms",
+          "https://www.icici.bank.in/personal-banking/cards/credit-card/credit-card-services/rewards/terms-and-conditions"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Platinum Chip + IDFC FIRST Millennia",
+          "fee": "₹0 standard annual fees",
+          "reason": "Check which card fits a specific purchase under its earn and redemption terms. Verify the issued card’s forex fees before travelling.",
+          "cardId": "idfc-millennia"
+        },
+        {
+          "combo": "Platinum Chip + SBI SimplySAVE",
+          "fee": "₹499 standard annual fees before GST or waivers",
+          "reason": "Compare SimplySAVE’s category earn for eligible in-person spending with keeping Platinum Chip as a fee-free backup.",
+          "cardId": "sbi-simplysave"
+        },
+        {
+          "combo": "Platinum Chip + Amazon Pay ICICI",
+          "fee": "₹0 standard annual fees",
+          "reason": "Use the Amazon co-brand where the order qualifies for cashback. Keep Platinum Chip for eligible retail purchases where catalogue points are useful.",
+          "cardId": "amazon-icici"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is the standard Platinum Chip card lifetime free?",
+          "a": "ICICI lists no joining or annual fee for the standard Platinum Chip card. Check your approval if your offer has a different Platinum or FD-backed name."
+        },
+        {
+          "q": "What are Platinum Chip reward points worth?",
+          "a": "Value depends on the reward and any handling fee quoted at redemption. Compare the points asked for with the cash price of the same reward."
+        },
+        {
+          "q": "Should I close this card after upgrading?",
+          "a": "Check for unused points, recurring payments and the impact on your available credit. Using the same balance against a lower total limit can increase credit utilisation. Confirm the terms of the card you intend to keep."
+        },
+        {
+          "q": "Does Platinum Chip waive the fuel surcharge?",
+          "a": "ICICI lists a 1% waiver for eligible HPCL fuel purchases of ₹400–₹4,000 for primary and Plus cardholders. The published product page does not specify a ₹250 monthly waiver."
+        },
+        {
+          "q": "Can I use it abroad?",
+          "a": "Check international controls in iMobile and the network on your issued card. ICICI lists a 3.5% forex markup, before any applicable taxes or conversion charges."
+        },
+        {
+          "q": "Can I convert a purchase to EMI?",
+          "a": "ICICI offers EMI on qualifying purchases. Compare the interest and processing charges for that offer, and check whether conversion reverses any points."
+        },
+        {
+          "q": "What credit limit will ICICI give me?",
+          "a": "The bank assigns the limit based on underwriting. Check your approval or card statement for the confirmed limit and ask ICICI about eligibility for an increase."
+        },
+        {
+          "q": "Do utility and insurance purchases share a ₹40,000 ceiling?",
+          "a": "The issuer lists ₹40,000 of eligible spending for each category per statement cycle. At 1 point per ₹100, either category can contribute up to 400 points on that spending before transaction rounding."
+        }
+      ],
+      "capMath": {
+        "title": "How the Platinum Chip statement-cycle limits work",
+        "body": "The issuer caps the amount of spending that can earn points in certain merchant categories. The ₹40,000 utility and insurance ceilings are separate. Grocery and departmental stores share a ₹20,000 ceiling, and eligible transportation has a ₹10,000 ceiling. Use the merchant coding shown in the MITC to determine which bucket applies.\n\nA utility bill of ₹45,000 that posts in one cycle earns on up to ₹40,000. At the current rate, that is 400 points before any account or transaction adjustments. Their rupee value depends on the reward selected.",
+        "examples": {
+          "columns": [
+            "Category",
+            "Eligible spend ceiling",
+            "Reset"
+          ],
+          "rows": [
+            [
+              "Utilities",
+              "₹40,000",
+              "Statement cycle"
+            ],
+            [
+              "Insurance",
+              "₹40,000",
+              "Statement cycle"
+            ],
+            [
+              "Grocery and departmental stores",
+              "₹20,000 combined",
+              "Statement cycle"
+            ],
+            [
+              "Transportation",
+              "₹10,000",
+              "Statement cycle"
+            ]
+          ]
+        },
+        "source": [
+          "ICICI credit-card MITC",
+          "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "A card with no recurring membership fee",
+          "reason": "Keep the fee at zero under the standard Platinum Chip offer."
+        },
+        {
+          "category": "Eligible utility and insurance bills",
+          "reason": "Track each category in its own statement-cycle bucket."
+        },
+        {
+          "category": "Keeping an existing credit line",
+          "reason": "Review your credit limit, recurring bills and any unused points before deciding which cards to keep."
+        },
+        {
+          "category": "Domestic backup and recurring bills",
+          "reason": "A fee-free backup can cover a declined primary card or a small recurring bill. Keep international use and merchant UPI subject to your issued card’s settings and network."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Everyday in-person rewards",
+          "reason": "Compare SBI SimplySAVE for purchases that qualify for its higher points rate.",
+          "altCard": "sbi-simplysave"
+        },
+        {
+          "category": "Category and repayment comparisons",
+          "reason": "Compare IDFC FIRST Millennia’s current earning tiers and fees for your spending.",
+          "altCard": "idfc-millennia"
+        },
+        {
+          "category": "Fuel outside HPCL",
+          "reason": "For regular IndianOil fills, see the SBI IOCL product record and confirm current issuer terms before relying on it.",
+          "altCard": "sbi-iocl"
+        },
+        {
+          "category": "Amazon online shopping",
+          "reason": "Compare Amazon Pay ICICI for qualifying Amazon orders. Platinum Chip rewards are points with a redemption-specific value.",
+          "altCard": "amazon-icici"
+        }
+      ]
+    },
+    "sbi-bpcl-octane": {
+      "summary": "Earn 25 points per ₹100 on eligible BPCL fuel, up to 2,500 points per billing cycle. At participating redemption outlets, 4 points buy ₹1 of eligible fuel. The surcharge waiver has its own rules.",
+      "quickFacts": {
+        "waiver": "₹2 lakh eligible annual spend",
+        "lounge": "Eligible Set A lounges. Check current access terms.",
+        "network": "Check issued variant",
+        "rateLabel": "Eligible BPCL fuel",
+        "rateValue": "25 pts / ₹100",
+        "rateNote": "Up to 2,500 points per billing cycle"
+      },
+      "values": [
+        "BPCL co-branded fuel rewards card.",
+        "Confirm the network on the issued card.",
+        "N/A",
+        "Check the issued RuPay variant and eligibility. The Octane terms exclude RuPay UPI fuel payments from the BPCL surcharge waiver.",
+        "Subject to SBI Card’s application and underwriting requirements.",
+        "Check the issuer’s additional card eligibility and fees.",
+        "₹1,499 plus applicable GST.",
+        "₹1,499 plus applicable GST.",
+        "Renewal reversed at ₹2 lakh or more of qualifying prior-year spend.",
+        "No standard benefit verified.",
+        "Check your issued card’s foreign currency markup in the MITC.",
+        "Check the MITC for applicable INR conversion charges.",
+        "See the MITC for finance charges and late fees.",
+        "Cash advance fees and interest apply under the MITC.",
+        "Check the interest-free period and full-payment conditions in the MITC.",
+        "SBI Card Reward Points.",
+        "1 point per ₹100 on other eligible retail.",
+        "25 points per ₹100 on eligible BPCL fuel and qualifying Bharat Gas bookings. 10 points per ₹100 on qualifying dining, grocery, departmental-store and movie purchases.",
+        "Fuel 2,500 points per cycle. Bharat Gas 500 per cycle. The four lifestyle categories share 7,500 points per month.",
+        "Fuel outside the qualifying BPCL route earns no regular retail points. Check the issuer exclusions for other purchases.",
+        "Check SBI Card for available redemption routes and charges.",
+        "Some travel rewards are available through the SBI Card catalogue.",
+        "Redeem at eligible BPCL outlets, via listed fuel vouchers or for rewards in the issuer catalogue.",
+        "No standard benefit verified.",
+        "Check the issuer’s fees for your selected redemption method.",
+        "Check the expiry date shown in your SBI Card rewards account.",
+        "6,000 points after payment of the joining fee, subject to issuer terms.",
+        "Eligible spend can reverse the renewal fee.",
+        "₹2 lakh annual eligible spend for renewal reversal.",
+        "SBI Card lists Octane in Set A. Check the current visit entitlement and participating lounge before travel.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check the MITC for foreign-use fees and eligibility.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Eligible dining earns 10 points per ₹100 within a shared monthly bucket.",
+        "Eligible movie purchases earn 10 points per ₹100 within the same bucket.",
+        "No standard benefit verified.",
+        "1% on qualifying BPCL transactions up to ₹4,000, capped at ₹100 per month. RuPay UPI payments are excluded from the waiver.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check the issued card and app controls.",
+        "Flexipay is available on eligible purchases. Check cost and reward treatment.",
+        "Available for eligible offers. Check fees and tenure.",
+        "Use SBI Card’s app or online account for supported card controls.",
+        "Report loss immediately and check issuer liability terms.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "SBI Card BPCL Octane product page",
+          "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html"
+        ],
+        [
+          "SBI Card Octane membership terms",
+          "https://www.sbicard.com/lscs/v1/rsvnlt/nodeid/5486372405396826477"
+        ],
+        [
+          "SBI Card fees and MITC",
+          "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+        ],
+        [
+          "SBI Card participating lounge list",
+          "https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Octane + Amazon Pay ICICI",
+          "fee": "₹1,499 standard annual fees before GST or waivers",
+          "reason": "Use Octane for eligible BPCL fuel and Amazon Pay ICICI for qualifying Amazon orders. Check Prime status and order type.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "Octane + IDFC FIRST Millennia",
+          "fee": "₹1,499 standard annual fees before GST or waivers",
+          "reason": "Use Octane at BPCL and compare both cards’ terms for other purchases and overseas spending.",
+          "cardId": "idfc-millennia"
+        },
+        {
+          "combo": "Octane + SBI SimplySAVE",
+          "fee": "₹1,998 standard annual fees before GST or waivers",
+          "reason": "If Octane’s lifestyle bucket is full, check whether the next dining or grocery purchase qualifies under SimplySAVE’s own points terms.",
+          "cardId": "sbi-simplysave"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where does the 6.25% BPCL figure come from?",
+          "a": "25 points per ₹100 multiplied by ₹0.25 per point gives ₹6.25 in eligible fuel redemption before the cap. Any surcharge waiver is calculated separately."
+        },
+        {
+          "q": "How much BPCL spend reaches the fuel points cap?",
+          "a": "₹10,000 at 25 points per ₹100 reaches 2,500 points, assuming eligible spend in complete earning blocks within one billing cycle."
+        },
+        {
+          "q": "Does every BPCL outlet qualify?",
+          "a": "SBI Card checks eligible BPCL merchant identifiers. Confirm that the transaction qualifies and check participating outlets separately for instant redemption."
+        },
+        {
+          "q": "How do I redeem Octane points?",
+          "a": "Check participating BPCL outlets and available fuel vouchers. SBI Card also lists catalogue rewards. Use the value and any fees shown for the route you choose."
+        },
+        {
+          "q": "How many airport lounge visits does Octane include?",
+          "a": "SBI lists Octane in Set A on its lounge page. The product site has quoted four domestic visits annually, up to one per quarter. Check your current entitlement and eligible location before travel."
+        },
+        {
+          "q": "How much does Octane cost and when is it waived?",
+          "a": "Standard joining and renewal fees are ₹1,499 plus GST each. The prior-year eligible spend threshold for renewal reversal is ₹2 lakh."
+        },
+        {
+          "q": "Is Octane better than the regular SBI BPCL card?",
+          "a": "Compare eligible fuel spend, redemption access and your attainable fee waiver. The regular card has a separate lower fee and its own earn rate and cap."
+        },
+        {
+          "q": "Do Bharat Gas bookings share the BPCL fuel cap?",
+          "a": "Qualifying cylinder bookings via the Bharat Gas app or website have a separate limit of 500 points per billing cycle."
+        }
+      ],
+      "capMath": {
+        "title": "Fuel, gas and lifestyle rewards have separate limits",
+        "body": "At 25 points per ₹100, ₹10,000 in eligible BPCL fuel reaches 2,500 points for the billing cycle. Bharat Gas app and website bookings earn into a separate 500-point bucket. The surcharge waiver is another benefit, and only qualifying BPCL transactions up to ₹4,000 are eligible.\n\nGroceries, department stores, movies and dining share 7,500 points per month. Merchant coding determines which purchases qualify.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "BPCL fuel",
+              "25 points per ₹100",
+              "2,500 points per billing cycle"
+            ],
+            [
+              "Bharat Gas app or website",
+              "25 points per ₹100 on eligible bookings",
+              "500 points per billing cycle"
+            ],
+            [
+              "Dining, grocery, department stores and movies",
+              "10 points per ₹100 in eligible categories",
+              "7,500 points per month across all four"
+            ],
+            [
+              "BPCL surcharge waiver",
+              "1% on eligible transactions up to ₹4,000",
+              "₹100 per month"
+            ]
+          ]
+        },
+        "source": [
+          "SBI Card Octane membership terms",
+          "https://www.sbicard.com/lscs/v1/rsvnlt/nodeid/5486372405396826477"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Regular BPCL petrol and diesel",
+          "reason": "Check the qualifying terminal and whether you can redeem on your usual fuel route."
+        },
+        {
+          "category": "Dining, groceries, department stores and movies",
+          "reason": "Track these as one bonus bucket. Retailer name alone cannot confirm the merchant category."
+        },
+        {
+          "category": "Bharat Gas cylinder bookings",
+          "reason": "Book through the stated app or website and track the separate 500-point billing-cycle limit."
+        },
+        {
+          "category": "Domestic airport visits",
+          "reason": "Check your current visit eligibility and terminal against the issuer list."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "IndianOil fuel",
+          "reason": "Compare the product record for IndianOil and check current network and issuer terms before relying on its benefits.",
+          "altCard": "sbi-iocl"
+        },
+        {
+          "category": "HPCL fuel",
+          "reason": "Check HPCL Coral’s cashback cap and surcharge-waiver conditions.",
+          "altCard": "icici-hpcl-coral"
+        },
+        {
+          "category": "Online shopping",
+          "reason": "Compare Amazon Pay ICICI for qualifying Amazon purchases.",
+          "altCard": "amazon-icici"
+        },
+        {
+          "category": "Foreign spending",
+          "reason": "Check the foreign transaction fees of each card. IDFC FIRST Millennia has its own rates and conditions.",
+          "altCard": "idfc-millennia"
+        },
+        {
+          "category": "Spend above the BPCL cap",
+          "reason": "Compare eligible fuel savings and where you can redeem. If considering Diners Black for travel, its legacy travel benefits and availability are separate from fuel earn.",
+          "altCard": "hdfc-diners-black"
+        }
+      ]
+    },
+    "phonepe-sbi-select-black": {
+      "summary": "Earn up to 10 points per ₹100 on qualifying PhonePe bills, travel and insurance. Insurance, other eligible PhonePe spending and online spending have different caps.",
+      "quickFacts": {
+        "waiver": "₹3 lakh eligible annual retail spend",
+        "lounge": "4 domestic visits/year, up to 1/quarter",
+        "network": "Visa/RuPay, confirm issued variant",
+        "rateLabel": "Eligible PhonePe categories",
+        "rateValue": "10 pts / ₹100",
+        "rateNote": "Separate insurance and non-insurance limits"
+      },
+      "values": [
+        "PhonePe co-branded rewards card.",
+        "Visa/RuPay, confirm your card.",
+        "N/A",
+        "Eligible PhonePe Scan & Pay earns 1% value back. From 1 July 2026, UPI outside PhonePe earns no points.",
+        "Subject to SBI Card’s application and underwriting requirements.",
+        "Check the issuer’s additional card eligibility and fees.",
+        "₹1,499 plus applicable GST.",
+        "₹1,499 plus applicable GST.",
+        "Renewal reversed on ₹3 lakh qualifying retail spend in the previous membership year.",
+        "Check the offer at approval. Standard joining and renewal fees apply.",
+        "Check your issued card’s foreign currency markup in the MITC.",
+        "Check the MITC for applicable INR conversion charges.",
+        "See the MITC for finance charges and late fees.",
+        "Cash advance fees and interest apply under the MITC.",
+        "Check the interest-free period and full-payment conditions in the MITC.",
+        "SBI Card Reward Points.",
+        "1 point per ₹100 on other eligible purchases, with a ₹100 minimum transaction.",
+        "10 points per ₹100 for qualifying PhonePe routes, 5 points per ₹100 on eligible online spending.",
+        "PhonePe non-insurance: 1,500 points. PhonePe insurance: 500. Online: 1,000. Other: 2,000. All per calendar month.",
+        "Outside-PhonePe UPI, utilities and insurance outside the app, fuel, rent, wallets and other listed categories are excluded.",
+        "Eligible statement credit at ₹1 per point.",
+        "Check available travel rewards. The separate Yatra milestone voucher has its own terms.",
+        "SBI Card offers eligible vouchers at ₹1 per point per the product terms.",
+        "No standard benefit verified.",
+        "Issuer rewards terms waive the redemption fee for the card. Check the chosen route.",
+        "Check the expiry date shown in your SBI Card rewards account.",
+        "₹1,500 PhonePe e-gift card under the issuer’s welcome terms.",
+        "Spend-qualified annual fee reversal.",
+        "₹5,000 Yatra e-voucher at ₹5 lakh qualifying annual spend, subject to voucher terms.",
+        "4 complimentary domestic visits per year, maximum 1 per quarter. Check the participating list.",
+        "Primary cardholders can request 24 months of Priority Pass membership. Check per-visit and guest charges.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check foreign transaction charges under the MITC.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Eligible online retail has a separate earn tier. Check merchant and payment route.",
+        "1% on qualifying fuel transactions of ₹500–₹4,000, capped at ₹250 per statement cycle.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Priority Pass membership subject to issuer terms.",
+        "Check the issued card and app controls.",
+        "Flexipay is available on eligible purchases. Check cost and reward treatment.",
+        "Available for eligible offers. Check fees and tenure.",
+        "Use SBI Card’s app or online account for supported card controls.",
+        "Report loss immediately and check issuer liability terms.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "SBI Card PhonePe SELECT BLACK product page",
+          "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html"
+        ],
+        [
+          "SBI Card SELECT BLACK terms",
+          "https://www.sbicard.com/lscs/v1/rsvnlt/nodeid/16197311228453450023"
+        ],
+        [
+          "July 2026 issuer rewards revision",
+          "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/PhonePe-Black-pdf-27Apr2026.pdf"
+        ],
+        [
+          "SBI Card fees and MITC",
+          "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+        ],
+        [
+          "SBI Card participating lounge list",
+          "https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "SELECT BLACK + Amazon Pay ICICI",
+          "fee": "₹1,499 standard annual fees before GST or waivers",
+          "reason": "Track PhonePe spend in its own buckets and compare fees and eligibility for Amazon orders separately.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "SELECT BLACK + SBI BPCL Octane",
+          "fee": "₹2,998 standard annual fees before GST or waivers",
+          "reason": "Use Octane for qualifying BPCL fuel and SELECT BLACK for eligible PhonePe bills. Check each card’s waiver separately.",
+          "cardId": "sbi-bpcl-octane"
+        },
+        {
+          "combo": "SELECT BLACK + IDFC FIRST Millennia",
+          "fee": "₹1,499 standard annual fees before GST or waivers",
+          "reason": "Use SELECT BLACK in eligible PhonePe categories and compare the other card’s terms for other retail, fees and foreign spend.",
+          "cardId": "idfc-millennia"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which PhonePe purchases earn 10 points per ₹100?",
+          "a": "Qualifying in-app recharges, utilities, bill payments, travel and insurance can qualify. Insurance and non-insurance have different caps."
+        },
+        {
+          "q": "How often can I use the domestic lounge benefit?",
+          "a": "SBI lists four visits per year, up to one in a quarter. Check qualifying lounges and the separate Priority Pass charges before relying on access."
+        },
+        {
+          "q": "How much is one SELECT BLACK point worth?",
+          "a": "The product terms list ₹1 per point on eligible statement credit or voucher redemptions."
+        },
+        {
+          "q": "How is this different from another SBI SELECT card?",
+          "a": "Treat SELECT BLACK as a distinct co-brand and compare its PhonePe earn rules, renewal threshold, exclusions and lounge terms with the exact other product."
+        },
+        {
+          "q": "Can I use the points directly on a PhonePe bill?",
+          "a": "The terms describe SBI Card redemption routes. Check whether a voucher can be used for your intended purchase and distinguish that from paying with the card through PhonePe."
+        },
+        {
+          "q": "What does it take to waive the renewal fee?",
+          "a": "Standard renewal is ₹1,499 plus GST. SBI Card reverses it at ₹3 lakh or more in eligible retail spend in the preceding membership year."
+        },
+        {
+          "q": "What if I stop paying through PhonePe?",
+          "a": "You lose access to the in-app earn tier for future purchases outside that route. Check your existing points balance, redemption options and expiry separately."
+        },
+        {
+          "q": "Does RuPay UPI outside PhonePe earn points?",
+          "a": "From 1 July 2026, outside-PhonePe UPI earns no points. Eligible Scan & Pay in the PhonePe app earns 1% under the card terms."
+        }
+      ],
+      "capMath": {
+        "title": "The revised PhonePe buckets reset by calendar month",
+        "body": "The July 2026 rules separate qualifying PhonePe insurance from other eligible in-app categories. At 10 points per ₹100, ₹15,000 in qualifying non-insurance spend reaches 1,500 points, while ₹5,000 in eligible insurance reaches 500.\n\nThe posting or settlement date determines the month. Each transaction must be at least ₹100 and meet the applicable payment route and merchant eligibility. The separate fuel surcharge waiver follows the statement cycle.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "PhonePe non-insurance",
+              "10 points per ₹100 on eligible categories",
+              "1,500 points per calendar month"
+            ],
+            [
+              "PhonePe insurance",
+              "10 points per ₹100 on eligible in-app insurance",
+              "500 points per calendar month"
+            ],
+            [
+              "Eligible online spending",
+              "5 points per ₹100",
+              "1,000 points per calendar month"
+            ],
+            [
+              "Other eligible spending",
+              "1 point per ₹100",
+              "2,000 points per calendar month"
+            ],
+            [
+              "Eligible in-app Scan & Pay",
+              "1% value back in PhonePe",
+              "Outside-PhonePe UPI excluded"
+            ],
+            [
+              "Fuel surcharge waiver",
+              "1% on eligible ₹500–₹4,000 purchases",
+              "₹250 per statement cycle"
+            ]
+          ]
+        },
+        "source": [
+          "SBI Card SELECT BLACK terms",
+          "https://www.sbicard.com/lscs/v1/rsvnlt/nodeid/16197311228453450023"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "PhonePe utility bills and recharges",
+          "reason": "Use the eligible app route and track posting dates and the non-insurance bucket."
+        },
+        {
+          "category": "Domestic airport trips",
+          "reason": "Plan against one visit per quarter and check whether the intended lounge participates."
+        },
+        {
+          "category": "Everyday and online purchases",
+          "reason": "Check the separate earn tiers. Outside-PhonePe UPI earns no points."
+        },
+        {
+          "category": "PhonePe insurance and travel",
+          "reason": "Check the separate insurance limit and the distinction between app travel earn and the Yatra milestone benefit."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "BPCL fuel rewards",
+          "reason": "SELECT BLACK lists a surcharge waiver but excludes fuel from points. Compare the Octane fuel earning and redemption terms.",
+          "altCard": "sbi-bpcl-octane"
+        },
+        {
+          "category": "Amazon shopping",
+          "reason": "Compare qualifying order rewards and Prime status against this card’s online earn and cap.",
+          "altCard": "amazon-icici"
+        },
+        {
+          "category": "Frequent travel",
+          "reason": "Check your actual lounge need, award costs and current terms before trading up to a higher-fee card."
+        },
+        {
+          "category": "Foreign currency spending",
+          "reason": "Compare both issuer schedules for foreign spending before choosing a card for travel.",
+          "altCard": "idfc-millennia"
+        }
+      ]
+    },
     "sbi-tata-neu-infinity": {
       "summary": "Earn 5% in NeuCoins on eligible Tata purchases and 1.5% on other eligible spending. SBI transfers earned coins to NeuPass automatically. Check the individual reward caps and lounge spend requirement.",
       "quickFacts": {

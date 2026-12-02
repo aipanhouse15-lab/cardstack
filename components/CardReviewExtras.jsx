@@ -20,6 +20,42 @@ export function CardCashbackExample({ cardId }) {
       </section>
     );
   }
+  if (cardId === "sbi-bpcl-octane") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What three ₹4,000 BPCL fills are worth</h2>
+        <p>₹12,000 of qualifying BPCL fuel in one billing cycle would earn 3,000 points before the cap. The card awards <strong>2,500 points</strong>, worth ₹625 if redeemed through the eligible fuel route at four points per rupee.</p>
+        <p>If the same fills also qualify for the separate 1% surcharge waiver in one month, the waiver can save up to ₹100 after its own cap.</p>
+      </section>
+    );
+  }
+  if (cardId === "phonepe-sbi-select-black") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What posts across three PhonePe card buckets</h2>
+        <p>In one month, ₹18,000 in qualifying PhonePe bills reaches the 1,500-point cap. ₹6,000 of qualifying PhonePe insurance reaches its separate 500-point cap. Another ₹8,000 in eligible online spend adds 400 points.</p>
+        <p>The total is <strong>2,400 points</strong>, worth ₹2,400 if redeemed at ₹1 per point, assuming all transactions meet the ₹100 minimum and post in the same calendar month.</p>
+      </section>
+    );
+  }
+  if (cardId === "icici-hpcl-coral") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What three ₹1,500 HPCL fills earn</h2>
+        <p>On ₹4,500 of eligible fuel posted in the same month, 2.5% gives ₹112.50 before the cap. The cashback is capped at <strong>₹100</strong>.</p>
+        <p>If every fill also qualifies on an ICICI Bank terminal, the separate 1% surcharge waiver saves up to ₹45. If the station uses another bank’s terminal, only the cashback benefit applies.</p>
+      </section>
+    );
+  }
+  if (cardId === "icici-platinum") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">How a large bill changes your points total</h2>
+        <p>In one statement cycle, ₹45,000 of qualifying utility payments earns 400 points after the ₹40,000 spend ceiling. A separate ₹10,000 of qualifying insurance earns 100 points.</p>
+        <p>Another ₹5,000 in eligible general retail earns 100 points. That makes <strong>600 points</strong> in this example. Check the catalogue and charges to see what they can buy.</p>
+      </section>
+    );
+  }
   if (cardId === "icici-mmt") {
     return (
       <section id="cashback-example" className="side-box">

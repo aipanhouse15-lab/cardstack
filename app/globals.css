@@ -666,7 +666,7 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
   --mut: #211d24;
   --dim: #392f3d;
 }
-:root[data-theme="light"] .chero:has(.reviewed-card-art, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .kotak-dream-illustration, .axis-cashback-illustration, .axis-horizon-illustration, .axis-magnus-illustration, .axis-myzone-illustration, .axis-neo-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration, .paytm-illustration, .ultimo-illustration, .mmt-illustration, .hpcl-super-saver-illustration, .sbi-neu-infinity-illustration, .sbi-flipkart-illustration) h1 span {
+:root[data-theme="light"] .chero:has(.reviewed-card-art, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .kotak-dream-illustration, .axis-cashback-illustration, .axis-horizon-illustration, .axis-magnus-illustration, .axis-myzone-illustration, .axis-neo-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration, .paytm-illustration, .ultimo-illustration, .mmt-illustration, .hpcl-super-saver-illustration, .phonepe-black-illustration, .sbi-neu-infinity-illustration, .sbi-flipkart-illustration) h1 span {
   color: var(--ivory) !important;
 }
 .chero:has(.reviewed-card-art) {
@@ -796,7 +796,7 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
   border-left-color: #9b5ad4;
   border-bottom-color: #d64d8e;
 }
-.bigcard:is(.emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .kotak-dream-illustration, .axis-cashback-illustration, .axis-horizon-illustration, .axis-magnus-illustration, .axis-myzone-illustration, .axis-neo-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration, .paytm-illustration, .ultimo-illustration, .mmt-illustration, .hpcl-super-saver-illustration, .sbi-neu-infinity-illustration, .sbi-flipkart-illustration) {
+.bigcard:is(.emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .kotak-dream-illustration, .axis-cashback-illustration, .axis-horizon-illustration, .axis-magnus-illustration, .axis-myzone-illustration, .axis-neo-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration, .paytm-illustration, .ultimo-illustration, .mmt-illustration, .hpcl-super-saver-illustration, .phonepe-black-illustration, .sbi-neu-infinity-illustration, .sbi-flipkart-illustration) {
   color: #f5f9f6;
   border: 1px solid var(--card-edge);
   overflow: hidden;
@@ -1127,6 +1127,36 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
   transform: rotate(-13deg);
 }
 
+.bigcard.phonepe-black-illustration {
+  --card-edge: #5b4b77;
+  background: radial-gradient(ellipse at 90% 17%, #392351, transparent 56%),
+    linear-gradient(140deg, #231d2e, #100f1a 65%);
+}
+.phonepe-black-illustration::before,
+.phonepe-black-illustration::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 16%;
+  right: 9%;
+  width: 39%;
+  aspect-ratio: 1;
+  border: 2px solid #a74df4;
+  border-right-color: #6b6ff1;
+  border-bottom-color: #27c3df;
+  border-radius: 35% 45% 40% 42%;
+  transform: rotate(-25deg);
+  box-shadow: 0 0 22px #7f52f938;
+}
+.phonepe-black-illustration::after {
+  top: 23%;
+  right: 16%;
+  width: 31%;
+  border-width: 1px;
+  opacity: .65;
+  transform: rotate(-15deg);
+}
+
 .bigcard.hpcl-super-saver-illustration {
   --card-edge: #647583;
   background: linear-gradient(125deg, #1c303e 22%, #254955 65%, #2d3658);
@@ -1156,7 +1186,7 @@ main main svg { display: block; background: #1A1926; border: 1px solid #3D3A4E; 
 }
 .card-illustration-label { color: var(--mut); font: 11px var(--mono); }
 @media (max-width: 560px) {
-  .bigcard:is(.simplyclick-illustration, .simplysave-illustration, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .kotak-dream-illustration, .axis-cashback-illustration, .axis-horizon-illustration, .axis-magnus-illustration, .axis-myzone-illustration, .axis-neo-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration, .paytm-illustration, .ultimo-illustration, .mmt-illustration, .hpcl-super-saver-illustration, .sbi-neu-infinity-illustration, .sbi-flipkart-illustration) { width: min(300px, 90%); padding: 17px; border-radius: 14px; }
+  .bigcard:is(.simplyclick-illustration, .simplysave-illustration, .regalia-illustration, .flipkart-illustration, .emeralde-illustration, .lit-illustration, .zenith-illustration, .first-select-illustration, .kotak-dream-illustration, .axis-cashback-illustration, .axis-horizon-illustration, .axis-magnus-illustration, .axis-myzone-illustration, .axis-neo-illustration, .axis-privilege-illustration, .axis-iocl-illustration, .axis-superelite-illustration, .neu-plus-illustration, .neu-infinity-illustration, .paytm-illustration, .ultimo-illustration, .mmt-illustration, .hpcl-super-saver-illustration, .phonepe-black-illustration, .sbi-neu-infinity-illustration, .sbi-flipkart-illustration) { width: min(300px, 90%); padding: 17px; border-radius: 14px; }
   .card-illustration-chip { margin-top: 14px; }
 }
 /* Axis supplies the Atlas image already angled, with transparent corners. */
