@@ -2,6 +2,96 @@ import Link from "next/link";
 import details from "@/data/featured-card-details.json";
 
 export function CardCashbackExample({ cardId }) {
+  if (cardId === "hsbc-platinum") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What ₹30,000 in eligible purchases can earn</h2>
+        <p>At two points per ₹150, ₹30,000 of eligible purchases earns <strong>400 HSBC points</strong>. The calculation excludes portal bonuses and purchases that earn no base points.</p>
+        <p>At HSBC’s published 2:1 KrisFlyer ratio, those points represent 200 miles if the transfer meets the app’s requirements. Check expiry and the points needed for the award before transferring.</p>
+      </section>
+    );
+  }
+  if (cardId === "au-xcite-ace") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What three months of eligible spending unlocks</h2>
+        <p>₹16,000, ₹16,000 and ₹18,000 in eligible net retail purchases in one calendar quarter total <strong>₹50,000</strong>. That meets the published spending condition for up to two domestic airport lounge visits in the following quarter.</p>
+        <p>Separately, a qualifying ₹2,000 fuel transaction can waive ₹20 of surcharge if the ₹100 statement-cycle allowance still has room. Check the monthly cashback milestones independently.</p>
+      </section>
+    );
+  }
+  if (cardId === "hsbc-live-plus") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What ₹25,000 of eligible purchases earns across both tiers</h2>
+        <p>₹15,000 spread across qualifying dining, groceries and utilities would earn ₹1,500 at 10% before the cap. The actual credit for that bucket is <strong>₹1,200</strong>.</p>
+        <p>₹10,000 of separate eligible domestic purchases at 1.5% adds ₹150, for <strong>₹1,350 total cashback</strong> before any refunds or reversals.</p>
+      </section>
+    );
+  }
+  if (cardId === "hsbc-travelone") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What 1,200 HSBC points can become</h2>
+        <p>₹25,000 in eligible airline bookings earns 1,000 points if the bonus bucket has room. Another ₹10,000 in eligible base-rate purchases earns 200 points.</p>
+        <p>At the published ratios, <strong>1,200 points</strong> convert to 1,200 KrisFlyer miles or 600 United MileagePlus miles if the transfer qualifies. Check availability, transfer requirements and award taxes before valuing them.</p>
+      </section>
+    );
+  }
+  if (cardId === "idfc-power-plus") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What ₹13,500 of qualifying HPCL fuel can earn</h2>
+        <p>With complete ₹150 earning blocks and enough room under the cycle credit limit, ₹13,500 would earn 2,700 bank points before the fuel cap. The card awards at most <strong>2,400 points</strong>, worth ₹600 at ₹0.25 per point before applicable fees.</p>
+        <p>If the purchases qualify through HP Pay, its own cap applies separately. Up to 600 Happy Coins is ₹150 in eligible HP Pay value. Check the posting and payment route before counting both benefits.</p>
+      </section>
+    );
+  }
+  if (cardId === "scapia") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What the same eligible spend earns by route</h2>
+        <p>₹10,000 of qualifying domestic Visa purchases earns 1,000 Coins, or ₹200 in eligible app booking value. The same total in qualifying RuPay purchases above the transaction threshold earns 500 Coins, worth ₹100.</p>
+        <p>A separate ₹10,000 qualifying booking in the Scapia app earns 2,000 Coins, worth <strong>₹400 in eligible booking value</strong>. Compare the total booking price and any redemption fee before counting it as savings.</p>
+      </section>
+    );
+  }
+  if (cardId === "idfc-millennia") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What one redemption fee does to 1,300 points</h2>
+        <p>₹20,000 in eligible dining and ₹20,000 in eligible regular purchases earn 1,000 and 300 points respectively, assuming complete ₹200 blocks and room within the cycle’s credit limit.</p>
+        <p>At ₹0.25 per point that is ₹325 before fees. With one ₹99 fee plus 18% GST, the value is about <strong>₹208</strong> on ₹40,000 of spending.</p>
+      </section>
+    );
+  }
+  if (cardId === "idfc-ashva") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What the same Ashva points are worth in two routes</h2>
+        <p>If ₹15,000 of qualifying regular spend posts after the 10X threshold has already been reached, it earns 1,000 points in complete ₹150 blocks, assuming there is room within the cycle’s credit limit.</p>
+        <p>That is <strong>₹250</strong> at the standard ₹0.25 value, or <strong>₹400</strong> on an eligible flight or hotel redemption through the app, before any applicable fees.</p>
+      </section>
+    );
+  }
+  if (cardId === "sbi-titan") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What two Titan purchases earn in one quarter</h2>
+        <p>₹1,50,000 at a qualifying 7.5% Titan merchant would earn ₹11,250 before the cap. With no earlier rewards in that bucket, cashback is limited to <strong>₹10,000</strong>.</p>
+        <p>A separate ₹25,000 qualifying Tanishq purchase gives <strong>₹750 in voucher value</strong>, provided that bucket has room. The voucher is usable only under its own redemption terms.</p>
+      </section>
+    );
+  }
+  if (cardId === "bob-premier") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">When a month’s points are enough to redeem</h2>
+        <p>₹12,000 in eligible dining in one cycle earns 1,200 points at the accelerated rate. Another ₹5,000 in eligible regular purchases earns 100 points.</p>
+        <p>That gives <strong>1,300 points</strong> before transaction adjustments. It clears the 1,000-point statement-redemption minimum and has a face value of ₹325 before any applicable charges.</p>
+      </section>
+    );
+  }
   if (cardId === "sbi-tata-neu-infinity") {
     return (
       <section id="cashback-example" className="side-box">

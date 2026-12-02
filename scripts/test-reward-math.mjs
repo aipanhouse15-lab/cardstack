@@ -296,7 +296,7 @@ assert.equal(calcReward(card('sbi-tata-neu-infinity'),'shopping',100000).cashbac
 assert.equal(calcReward(card('scapia'),'utilities',10000).cashback,0);
 assert.equal(calcReward(card('scapia'),'online',19).cashback,0);
 assert.equal(isEstimateReady(card('scapia')),false,'Scapia input cannot choose its Visa/RuPay or app-booking route');
-assert.equal(card('scapia').reviewedAt,'2 October 2026');
+assert.equal(card('scapia').reviewedAt,'2 December 2026');
 assert.equal(calcReward(card('scapia'),'online',10000).cashback,0);
 assert.equal(calcReward(card('scapia'),'online',10000).unavailable,true);
 assert.match(card('scapia').estimateUnavailableReason,/no network or booking-channel input/);

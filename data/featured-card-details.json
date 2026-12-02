@@ -8481,6 +8481,2172 @@
           "altCard": "amazon-icici"
         }
       ]
+    },
+    "sbi-titan": {
+      "summary": "Titan brands fall into three separate quarterly buckets. Eligible non-jewellery brands and select jewellery brands can earn cashback. Qualifying Tanishq purchases earn vouchers.",
+      "quickFacts": {
+        "waiver": "₹3 lakh eligible prior-year spend",
+        "lounge": "Up to 2 domestic visits per quarter",
+        "network": "Confirm issued Visa or RuPay variant",
+        "rateLabel": "Selected Titan brands",
+        "rateValue": "7.5% cashback",
+        "rateNote": "₹10,000 quarterly cap for this group"
+      },
+      "values": [
+        "Titan co-branded shopping card.",
+        "Visa or RuPay. Confirm the issued network.",
+        "N/A",
+        "Check the issued RuPay card and merchant channel. Confirm accelerated eligibility before paying.",
+        "Subject to SBI Card’s application and underwriting requirements.",
+        "Check the issuer’s additional card eligibility and fees.",
+        "₹2,999 plus applicable GST.",
+        "₹2,999 plus applicable GST.",
+        "₹3 lakh or more in eligible prior-year spending for renewal fee reversal.",
+        "No standard benefit verified.",
+        "Check your issued card’s foreign currency markup in the MITC.",
+        "Check the MITC for applicable INR conversion charges.",
+        "See the MITC for finance charges and late fees.",
+        "Cash advance fees and interest apply under the MITC.",
+        "Check the interest-free period and full-payment conditions in the MITC.",
+        "Brand cashback, Titan vouchers and Titan Reward Points.",
+        "6 points per ₹100 on eligible non-Titan spending. Each point is worth ₹0.25 toward eligible Titan vouchers.",
+        "7.5% on named non-jewellery brands, 5% on Mia, CaratLane and Zoya, and 3% in Tanishq vouchers on qualifying in-store spend.",
+        "Quarterly limits of ₹10,000, ₹10,000 and ₹25,000 respectively. Outside-Titan points have a 6,000-point monthly cap.",
+        "Fuel, wallet loads, rent, utilities and EMI are among the exclusions. Tanishq Golden Harvest and similar schemes are excluded from accelerated benefits.",
+        "Eligible brand cashback is credited to the card. Ordinary reward points redeem for eligible Titan vouchers.",
+        "N/A",
+        "Use SBI Card to request eligible Titan vouchers. Check each voucher’s participating channels and exclusions.",
+        "N/A",
+        "Check fees for the chosen voucher. SBI lists ₹99 on specified redemption types.",
+        "The booklet lists 24 months from activity for reward points. Voucher validity varies by type.",
+        "12,000 points after joining fee realisation, normally within 60 days. The points have ₹3,000 face value in eligible vouchers.",
+        "Fee reversal is spend-qualified.",
+        "Qualifying annual spend of ₹5 lakh or ₹10 lakh unlocks the published ₹5,000 or ₹10,000 Titan gift-voucher milestone.",
+        "8 domestic visits per year, up to 2 per quarter. Confirm eligibility and participation under current terms.",
+        "4 international visits annually, up to 2 per quarter. Priority Pass membership is listed for the first two years.",
+        "Check current programme rates and guest terms.",
+        "No standard benefit verified.",
+        "Check the issuer’s forex and INR conversion charges.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check eligible Titan merchant IDs and which online redemption routes each voucher supports.",
+        "Check your issued card’s current waiver conditions. Fuel earns no points.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Priority Pass membership for the first two years under issuer terms.",
+        "Check the issued card and app controls.",
+        "Flexipay is available on eligible purchases. Check cost and reward treatment.",
+        "Available for eligible offers. Check fees and tenure.",
+        "Use SBI Card’s app or online account for supported card controls.",
+        "Report loss immediately and check issuer liability terms.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "Titan SBI Card product page",
+          "https://www.sbicard.com/en/personal/credit-cards/titan-sbi-card.html"
+        ],
+        [
+          "Titan SBI Card membership booklet",
+          "https://www.sbicard.com/lscs/v1/rsvnlt/nodeid/6367765207117290759"
+        ],
+        [
+          "SBI Card fees and MITC",
+          "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+        ],
+        [
+          "SBI Card’s alternate Titan terms PDF",
+          "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/TnCforTitan.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Titan SBI + IDFC FIRST Millennia",
+          "fee": "₹2,999 standard annual fees before GST or waivers",
+          "reason": "Use Titan SBI on qualifying Titan purchases and compare IDFC’s applicable rates and redemption for general retail.",
+          "cardId": "idfc-millennia"
+        },
+        {
+          "combo": "Titan SBI + Amazon Pay ICICI",
+          "fee": "₹2,999 standard annual fees before GST or waivers",
+          "reason": "Use eligible Titan routes and compare Amazon Pay ICICI for qualifying orders by Prime status and order type.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "Titan SBI + SBI SimplySAVE",
+          "fee": "₹3,498 standard annual fees before GST or waivers",
+          "reason": "Compare SimplySAVE’s dining and grocery points and keep Titan cashback and vouchers tied to eligible merchant routes.",
+          "cardId": "sbi-simplysave"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do the Titan caps reset monthly?",
+          "a": "The three Titan brand groups have individual quarterly caps. The 6,000-point cap for eligible spending outside Titan is monthly."
+        },
+        {
+          "q": "Does an online Titan order get the same rate?",
+          "a": "The published accelerated offers are presented as in-store benefits. Eligibility depends on the merchant identifier and payment route. The voucher redemption channels are listed separately in the booklet."
+        },
+        {
+          "q": "How do cashback and vouchers arrive?",
+          "a": "The booklet says qualifying in-store benefits are credited within 15 days after the statement cycle. Check the applicable voucher delivery or redemption route separately from cash credited to the account."
+        },
+        {
+          "q": "Does CaratLane qualify?",
+          "a": "Qualifying CaratLane purchases share the 5% bucket with Mia and Zoya, capped at ₹10,000 per quarter across that group."
+        },
+        {
+          "q": "Is there a ₹5,000 monthly Titan spend requirement?",
+          "a": "The booklet does not set that threshold for the published accelerated rates. Check eligibility and the remaining quarterly cap for the specific purchase."
+        },
+        {
+          "q": "What is the welcome benefit?",
+          "a": "The booklet lists 12,000 points within 60 days after the joining fee is realised. At ₹0.25 each, that is ₹3,000 face value in eligible Titan vouchers."
+        },
+        {
+          "q": "Should I renew if I stop shopping at Titan?",
+          "a": "Compare the renewal fee after any waiver with the rewards and lounge benefits you would actually use. Check any remaining points and voucher expiry before closing or switching."
+        },
+        {
+          "q": "Do jewellery savings plans get accelerated benefits?",
+          "a": "The issuer excludes Tanishq Golden Harvest and other ongoing schemes from accelerated benefits. The terms describe base points on eligible scheme transactions."
+        }
+      ],
+      "capMath": {
+        "title": "Each Titan brand group has a separate quarterly limit",
+        "body": "Each brand group has its own cap. Tanishq’s ₹25,000 allowance is gift-voucher value. The ₹10,000 allowances for other eligible Titan groups apply to cashback.\n\nOther eligible spending earns 6 points per ₹100, up to 6,000 points per month. That is ₹1,500 in eligible Titan voucher value at ₹0.25 per point, before any charges.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "World of Titan, Taneira, Titan Eye+, Helios, Fastrack, Skinn, Irth and Sonata",
+              "7.5% cashback",
+              "₹10,000 per quarter"
+            ],
+            [
+              "Mia, CaratLane and Zoya",
+              "5% cashback across the group",
+              "₹10,000 per quarter"
+            ],
+            [
+              "Tanishq",
+              "3% gift-voucher value",
+              "₹25,000 per quarter"
+            ],
+            [
+              "Other eligible spending",
+              "6 points per ₹100",
+              "6,000 points per month"
+            ]
+          ]
+        },
+        "source": [
+          "Titan SBI Card membership booklet",
+          "https://www.sbicard.com/lscs/v1/rsvnlt/nodeid/6367765207117290759"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Tanishq in-store jewellery",
+          "reason": "Check eligible billing and whether you will use the voucher. Jewellery savings schemes have separate terms."
+        },
+        {
+          "category": "Watches, eyewear and other named Titan brands",
+          "reason": "Check qualifying merchant IDs and remaining capacity in the 7.5% bucket."
+        },
+        {
+          "category": "Mia, CaratLane and Zoya",
+          "reason": "Track eligible purchases against their shared 5% group cap."
+        },
+        {
+          "category": "Lounge access",
+          "reason": "Check current eligibility directly with SBI Card before valuing a visit."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "General retail outside Titan",
+          "reason": "Compare redemption flexibility and fees. Titan points become eligible brand vouchers.",
+          "altCard": "idfc-millennia"
+        },
+        {
+          "category": "Online jewellery",
+          "reason": "Check how the seller’s payment route is classified and what each card excludes before placing an order.",
+          "altCard": "hdfc-millennia"
+        },
+        {
+          "category": "Dining and groceries",
+          "reason": "Compare the store’s category and redemption value on alternatives such as SimplySAVE.",
+          "altCard": "sbi-simplysave"
+        },
+        {
+          "category": "Fuel",
+          "reason": "Fuel earns no Titan points. Compare the route you actually use.",
+          "altCard": "sbi-bpcl-octane"
+        }
+      ]
+    },
+    "bob-premier": {
+      "summary": "Earn 10 points per ₹100 on qualifying dining, travel and international spend, up to a shared statement-cycle cap. The issuer lists ₹0 for the first year and a ₹1,000 renewal fee with a spend waiver.",
+      "quickFacts": {
+        "waiver": "₹1.2 lakh preceding anniversary-year spend",
+        "lounge": "1 domestic visit/quarter after ₹20,000 eligible spend",
+        "network": "Confirm issued network",
+        "rateLabel": "Eligible accelerated spend",
+        "rateValue": "10 pts / ₹100",
+        "rateNote": "2,000 accelerated points per statement cycle"
+      },
+      "values": [
+        "BOBCARD Premier travel and dining credit card.",
+        "Confirm the network on the issued card.",
+        "This review covers standard Premier. BOBCARD lists a separate FD-backed variant.",
+        "Check the issued card. Credit card on UPI is excluded from accelerated points.",
+        "BOBCARD lists ages 25–55 and additional income and approval criteria.",
+        "Up to three fee-free eligible family add-ons under the product terms.",
+        "₹0 advertised from 1 September 2026. Check the offer at approval.",
+        "₹1,000 from the second year, before applicable tax.",
+        "Spend ₹1.2 lakh in the preceding card anniversary year under the issuer offer.",
+        "The published offer waives the first-year fee. Renewal waiver is spend-qualified.",
+        "Check your issued card’s foreign currency markup in the MITC.",
+        "Check the MITC for applicable INR conversion charges.",
+        "See the MITC for finance charges and late fees.",
+        "Cash advance fees and interest apply under the MITC.",
+        "Check the interest-free period and full-payment conditions in the MITC.",
+        "BOBCARD Reward Points.",
+        "2 points per ₹100 on eligible other spending.",
+        "10 points per ₹100 on qualifying dining (MCC 5812), travel (4722) and correctly flagged international transactions.",
+        "2,000 accelerated points shared per statement cycle, then eligible spend earns the regular rate.",
+        "Fuel and other issuer-listed merchant categories are excluded. UPI and specified utility transactions are excluded from acceleration.",
+        "₹0.25 per point. Minimum 1,000 points to redeem against the card statement.",
+        "Check SmartDeal offers and portal terms separately.",
+        "Check the issuer’s current redemption options.",
+        "No standard benefit verified.",
+        "Check current redemption fees and any taxes before redeeming.",
+        "24 months from accumulation under the rewards terms.",
+        "500 points after ₹5,000 or more of qualifying spend within 60 days of issuance.",
+        "Spend-based renewal fee waiver.",
+        "₹1.2 lakh anniversary-year spend for renewal. The lounge test is separate.",
+        "One domestic visit per calendar quarter after ₹20,000 in settled eligible net spend in the previous calendar quarter. Fresh issuance exceptions apply.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "International earn requires the acquirer’s international transaction flag. Check markup before calculating net savings.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "10 points per ₹100 on eligible dining within the shared cap.",
+        "No standard benefit verified.",
+        "Offers and SmartDeal follow separate terms.",
+        "1% on eligible ₹400–₹5,000 fuel transactions, capped at ₹250 per statement cycle. Taxes on the surcharge are separate.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Issuer lists contactless payments. Check card controls.",
+        "Smart EMI on qualifying transactions over ₹2,500. Check tenor and fees.",
+        "Check eligibility and charges with BOBCARD.",
+        "Use BOBCARD’s app or portal for supported services.",
+        "Report loss immediately. Liability is governed by issuer terms.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "BOBCARD Premier product page",
+          "https://www.bobcard.co.in/credit-card-types/premier"
+        ],
+        [
+          "BOBCARD Features & Rewards terms",
+          "https://media.bobcard.co.in/media/0h5cim12/features-and-rewards-important-terms-conditions-16112026.pdf"
+        ],
+        [
+          "BOBCARD MITC and updates",
+          "https://www.bobcard.co.in/most-important-terms-and-condition"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Premier + Amazon Pay ICICI",
+          "fee": "₹1,000 standard renewal fees before GST or waivers",
+          "reason": "Track Premier’s eligible travel and dining separately from qualifying Amazon purchases.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "Premier + IDFC FIRST Millennia",
+          "fee": "₹1,000 standard renewal fees before GST or waivers",
+          "reason": "Compare eligible categories, redemption fees and any overlap before splitting general spend.",
+          "cardId": "idfc-millennia"
+        },
+        {
+          "combo": "Premier + SBI SimplySAVE",
+          "fee": "₹1,499 standard renewal fees before GST or waivers",
+          "reason": "Compare SimplySAVE for eligible grocery or in-person purchases and monitor Premier’s shared cap.",
+          "cardId": "sbi-simplysave"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What welcome and milestone benefits does Premier list?",
+          "a": "The issuer lists 500 points on ₹5,000 in qualifying purchases within 60 days. The renewal waiver uses the separate ₹1.2 lakh anniversary-year test."
+        },
+        {
+          "q": "What are BOBCARD Premier points worth?",
+          "a": "The issuer lists ₹0.25 per point for card statement redemption, with a 1,000-point minimum. The credit applies against a subsequent statement balance under the terms."
+        },
+        {
+          "q": "How do the domestic lounge visits work?",
+          "a": "Premier includes one per eligible calendar quarter after ₹20,000 in settled net eligible spending in the preceding calendar quarter. The terms provide exceptions for qualifying fresh issuances."
+        },
+        {
+          "q": "Can I upgrade from Premier to Eterna?",
+          "a": "Ask BOBCARD about eligibility and pricing. The rewards terms say points transferred from an older card keep their prior expiry."
+        },
+        {
+          "q": "When is the annual fee waived?",
+          "a": "BOBCARD advertises ₹0 joining and first-year fee from 1 September 2026, with a ₹1,000 renewal charge waived at ₹1.2 lakh spend in the prior anniversary year."
+        },
+        {
+          "q": "Does Premier waive fuel surcharge?",
+          "a": "The card lists a 1% waiver on qualifying transactions between ₹400 and ₹5,000, capped at ₹250 per statement cycle. Fuel earns no reward points."
+        },
+        {
+          "q": "What credit limit will I get?",
+          "a": "BOBCARD assigns the limit according to underwriting. Check the approval terms or account for the limit on your card."
+        },
+        {
+          "q": "Which travel payments get accelerated points?",
+          "a": "The detailed table specifies travel MCC 4722. Check the code used by the merchant before relying on the 5X rate."
+        }
+      ],
+      "capMath": {
+        "title": "The reward cap, redemption minimum and lounge gate use different rules",
+        "body": "Eligible dining, travel and international transactions share the 2,000 accelerated-point ceiling per statement cycle. After it is reached, the applicable purchases earn the regular 2 points per ₹100. Merchant coding or the international flag determines eligibility.\n\nFor statement redemption, start with at least 1,000 points. The lounge gate instead looks for ₹20,000 in settled net eligible spend in the previous calendar quarter.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Dining, travel and international spend",
+              "10 points per ₹100 where eligible",
+              "2,000 accelerated points per statement cycle, shared"
+            ],
+            [
+              "Other eligible spend or spend past acceleration",
+              "2 points per ₹100",
+              "Regular earn rate"
+            ],
+            [
+              "Statement credit redemption",
+              "₹0.25 per point",
+              "Minimum 1,000 points to redeem"
+            ],
+            [
+              "Domestic airport lounge",
+              "₹20,000 qualifying net settled spend in prior calendar quarter",
+              "One visit per eligible quarter"
+            ],
+            [
+              "Fuel surcharge waiver",
+              "1% on qualifying ₹400–₹5,000 transactions",
+              "₹250 per statement cycle"
+            ]
+          ]
+        },
+        "source": [
+          "BOBCARD Features & Rewards terms",
+          "https://media.bobcard.co.in/media/0h5cim12/features-and-rewards-important-terms-conditions-16112026.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Qualifying travel agencies and dining",
+          "reason": "Check merchant coding and keep track of the shared accelerated cap."
+        },
+        {
+          "category": "Domestic lounge visits",
+          "reason": "Use the participating list and check settled spend for the preceding calendar quarter."
+        },
+        {
+          "category": "Everyday retail",
+          "reason": "Eligible regular spend earns 2 points per ₹100. Compare the points you can redeem with the annual fee."
+        },
+        {
+          "category": "Foreign purchases",
+          "reason": "Check the international transaction flag and total charges before treating reward value as savings."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Amazon purchases",
+          "reason": "Compare the cashback terms for eligible Amazon purchases by Prime status and order type.",
+          "altCard": "amazon-icici"
+        },
+        {
+          "category": "Groceries and retail dining",
+          "reason": "Compare SimplySAVE’s eligible categories and points after fees.",
+          "altCard": "sbi-simplysave"
+        },
+        {
+          "category": "Higher-volume travel or online spending",
+          "reason": "Compare Eterna’s larger accelerated cap, fee and current eligibility.",
+          "altCard": "bob-eterna"
+        },
+        {
+          "category": "Fuel earning",
+          "reason": "Premier has a surcharge waiver. Compare BPCL Octane for qualifying BPCL fuel rewards.",
+          "altCard": "sbi-bpcl-octane"
+        }
+      ]
+    },
+    "idfc-millennia": {
+      "summary": "The standard card has no joining or renewal fee. Eligible dining, travel and international spending can earn 10 points per ₹200, with point value and redemption charges shown separately.",
+      "quickFacts": {
+        "waiver": "No standard joining or annual fee",
+        "lounge": "Railway only, subject to monthly spend",
+        "network": "Confirm issued network",
+        "rateLabel": "Qualifying 10X spending",
+        "rateValue": "10 pts / ₹200",
+        "rateNote": "₹0.25 per point before redemption fees"
+      },
+      "values": [
+        "Standard fee-free rewards card.",
+        "Confirm the network on the issued card.",
+        "N/A",
+        "Optional FIRST Digital is a separate paid RuPay UPI companion with its own earning rules.",
+        "The bank lists annual income of at least ₹3 lakh, subject to approval.",
+        "Issuer lists ₹499 + GST joining and annual fees per optional add-on.",
+        "₹0 standard primary card joining fee.",
+        "₹0 standard primary card annual fee.",
+        "N/A",
+        "Standard primary card is lifetime free. Optional personalisation, add-ons and FIRST Digital have separate fees.",
+        "0% bank forex markup on eligible foreign-currency purchases.",
+        "If billed in INR abroad, the merchant or ATM may apply its own conversion rate and charges.",
+        "Check your applicable finance charges and late fee in the card’s fee schedule.",
+        "Check cash withdrawal fees and repayment conditions.",
+        "Check the applicable interest-free period and repayment conditions in the issuer fee schedule.",
+        "IDFC FIRST Bank Reward Points.",
+        "3 points per ₹200 on other eligible spend. Utilities, insurance, railways and FASTag earn 1 point per ₹200.",
+        "10 points per ₹200 on eligible dining, travel and international purchases. The issuer also lists birthday terms.",
+        "Earning up to the card credit limit each billing cycle. Each transaction has a ₹200 earning block.",
+        "Fuel, EMI, cash withdrawals, fees and charges do not earn points. Check other issuer and route exclusions.",
+        "Use eligible Pay with Rewards routes at ₹0.25 per point.",
+        "IDFC FIRST Rewards Gallery offers eligible hotel and flight bookings.",
+        "Check available rewards and vouchers in the issuer portal.",
+        "No standard benefit verified.",
+        "₹99 + GST per redemption under the current product terms.",
+        "New points from the July 2026 statement cycle are valid for 24 months from credit. The July 2026 existing balance is valid until July 2028 under the notice.",
+        "₹500 voucher after qualifying ₹5,000 spend within 30 days. First EMI cashback has separate eligibility.",
+        "N/A",
+        "Railway lounge has a separate ₹20,000 preceding-calendar-month spend condition.",
+        "N/A",
+        "N/A",
+        "N/A",
+        "Up to four visits per quarter after ₹20,000 in eligible spend in the previous calendar month.",
+        "The September follow-up preserves applicable points on eligible foreign transactions alongside zero forex markup.",
+        "Check eligible cover and policy terms in the product details.",
+        "No standard benefit verified.",
+        "10X on eligible dining MCCs, including qualifying food delivery.",
+        "25% off up to ₹100 once monthly via District, with activity in the preceding calendar month.",
+        "App travel bookings may earn hotels 20% and flights 10% extra points under the June notice.",
+        "1% waiver on eligible fuel transactions, up to ₹200 per month per the issuer update.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Complimentary roadside assistance under issuer terms.",
+        "Supported card payments and limits can be managed in the app.",
+        "EMI conversion on eligible purchases. Check fees and the effect on points.",
+        "Check eligibility and pricing with IDFC FIRST Bank.",
+        "Use the mobile banking app or Internet Banking to manage supported card and payment settings.",
+        "Report losses promptly. The issuer’s liability terms apply.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "IDFC FIRST Millennia product and fee details",
+          "https://www.idfcfirst.bank.in/credit-card/millennia"
+        ],
+        [
+          "Millennia June 2026 rewards update",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Millennia-Credit-Card-Communication-May-26.pdf"
+        ],
+        [
+          "IDFC FIRST Bank 13 September forex and rewards follow-up",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Credit-Card-Communication-13-Sep-26.pdf"
+        ],
+        [
+          "IDFC FIRST Bank credit-card charges FAQ",
+          "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/credit-card/charges-related"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "FIRST Millennia + Amazon Pay ICICI",
+          "fee": "₹0 standard annual fees",
+          "reason": "Use Amazon Pay ICICI for qualifying Amazon orders and compare FIRST Millennia for qualifying dining and travel.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "FIRST Millennia + SBI BPCL Octane",
+          "fee": "₹1,499 standard annual fees before GST or waivers",
+          "reason": "Keep Octane for eligible BPCL fuel. Use FIRST Millennia for eligible dining, travel or other retail, subject to points fees.",
+          "cardId": "sbi-bpcl-octane"
+        },
+        {
+          "combo": "FIRST Millennia + Tata Neu Infinity SBI",
+          "fee": "₹1,499 standard annual fees before GST or waivers",
+          "reason": "Compare Tata purchases using eligible NeuCoin value and use Millennia where ordinary points or zero bank forex markup fit.",
+          "cardId": "sbi-tata-neu-infinity"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does zero forex markup cover every overseas charge?",
+          "a": "Zero bank markup applies on eligible foreign-currency transactions. INR conversion offered by an overseas merchant or ATM and cash withdrawal fees are separate."
+        },
+        {
+          "q": "Did international points end on 26 October?",
+          "a": "The bank’s 13 September follow-up says card-specific international points continue. The current product overview lists eligible international spend at 10X. Check the merchant’s classification."
+        },
+        {
+          "q": "Is there a ₹500 monthly cashback cap?",
+          "a": "The current card earns points in ₹200 transaction blocks. IDFC limits eligible earning to spending up to the credit limit in each billing cycle."
+        },
+        {
+          "q": "How are points applied?",
+          "a": "Check Pay with Rewards or other eligible redemption routes at ₹0.25 per point. A ₹99 plus GST fee applies per redemption under current terms."
+        },
+        {
+          "q": "How does it compare with FIRST Classic?",
+          "a": "Compare the bank’s current rewards, optional cards, and merchant and travel benefits for each product before choosing."
+        },
+        {
+          "q": "Can I use the card for UPI?",
+          "a": "The optional FIRST Digital companion provides the RuPay UPI route. The June notice lists 1X up to ₹2,000 per UPI transaction and 3X above ₹2,000, with separate fees."
+        },
+        {
+          "q": "How are government and tax payments treated?",
+          "a": "Check the specific payment route and merchant code in the current issuer rules. A generic 3X description does not settle every payment or fee."
+        },
+        {
+          "q": "Is the annual fee waivable?",
+          "a": "The standard primary card already has zero joining and annual fees. Check optional service charges separately."
+        }
+      ],
+      "capMath": {
+        "title": "The credit limit, earning block and redemption fee all affect value",
+        "body": "The June notice removed the old ₹20,000 acceleration trigger on qualifying dining, travel and international purchases. Points are computed in complete ₹200 transaction blocks, and spending above the card credit limit in a billing cycle earns no further points.\n\nRailway access looks at the previous calendar month separately. The published redemption fee is ₹99 plus GST for each redemption.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Eligible dining, travel and international spend",
+              "10 points per ₹200 on qualifying purchases",
+              "No prior spending threshold"
+            ],
+            [
+              "Other eligible spend",
+              "3 points per ₹200; specified lower categories earn 1 point",
+              "Subject to cycle credit limit"
+            ],
+            [
+              "Earning block",
+              "Complete ₹200 blocks per transaction",
+              "Uncompleted blocks earn no points"
+            ],
+            [
+              "Railway lounge",
+              "₹20,000 eligible preceding-calendar-month spend",
+              "Up to 4 visits per quarter"
+            ],
+            [
+              "Points redemption",
+              "₹0.25 face value under the product terms",
+              "₹99 plus GST per redemption"
+            ]
+          ]
+        },
+        "source": [
+          "Millennia June 2026 rewards update",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Millennia-Credit-Card-Communication-May-26.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Eligible everyday retail",
+          "reason": "Compare 3 points per ₹200 and the eventual redemption cost."
+        },
+        {
+          "category": "International online shopping and travel",
+          "reason": "Check the merchant currency and reward qualification. The bank’s September follow-up preserves card-specific rewards."
+        },
+        {
+          "category": "Railway lounge visits",
+          "reason": "Check participating stations and the previous month’s spend. Airport lounge benefits are separate."
+        },
+        {
+          "category": "Utilities and subscriptions",
+          "reason": "Utility is a lower 1X category. Check issuer coding for subscription merchants and foreign payments."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Fuel rewards",
+          "reason": "Fuel earns no points. Compare eligible BPCL transactions separately.",
+          "altCard": "sbi-bpcl-octane"
+        },
+        {
+          "category": "Named online partners",
+          "reason": "Compare HDFC Millennia’s qualifying merchant list, caps and charges for your purchases.",
+          "altCard": "hdfc-millennia"
+        },
+        {
+          "category": "Tata ecosystem purchases",
+          "reason": "Compare qualifying NeuCoins and redemption channels on Tata Neu Infinity SBI.",
+          "altCard": "sbi-tata-neu-infinity"
+        }
+      ]
+    },
+    "idfc-ashva": {
+      "summary": "Ashva applies 10X to qualifying incremental spending above ₹20,000 in a statement cycle. Eligible international purchases earn 2X under the October update. Lounge access and the renewal milestone use their own spend rules.",
+      "quickFacts": {
+        "waiver": "₹8 lakh milestone earns points after renewal payment",
+        "lounge": "Up to 4 domestic + 2 international per quarter",
+        "network": "Visa Infinite",
+        "rateLabel": "Incremental eligible spend",
+        "rateValue": "10 pts / ₹150",
+        "rateNote": "On spend above ₹20,000 in a statement cycle"
+      },
+      "values": [
+        "Premium metal travel credit card.",
+        "Visa Infinite.",
+        "N/A",
+        "Check optional UPI and digital companion availability and fees.",
+        "Subject to bank eligibility and underwriting.",
+        "Check the bank’s separate Ashva metal or PVC add-on fees.",
+        "₹2,999 + GST.",
+        "₹2,999 + GST.",
+        "₹8 lakh eligible anniversary-year spend can earn 7,500 points after renewal fee payment.",
+        "No standard benefit verified.",
+        "0% bank forex markup on eligible foreign-currency purchases.",
+        "If billed in INR abroad, the merchant or ATM may apply its own conversion rate and charges.",
+        "Check your applicable finance charges and late fee in the card’s fee schedule.",
+        "Check cash withdrawal fees and repayment conditions.",
+        "Check the applicable interest-free period and repayment conditions in the issuer fee schedule.",
+        "IDFC FIRST Bank Reward Points.",
+        "5 points per ₹150 on qualifying regular spend up to the ₹20,000 statement-cycle threshold.",
+        "10 points per ₹150 on eligible incremental spend above ₹20,000. The product guide also specifies eligible birthday spending. International purchases earn 2X from 26 October 2026.",
+        "Earning eligible only up to the credit limit per billing cycle. The statement threshold applies only to qualifying categories.",
+        "Fuel, EMI, cash withdrawals, fees and charges earn no points. Some listed categories earn at separate rates and do not count toward the 10X milestone.",
+        "The bank lists Pay with Rewards on eligible online purchases at ₹0.25 per point.",
+        "₹0.40 per point for eligible hotel and flight redemption via the app’s FIRST Rewards Gallery.",
+        "₹0.25 per point on listed voucher and catalogue routes.",
+        "No standard benefit verified.",
+        "Check the charge and terms for the selected redemption route.",
+        "The issuer product page describes Ashva points as non-expiring.",
+        "Up to 7,500 points in three instalments tied to fee realisation and eligible second- and third-cycle spending.",
+        "₹8 lakh prior anniversary-year spend earns 7,500 points after the next annual fee is paid.",
+        "₹20,000 in eligible spend is used for separate statement-cycle and calendar-month tests.",
+        "Up to four a quarter. ₹20,000 in the current calendar month unlocks next-month access under the current issuer terms.",
+        "Up to two a quarter subject to the spend conditions. Follow the issuer’s DreamFolks process.",
+        "Check your entitlement and guest charges in the lounge terms.",
+        "Up to four quarterly visits at participating stations, with a ₹20,000 previous-calendar-month spend condition.",
+        "Zero bank forex markup. Eligible overseas transactions earn 2X from 26 October 2026.",
+        "Issuer lists travel insurance and up to ₹25,000 trip-cancellation protection under separate conditions.",
+        "Check current Visa Infinite hotel benefits and participating properties.",
+        "Check current Visa Infinite participating restaurant offers.",
+        "District buy-one-get-one, up to ₹400 on the second ticket twice monthly. ₹20,000 preceding-calendar-month spend applies.",
+        "The product page lists in-app hotel and flight bonus points. Check the quote shown for the booking.",
+        "1% on eligible ₹200–₹5,000 fuel transactions, up to ₹300 per statement cycle.",
+        "Issuer lists one monthly round or lesson after qualifying prior-cycle spend, with separate ₹20,000 and ₹40,000 thresholds.",
+        "Check Visa Infinite concierge terms.",
+        "Issuer lists roadside assistance under programme terms.",
+        "Supported card payments and limits can be managed in the app.",
+        "EMI conversion on eligible purchases. Check fees and the effect on points.",
+        "Check eligibility and pricing with IDFC FIRST Bank.",
+        "Use the mobile banking app or Internet Banking to manage supported card and payment settings.",
+        "Report losses promptly. The issuer’s liability terms apply.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "IDFC FIRST Ashva product and fee details",
+          "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/ashva"
+        ],
+        [
+          "Ashva June 2026 notice",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Ashva-Credit-Card-Communication-May-26.pdf"
+        ],
+        [
+          "Ashva international earn update",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Ashva-Credit-Card-Communication-Sep-26.pdf"
+        ],
+        [
+          "Ashva product guide and milestones",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/Ashva/docs/pdoc.pdf"
+        ],
+        [
+          "Ashva railway lounge terms",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/Ashva/docs/Railway-Lounge.pdf"
+        ],
+        [
+          "IDFC FIRST Bank credit-card charges FAQ",
+          "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/credit-card/charges-related"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Ashva + Amazon Pay ICICI",
+          "fee": "₹2,999 standard annual fees before GST",
+          "reason": "Use Ashva where the airport programme or eligible travel redemption fits. Check qualifying Amazon cashback separately.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "Ashva + HSBC Cashback",
+          "fee": "₹2,999 for Ashva before GST; check your existing HSBC product terms",
+          "reason": "Compare any existing legacy HSBC Cashback account’s current terms. Check the product record before relying on eligibility or renewal pricing.",
+          "cardId": "hsbc-cashback"
+        },
+        {
+          "combo": "Ashva + AU Ixigo",
+          "fee": "₹2,999 for Ashva before GST; check your AU offer",
+          "reason": "Compare travel booking routes and lounge eligibility on each offer and avoid counting the same purchase twice.",
+          "cardId": "au-ixigo"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do I use Ashva airport lounges?",
+          "a": "Check the issuer list and ₹20,000 eligible previous-calendar-month spend. Present the card at eligible domestic lounges and follow the issuer’s DreamFolks process overseas."
+        },
+        {
+          "q": "Can overseas purchases still cost more with zero forex?",
+          "a": "The bank lists zero forex markup on eligible foreign-currency purchases. Merchant INR conversion and ATM charges are separate. Eligible international spend earns 2X."
+        },
+        {
+          "q": "Can the annual fee be waived at ₹8 lakh?",
+          "a": "The issuer’s published benefit is 7,500 reward points after paying the next annual fee, subject to qualifying anniversary-year spending."
+        },
+        {
+          "q": "Is the birthday bonus a full-month benefit?",
+          "a": "The product guide describes 10X on eligible birthday spending. Apply the day and category conditions in the issuer terms."
+        },
+        {
+          "q": "How does Ashva compare with FIRST Classic or Select?",
+          "a": "Compare annual fee, lounge eligibility, milestones and the redemption route you expect to use. Their earning and card terms differ."
+        },
+        {
+          "q": "Which spending earns lower points or no points?",
+          "a": "The bank lists 3X for rent, education, government and wallet loads, and 1X for insurance, utilities, railway and FASTag. Fuel, EMI, cash withdrawals and fees are excluded."
+        },
+        {
+          "q": "How does it compare with BOBCARD Premier?",
+          "a": "Ashva’s standard renewal fee is ₹2,999 plus GST. Compare Premier’s different fee, statement-credit redemption and domestic lounge gate with Ashva’s travel routes."
+        },
+        {
+          "q": "Why do issuer pages show different travel bonuses?",
+          "a": "The product page and June notice describe the bonuses differently. Check the bonus shown in the app and use the actual booking terms before counting it."
+        }
+      ],
+      "capMath": {
+        "title": "The ₹20,000 reward threshold and lounge gate reset differently",
+        "body": "The 10X threshold applies only on incremental qualifying statement-cycle spend. Regular qualifying spend below it earns 5X. International spending earns 2X under its own October notice. Separate categories can earn 3X or 1X and are excluded from the 10X threshold under the terms.\n\nEligible earning is capped at the credit limit per billing cycle. Lounge and cinema access depend on the previous calendar month. The annual milestone applies over an anniversary year.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Regular qualifying spending",
+              "5 points per ₹150",
+              "Up to the ₹20,000 statement-cycle threshold"
+            ],
+            [
+              "Incremental qualifying spending",
+              "10 points per ₹150",
+              "Qualifying spend above ₹20,000 in the statement cycle"
+            ],
+            [
+              "Eligible international transactions",
+              "2 points per ₹150 from 26 October 2026",
+              "Separate international rate"
+            ],
+            [
+              "Lounges and movie offer",
+              "₹20,000 qualifying prior-month spend",
+              "Previous calendar month"
+            ],
+            [
+              "Renewal milestone",
+              "₹8 lakh eligible anniversary-year spend",
+              "7,500 points after renewal payment"
+            ]
+          ]
+        },
+        "source": [
+          "IDFC FIRST Ashva product and fee details",
+          "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/ashva"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Domestic and overseas lounges",
+          "reason": "Check the prior calendar month’s spend and the remaining valid quarterly allowance."
+        },
+        {
+          "category": "International use",
+          "reason": "Check the payment currency and apply the 2X rate on eligible international spend."
+        },
+        {
+          "category": "Eligible birthday purchases",
+          "reason": "Confirm which purchases qualify that day and which earn a lower category rate."
+        },
+        {
+          "category": "Regular spend and fuel",
+          "reason": "Track statement-cycle eligible spend for the 10X threshold. Fuel saving comes from the eligible surcharge waiver."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Cashback on dining and groceries",
+          "reason": "Compare the category caps and fees on HSBC Live+.",
+          "altCard": "hsbc-live-plus"
+        },
+        {
+          "category": "Airline and hotel transfers",
+          "reason": "Compare HSBC TravelOne for eligible airline and hotel transfer partners.",
+          "altCard": "hsbc-travelone"
+        },
+        {
+          "category": "General cashback",
+          "reason": "Compare AU Xcite ACE’s eligible cycle spend rules and fees for ordinary purchases.",
+          "altCard": "au-xcite-ace"
+        },
+        {
+          "category": "Lower-fee lounge access",
+          "reason": "Compare Premier’s domestic lounge spend requirement and renewal fee.",
+          "altCard": "bob-premier"
+        }
+      ]
+    },
+    "idfc-power-plus": {
+      "summary": "Eligible HPCL fuel earns 30 points per ₹150. HP Pay Happy Coins are separate. Grocery and utility purchases, FASTag recharges and airport lounge access each have their own conditions.",
+      "quickFacts": {
+        "waiver": "₹1.5 lakh eligible prior-year spend",
+        "lounge": "1 domestic visit per eligible quarter",
+        "network": "RuPay",
+        "rateLabel": "Eligible HPCL fuel",
+        "rateValue": "30 pts / ₹150",
+        "rateNote": "₹600 in bank-point face value at the cycle cap"
+      },
+      "values": [
+        "HPCL co-branded fuel rewards card.",
+        "RuPay.",
+        "N/A",
+        "Eligible retail UPI can earn 3 points per ₹150. HPCL fuel and other listed categories are excluded on UPI.",
+        "Indian residence and issuer underwriting apply. IDFC lists age 21+ for salaried applicants and 25+ for self-employed applicants.",
+        "Check current add-on availability and fees.",
+        "₹499 plus GST.",
+        "₹499 plus GST.",
+        "Renewal waived after at least ₹1.5 lakh of qualifying prior-year spending.",
+        "No standard benefit verified.",
+        "Zero bank forex markup on eligible international spending, per the product page.",
+        "Merchant or ATM conversion to INR can carry separate charges.",
+        "See issuer fees and interest disclosures. Missing the minimum payment can also reverse the cycle’s points.",
+        "Check the published cash withdrawal fee and repayment conditions.",
+        "Check your fee schedule for repayment and interest-free period rules.",
+        "IDFC FIRST Reward Points and separately earned HP Pay Happy Coins.",
+        "3 points per ₹150 on eligible other retail or qualifying UPI.",
+        "30 points per ₹150 on eligible HPCL fuel, grocery and utility, and eligible IDFC FIRST FASTag.",
+        "2,400 bank points for HPCL fuel, 400 for grocery and utility together, 200 for eligible FASTag, per statement cycle. HP Pay has a separate 600-coin limit.",
+        "Insurance premiums, non-HPCL fuel, EMI and cash withdrawals are excluded in the savings guide. For UPI, additional category exclusions apply.",
+        "Eligible Pay with Rewards routes at ₹0.25 per bank point.",
+        "Check participating hotel and flight routes in the IDFC FIRST app.",
+        "Check eligible reward options in the app.",
+        "No standard benefit verified.",
+        "Check the applicable redemption fee for the selected route.",
+        "The Power+ January notice lists non-expiring bank points. HP Pay has separate conditions.",
+        "₹500 voucher for qualifying first HPCL fuel transaction of at least ₹500. The detailed terms give 60 days for cards set up from 10 June 2025.",
+        "Renewal fee waiver is spend-qualified.",
+        "₹1.5 lakh prior-year spend for renewal. Domestic lounge eligibility uses a separate monthly test.",
+        "One domestic airport visit per quarter, subject to ₹20,000 monthly qualifying spend and programme terms.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Zero bank forex markup is listed. Check qualifying overseas rewards in your account’s terms.",
+        "The issuer lists personal accident cover and lost card liability cover under conditions.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "25% off up to ₹100 once a month, with a qualifying prior-calendar-month transaction.",
+        "The June notice lists extra app-booking points for hotels and flights.",
+        "The issuer product FAQ lists no fuel surcharge waiver for Power+.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "The product page lists complimentary roadside assistance under its terms.",
+        "Check the issued card and app limits.",
+        "Check the offer’s cost and effect on rewards before converting a transaction.",
+        "Check availability and pricing with the issuer.",
+        "Use the issuer or co-brand app for supported card controls.",
+        "Report lost cards immediately. The issuer’s liability rules apply.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "IDFC FIRST Power+ product and fee details",
+          "https://www.idfcfirst.bank.in/credit-card/hpcl-power-fuel-credit-card"
+        ],
+        [
+          "Power+ Savings Maximiser and route rules",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/cards/Savings-Maximiser-FIRST-Power-plus.pdf"
+        ],
+        [
+          "Power+ January 2026 eligibility and fair-use update",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Power-Plus-Credit-Card.pdf"
+        ],
+        [
+          "Power+ June 2026 update",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Power-Plus-Credit-Card-Communication-May-26.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "FIRST Power+ + HSBC Live+",
+          "fee": "₹1,498 standard annual fees before GST or waivers",
+          "reason": "Use Power+ at eligible HPCL outlets and compare eligible dining or grocery cashback on Live+ after both cards’ caps.",
+          "cardId": "hsbc-live-plus"
+        },
+        {
+          "combo": "FIRST Power+ + Amazon Pay ICICI",
+          "fee": "₹499 standard annual fees before GST or waivers",
+          "reason": "Use Power+ at HPCL and compare Prime status and order eligibility for Amazon purchases.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "FIRST Power+ + IDFC FIRST Millennia",
+          "fee": "₹499 standard annual fees before GST or waivers",
+          "reason": "Keep the HPCL and FASTag route on Power+ and compare qualifying Millennia dining and travel points after fees.",
+          "cardId": "idfc-millennia"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does Power+ earn a flat 1.5%?",
+          "a": "The savings guide lists 3 points per ₹150 on eligible regular spending. At ₹0.25 per point, that is 0.5% before redemption fees and rounding. Category and credit-limit restrictions apply."
+        },
+        {
+          "q": "How does Power+ compare with HDFC Regalia for travel?",
+          "a": "Compare each exact product’s fee, lounge spend requirements and redemption route. Power+ is designed around HPCL fuel and selected household categories."
+        },
+        {
+          "q": "Can it replace a dedicated travel card?",
+          "a": "Check the airline or hotel redemption route, international rewards and lounge entitlement you actually need. Zero bank forex markup does not remove merchant or ATM charges."
+        },
+        {
+          "q": "What is the renewal fee waiver threshold?",
+          "a": "The ₹499 plus GST renewal fee is waived on ₹1.5 lakh or more in eligible spending in the previous year."
+        },
+        {
+          "q": "Can I transfer the points to an airline programme?",
+          "a": "The issuer promotes eligible Pay with Rewards and app options. Its Power+ card terms do not establish a standard airline-miles transfer."
+        },
+        {
+          "q": "Does the card make sense at ₹25,000 to ₹30,000 a month?",
+          "a": "Calculate your qualifying HPCL, grocery, utility and FASTag purchases separately. Compare the ₹499 plus GST fee with rewards you can use after caps and fees."
+        },
+        {
+          "q": "How do HPCL fuel and HP Pay rewards work?",
+          "a": "Bank points require an eligible HPCL transaction and merchant identifier or the qualifying HP Pay card route. Happy Coins depend on HP Pay eligibility and post to a separate balance. UPI is excluded from accelerated HPCL fuel points."
+        },
+        {
+          "q": "Do fuel purchases get a surcharge waiver?",
+          "a": "The product FAQ says Power+ offers no fuel surcharge waiver. Fuel savings come from qualifying rewards."
+        }
+      ],
+      "capMath": {
+        "title": "HPCL, household spending and FASTag each have their own limits",
+        "body": "The savings guide linked from the current product page sets the eligible HPCL spend ceiling at ₹12,000 per statement cycle. HP Pay publishes its own spend and coin ceilings. At the published ₹0.25 face value for bank points, 2,400 bank points are worth ₹600 before applicable fees.\n\nThe June notice also limits eligible rewards to the card credit limit per billing cycle. The January notice says a missed minimum payment can invalidate points for that cycle, and lists separate high-use FASTag and railway fees.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Eligible HPCL fuel",
+              "30 bank points per ₹150",
+              "2,400 points per statement cycle"
+            ],
+            [
+              "Eligible HP Pay fuel",
+              "Up to 6 Happy Coins per ₹100 by qualifying route",
+              "Up to 600 Happy Coins per month"
+            ],
+            [
+              "Grocery and utility",
+              "30 points per ₹150 with qualifying coding",
+              "400 points shared per statement cycle"
+            ],
+            [
+              "Eligible IDFC FIRST FASTag",
+              "30 points per ₹150 via supported issuer apps",
+              "200 points per statement cycle"
+            ],
+            [
+              "Other eligible retail or UPI",
+              "3 points per ₹150",
+              "Whole-cycle reward eligibility applies"
+            ]
+          ]
+        },
+        "source": [
+          "Power+ Savings Maximiser and route rules",
+          "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/cards/Savings-Maximiser-FIRST-Power-plus.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Regular HPCL fills",
+          "reason": "Check the actual merchant and payment route. Track bank points and HP Pay coins separately."
+        },
+        {
+          "category": "Domestic airport lounge access",
+          "reason": "Check the monthly spend condition before planning to use the quarterly visit."
+        },
+        {
+          "category": "International purchases",
+          "reason": "Check the billed currency and total charges. The issuer lists zero bank forex markup."
+        },
+        {
+          "category": "Household bills and spend planning",
+          "reason": "Grocery and utility share a small cap. Regular rent or payment-platform routes should be checked for any separate exclusions and fees."
+        },
+        {
+          "category": "IDFC FIRST FASTag",
+          "reason": "Use the supported issuer app and track its separate statement-cycle ceiling."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Higher grocery and dining spend",
+          "reason": "Compare the eligible spend categories and net cap on HSBC Live+.",
+          "altCard": "hsbc-live-plus"
+        },
+        {
+          "category": "Airline miles and transfers",
+          "reason": "Compare Axis Atlas’s current travel earn, miles transfer conditions and fee.",
+          "altCard": "axis-atlas"
+        },
+        {
+          "category": "More frequent lounge use",
+          "reason": "Compare Ashva’s airport programme and monthly spend requirements with its higher fee.",
+          "altCard": "idfc-ashva"
+        }
+      ]
+    },
+    "scapia": {
+      "summary": "This review covers the Federal Bank edition. Eligible Visa, RuPay and Scapia app purchases earn at different rates. Five Scapia Coins give ₹1 toward eligible bookings.",
+      "quickFacts": {
+        "waiver": "No standard joining or annual fee",
+        "lounge": "Conditional domestic airport privileges",
+        "network": "Federal Visa and RuPay routes",
+        "rateLabel": "Qualifying Scapia app travel",
+        "rateValue": "20% in Coins",
+        "rateNote": "4% booking value before applicable fees"
+      },
+      "values": [
+        "Federal Bank Scapia co-branded travel credit card.",
+        "Federal Bank Visa and RuPay variants. Check which are issued to you.",
+        "N/A",
+        "Eligible Federal RuPay transactions use a ₹500 threshold and a separate 5% Coins rate.",
+        "Subject to Federal Bank and Scapia underwriting.",
+        "Scapia lists up to three fee-free eligible family add-ons under its Federal programme.",
+        "₹0 standard joining fee.",
+        "₹0 standard annual fee.",
+        "N/A",
+        "Standard Federal product is listed without joining or annual membership fees.",
+        "Federal Bank lists zero forex markup on eligible overseas purchases. Overseas transactions earn no Coins.",
+        "Merchant or ATM conversion to INR can carry separate charges.",
+        "Federal Bank’s KFS lists revolving interest and late-payment charges.",
+        "The KFS lists a cash withdrawal charge and interest from the withdrawal date.",
+        "Check statement and federal KFS for the purchase grace period. Cash advances follow separate terms.",
+        "Scapia Coins for eligible in-app travel services.",
+        "Eligible domestic Visa purchases of ₹20 or more earn 10% in Coins, equal to 2% booking value before fees.",
+        "Eligible Scapia app travel earns 20% in Coins. Eligible Federal RuPay purchases at the ₹500 threshold earn 5% in Coins under the applicable terms.",
+        "Transaction minimums, exclusions and airport privilege caps apply. Compare booking and redemption prices separately.",
+        "Overseas spend, utilities, insurance, telecom, rent, fuel, education, wallets, EMI and other listed categories do not earn Coins.",
+        "N/A",
+        "Five Coins give ₹1 against eligible app travel bookings.",
+        "Check eligible Scapia app services.",
+        "N/A",
+        "The platform may charge a Coin redemption fee. Check the amount quoted for your booking.",
+        "36 months under Federal Bank’s agreement. More than 365 days of inactivity or closure can affect the balance.",
+        "App and account-specific offers may apply. Check the current offer shown.",
+        "N/A",
+        "₹20,000 eligible billing-cycle spend for domestic airport privileges. International airport offers use a separate booking test.",
+        "Participating domestic lounges conditional on eligible billing-cycle spend and active account. Generate the QR in Scapia at the airport.",
+        "Check the separate international booking-linked offer in Scapia. It does not provide unrestricted lounge entry.",
+        "Guest entry is separately priced under the agreement.",
+        "No standard benefit verified.",
+        "Zero bank forex markup. Overseas transactions earn no Coins.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Eligible domestic dining uses normal merchant and network rules. Airport dining follows separate rules.",
+        "No standard benefit verified.",
+        "Qualifying travel booked through the Scapia app earns 20% in Coins.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Scapia’s airport programme includes a choice of eligible lounge, dining, shopping or spa subject to terms.",
+        "Check the issued card and app limits.",
+        "Check the offer’s cost and effect on rewards before converting a transaction.",
+        "Check availability and pricing with the issuer.",
+        "Use the issuer or co-brand app for supported card controls.",
+        "Report lost cards immediately. The issuer’s liability rules apply.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "Federal Bank Scapia product page",
+          "https://www.federal.bank.in/scapia"
+        ],
+        [
+          "Federal Bank Scapia cardholder agreement, October 2026",
+          "https://www.federal.bank.in/documents/d/guest/cardholder-agreement-v14-23_10_2026"
+        ],
+        [
+          "Scapia Federal Key Fact Statement",
+          "https://www.federal.bank.in/documents/d/guest/kfs_v11-30_04_26"
+        ],
+        [
+          "Scapia Federal card guide",
+          "https://www.scapia.cards/product/blog/the-scapia-federal-credit-card-everything-you-need-to-know"
+        ],
+        [
+          "Scapia platform and airport terms",
+          "https://www.scapia.cards/legal/scapia-platform-terms-of-use"
+        ],
+        [
+          "Scapia airport privileges",
+          "https://www.scapia.cards/product/blog/scapia-s-airport-privileges"
+        ],
+        [
+          "Earlier Federal Cardholder Agreement",
+          "https://res.cloudinary.com/scapiacards/raw/upload/v1774342764/spitha_prod_uploads/2026_03/Cardholderagreementv1027_02_26_1774342761664.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Scapia Federal + Amazon Pay ICICI",
+          "fee": "₹0 standard annual fees",
+          "reason": "Use Scapia where the app booking or zero-markup route fits and compare eligible Amazon rewards separately.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "Scapia Federal + HSBC Cashback",
+          "fee": "₹0 for Scapia; confirm your legacy HSBC terms",
+          "reason": "Check the product record if you already hold the legacy card, including current benefits and renewal terms.",
+          "cardId": "hsbc-cashback"
+        },
+        {
+          "combo": "Scapia Federal + AU Ixigo",
+          "fee": "₹0 for Scapia; confirm your AU offer",
+          "reason": "Compare the same itinerary on both booking routes and check each card’s current fees and lounge eligibility.",
+          "cardId": "au-ixigo"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What changed for Scapia in 2026?",
+          "a": "Scapia describes updated travel and airport benefits. Federal, BOBCARD and other Scapia variants have separate agreements. This review uses Federal Bank’s October agreement and the platform terms."
+        },
+        {
+          "q": "How do I unlock domestic lounge access?",
+          "a": "The Federal agreement specifies ₹20,000 eligible billing-cycle spend and ongoing activity. Confirm eligibility in the app, provide location access and boarding pass details, then generate the lounge QR."
+        },
+        {
+          "q": "Can I transfer Coins to an airline programme?",
+          "a": "Federal Bank lists app redemption for eligible travel and related services. Its terms provide no standard airline transfer route."
+        },
+        {
+          "q": "Does all spending count toward the ₹20,000 airport gate?",
+          "a": "The agreement uses billing-cycle spend. Check the eligible total shown in the app, including how it treats your issued card variants and excluded transactions."
+        },
+        {
+          "q": "What does the international airport offer cover?",
+          "a": "Scapia lists up to ₹2,000 in Coins for qualifying shopping or dining at international terminals in India after an eligible single international flight booking of at least ₹50,000 in its app. Check activation, outlets and timing."
+        },
+        {
+          "q": "Can I use this as my main credit card?",
+          "a": "Federal Bank issues the card. Compare merchant acceptance, overseas transaction limits, cash and late fees, and whether you can use the travel rewards before relying on it alone."
+        },
+        {
+          "q": "How does it compare with Niyo Global?",
+          "a": "Compare the precise Niyo product and issuer with Scapia Federal’s terms. Check cash withdrawal pricing and whether travel credits fit the bookings you make."
+        },
+        {
+          "q": "Are Scapia Coins the same as cashback?",
+          "a": "Five Coins give ₹1 on eligible app purchases. Compare the booking price and any redemption fee before valuing the coins."
+        }
+      ],
+      "capMath": {
+        "title": "Compare the three earning routes and the separate airport gate",
+        "body": "Visa, RuPay and eligible Scapia app bookings use different earn rates. Federal Bank lists a ₹20 Visa minimum and a ₹500 threshold for RuPay. The published Federal agreement and co-brand materials use different phrasing around the RuPay boundary, so check eligibility on a purchase at exactly ₹500.\n\nThe airport test uses eligible spend in a billing cycle. Federal Bank’s agreement refers to combined spend and includes variant-specific eligibility wording. Check the app’s eligible total rather than assuming all transactions count.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Eligible domestic Visa",
+              "10% in Coins from ₹20 per eligible purchase",
+              "2% in app booking value before fees"
+            ],
+            [
+              "Eligible Federal RuPay",
+              "5% in Coins, subject to the ₹500 transaction threshold",
+              "1% in app booking value before fees"
+            ],
+            [
+              "Eligible Scapia app travel",
+              "20% in Coins",
+              "4% in app booking value before fees"
+            ],
+            [
+              "Domestic airport privileges",
+              "₹20,000 qualifying previous billing-cycle spend",
+              "Conditional next-cycle access; check activation"
+            ],
+            [
+              "Domestic dining, shopping or spa",
+              "Activate the eligible offer in the app before paying",
+              "Up to 5,000 Coins at select major airports or 2,500 elsewhere"
+            ],
+            [
+              "International airport offer",
+              "Qualifying single international flight booking of ₹50,000 or more on Scapia",
+              "Up to ₹2,000 in Coins at qualifying international terminals in India"
+            ]
+          ]
+        },
+        "source": [
+          "Federal Bank Scapia cardholder agreement, October 2026",
+          "https://www.federal.bank.in/documents/d/guest/cardholder-agreement-v14-23_10_2026"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Overseas purchases",
+          "reason": "Federal Bank publishes zero bank forex markup on eligible purchases. Overseas transactions do not earn Coins."
+        },
+        {
+          "category": "Scapia travel bookings",
+          "reason": "Compare the same itinerary’s total checkout cost and cancellation terms before counting Coins as savings."
+        },
+        {
+          "category": "Domestic airport access",
+          "reason": "Verify qualifying spend, app activation and the participating location before travel."
+        },
+        {
+          "category": "Eligible domestic retail and dining",
+          "reason": "Use the actual network and transaction size to estimate Coins. Utility spending is excluded from earn."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "In-person dining and groceries",
+          "reason": "Compare SimplySAVE’s eligible points and redemption value against Scapia’s booking-only value.",
+          "altCard": "sbi-simplysave"
+        },
+        {
+          "category": "Airline or hotel transfer options",
+          "reason": "Compare TravelOne’s published partner list and transfer terms.",
+          "altCard": "hsbc-travelone"
+        },
+        {
+          "category": "Fuel at HPCL",
+          "reason": "Scapia excludes fuel from rewards. Compare eligible HPCL transactions and caps separately.",
+          "altCard": "idfc-power-plus"
+        },
+        {
+          "category": "Broader cashback redemption",
+          "reason": "Compare AU Xcite ACE’s eligible tiers, fee and redemption method.",
+          "altCard": "au-xcite-ace"
+        }
+      ]
+    },
+    "hsbc-live-plus": {
+      "summary": "Earn 10% on qualifying dining, food delivery, grocery, shopping and utility purchases up to one shared ₹1,200 monthly cap. Most other eligible domestic purchases earn 1.5%.",
+      "quickFacts": {
+        "waiver": "Over ₹2 lakh in eligible anniversary-year spend",
+        "lounge": "2 domestic + 1 international/year",
+        "network": "Visa Infinite",
+        "rateLabel": "Eligible accelerated categories",
+        "rateValue": "10% cashback",
+        "rateNote": "₹1,200 shared monthly cap"
+      },
+      "values": [
+        "Cashback credit card.",
+        "Visa Infinite.",
+        "N/A",
+        "N/A",
+        "HSBC lists age, income, Indian residency and eligible cities in the online application criteria.",
+        "The service guide describes additional cards for eligible people aged 18 or older. Confirm current pricing.",
+        "₹999 plus GST.",
+        "₹999 plus GST.",
+        "Renewal fee reversed above ₹2 lakh of eligible anniversary-year spend.",
+        "No standard benefit verified.",
+        "1.99% forex markup. International spend earns no cashback.",
+        "Check the merchant’s INR conversion quote and HSBC’s DCC charges.",
+        "See the Key Fact Statement for interest and late-payment charges.",
+        "See the Key Fact Statement for charges and interest on cash withdrawals.",
+        "The interest-free purchase window depends on full payment and statement dates.",
+        "Automatic cashback.",
+        "1.5% on most other eligible domestic spend, including eligible Amazon, Flipkart and Myntra shopping.",
+        "10% on eligible dining, food delivery, groceries, shopping and utilities by merchant category code (MCC).",
+        "₹1,200 a month shared across all accelerated categories. Further accelerated spending earns zero cashback.",
+        "Fuel, international spending and other HSBC-listed categories earn no cashback.",
+        "Eligible cashback is posted to the card within 45 days of the statement date.",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "HSBC lists a conditional welcome cashback offer. Check application channel, app login and qualifying spend.",
+        "Eligible spend can trigger renewal fee reversal.",
+        "Over ₹2 lakh in eligible anniversary-year spend for renewal fee reversal.",
+        "Two eligible visits a year, one per six calendar months.",
+        "One eligible visit per year.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "1.99% forex markup and zero cashback on international spend.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check HSBC’s current dining offers and merchant terms.",
+        "No standard benefit verified.",
+        "Check current HSBC app or merchant promotions separately from the cashback rules.",
+        "Fuel earns no standard cashback. Check any separately published contactless fuel offer.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check the terms of HSBC’s current partner and membership offers.",
+        "Yes, subject to contactless limits.",
+        "Check HSBC’s EMI terms, fees and effect on rewards.",
+        "Check HSBC’s balance-transfer offer, fees and tenure.",
+        "Use the HSBC India app for supported controls and statements.",
+        "Report loss promptly. HSBC’s liability and reporting terms apply.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "HSBC Live+ product and eligibility",
+          "https://www.hsbc.bank.in/credit-cards/products/live-plus/"
+        ],
+        [
+          "HSBC Live+ cashback and service guide",
+          "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/live-plus-credit-card-services-guide.pdf"
+        ],
+        [
+          "HSBC Key Fact Statement",
+          "https://www.accountopening.hsbc.bank.in/credit-cards-application/assets/pdf/kfs_mitc_rocket_statements.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "HSBC Live+ + Amazon Pay ICICI",
+          "fee": "₹999 combined annual fees before GST or waivers",
+          "reason": "Keep eligible dining and grocery spending on Live+. Compare Amazon Pay ICICI’s Prime and purchase conditions with Live+’s 1.5% rate on eligible Amazon shopping.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "HSBC Live+ + IDFC FIRST Ashva",
+          "fee": "₹3,998 combined annual fees before GST or waivers",
+          "reason": "Use Live+ for eligible domestic cashback. Check Ashva’s lounge spending conditions and published forex fee before counting its travel benefits.",
+          "cardId": "idfc-ashva"
+        },
+        {
+          "combo": "HSBC Live+ + Scapia",
+          "fee": "₹999 combined annual fees before GST or waivers",
+          "reason": "Use Live+ for eligible household purchases. Check Scapia’s zero bank forex markup, no overseas Coins and separate domestic airport spend condition.",
+          "cardId": "scapia"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much can I earn across the five accelerated categories?",
+          "a": "They share one ₹1,200 monthly cap. ₹12,000 of eligible accelerated spending fills it at 10%. Past that cap, further spending in those categories earns no cashback."
+        },
+        {
+          "q": "How do I know whether a shop is eligible for 10%?",
+          "a": "HSBC applies the merchant category code. Eligible Amazon, Flipkart and Myntra shopping earns 1.5%. For other merchants, check the service guide and your statement."
+        },
+        {
+          "q": "Can I apply without an HSBC bank account?",
+          "a": "HSBC offers an online credit card application and publishes residency, city, age and income criteria. Check the applicable route and approval requirements."
+        },
+        {
+          "q": "What happens if I return a purchase?",
+          "a": "HSBC may recover the associated cashback from a later statement or adjust it against subsequent cashback."
+        },
+        {
+          "q": "Do purchases overseas earn cashback?",
+          "a": "International spending earns zero cashback. The published 1.99% forex markup applies separately where relevant."
+        },
+        {
+          "q": "How does Live+ compare with Axis ACE?",
+          "a": "Compare the merchants and payment routes you actually use. Check Live+’s shared cap and the current qualifying bills, merchants and caps on Axis ACE before comparing annual value."
+        },
+        {
+          "q": "When do I get the cashback?",
+          "a": "HSBC credits it automatically to the card within 45 days of the statement date. There is no points conversion step."
+        },
+        {
+          "q": "How do the annual fee and the waiver work?",
+          "a": "The standard joining and renewal charges are ₹999 each before GST. The renewal fee is reversed when eligible spending is above ₹2 lakh in the anniversary year."
+        }
+      ],
+      "capMath": {
+        "title": "Five categories share one ₹1,200 cashback cap",
+        "body": "Group qualifying dining, food delivery, groceries, shopping and utilities together. At 10%, ₹12,000 in combined eligible spending uses up the monthly cap. More spending in those same accelerated categories earns nothing for that period.\n\nEligible Amazon, Flipkart and Myntra shopping and other eligible domestic purchases at 1.5% sit outside this bucket. Check merchant coding and the posted cashback after refunds.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Eligible accelerated spending",
+              "10% across five qualifying categories",
+              "₹1,200 combined per month"
+            ],
+            [
+              "Accelerated spending after the cap",
+              "0% on the excess",
+              "Until the next monthly period"
+            ],
+            [
+              "Most other eligible domestic purchases",
+              "1.5%, including eligible shopping at the three named marketplaces",
+              "No published cap on this tier"
+            ],
+            [
+              "International purchases and fuel",
+              "0% cashback",
+              "Excluded"
+            ]
+          ]
+        },
+        "source": [
+          "HSBC Live+ cashback and service guide",
+          "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/live-plus-credit-card-services-guide.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Dining and food delivery",
+          "reason": "Combine eligible restaurant and delivery spending when tracking the monthly cap."
+        },
+        {
+          "category": "Grocery shopping",
+          "reason": "Check the merchant category on supermarket and grocery-app transactions."
+        },
+        {
+          "category": "Other domestic spending",
+          "reason": "₹30,000 of other qualifying domestic purchases earns ₹450 at 1.5%. Keep excluded spend separate."
+        },
+        {
+          "category": "Occasional airport visits",
+          "reason": "Check the domestic six-month windows and the separate international allowance before travelling."
+        },
+        {
+          "category": "HSBC app servicing",
+          "reason": "The app can help track the card and statements. Check any account-specific offer in your own application terms."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Frequent domestic flyers",
+          "reason": "Compare Ashva’s current lounge allowance, spend gate and fee.",
+          "altCard": "idfc-ashva"
+        },
+        {
+          "category": "Airline miles and hotel points",
+          "reason": "Compare TravelOne’s transfer ratios and the costs of eligible foreign-currency transactions.",
+          "altCard": "hsbc-travelone"
+        },
+        {
+          "category": "Little accelerated spending",
+          "reason": "Compare cashback after the fee. The HSBC Cashback review covers historical terms and availability should be checked with the issuer.",
+          "altCard": "hsbc-cashback"
+        },
+        {
+          "category": "Amazon-heavy shopping",
+          "reason": "Compare Amazon Pay ICICI’s eligible Prime rate and exclusions against the 1.5% Live+ tier.",
+          "altCard": "amazon-icici"
+        }
+      ]
+    },
+    "hsbc-travelone": {
+      "summary": "Earn 4 HSBC points per ₹100 on qualifying airline, travel aggregator and foreign-currency purchases. Check monthly bonus limits, transfer ratios and fees before assigning those points a cash value.",
+      "quickFacts": {
+        "waiver": "Over ₹8 lakh in eligible annual spend",
+        "lounge": "6 domestic + 4 international/year",
+        "network": "Mastercard World",
+        "rateLabel": "Eligible accelerated spend",
+        "rateValue": "4 pts / ₹100",
+        "rateNote": "Includes 2 bonus points per ₹100"
+      },
+      "values": [
+        "Travel rewards credit card.",
+        "Mastercard World.",
+        "N/A",
+        "N/A",
+        "HSBC lists age, income, Indian residency and eligible cities in the online application criteria.",
+        "The service guide describes additional cards for eligible people aged 18 or older. Confirm current pricing.",
+        "₹4,999 plus GST.",
+        "₹4,999 plus GST.",
+        "Renewal fee waived above ₹8 lakh in eligible annual spend.",
+        "No standard benefit verified.",
+        "3.5% foreign currency conversion charge.",
+        "Check the merchant’s INR conversion quote and HSBC’s DCC charges.",
+        "See the Key Fact Statement for interest and late-payment charges.",
+        "See the Key Fact Statement for charges and interest on cash withdrawals.",
+        "The interest-free purchase window depends on full payment and statement dates.",
+        "HSBC Reward Points.",
+        "2 points per ₹100 of other eligible settled spend.",
+        "4 points per ₹100 on eligible airline, travel aggregator and non-DCC foreign-currency purchases.",
+        "50,000 accelerated points per calendar month. Eligible base points continue.",
+        "Issuer exclusions include insurance, education and government categories, taxes, rent, wallets, cash advances, fees and disputed transactions.",
+        "Check current redemption routes in the app.",
+        "Check the app’s available booking and redemption options.",
+        "Vouchers and merchandise through the HSBC Rewards Marketplace.",
+        "Selected partners transfer 1:1. Other ratios apply, including 2:1 for United and Turkish.",
+        "Check the app and terms for the selected redemption, taxes and surcharges.",
+        "Three years from the end of the month points were earned.",
+        "Check the live offer for app login, spending and partner conditions.",
+        "Eligible spend can qualify for a renewal fee waiver.",
+        "10,000 points after more than ₹12 lakh in eligible annual spend.",
+        "Six eligible visits a year through the Mastercard programme.",
+        "Four eligible visits a year through LoungeKey.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Eligible foreign currency earns 4 points per ₹100 within the bonus cap. The 3.5% conversion charge still applies.",
+        "No standard benefit verified.",
+        "Compare any current status offer separately from partner point transfers.",
+        "Check HSBC’s cardholder dining offers.",
+        "No standard benefit verified.",
+        "Check the product page for travel booking partner offers and transaction terms.",
+        "No standard benefit verified.",
+        "HSBC lists eligible golf rounds and lessons under programme terms.",
+        "No standard benefit verified.",
+        "Check the issuer’s current travel, dining and membership offers.",
+        "Yes, subject to contactless limits.",
+        "Check HSBC’s EMI terms, fees and effect on rewards.",
+        "Check HSBC’s balance-transfer offer, fees and tenure.",
+        "Use the HSBC India app for supported controls and statements.",
+        "Report loss promptly. HSBC’s liability and reporting terms apply.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "HSBC TravelOne product and benefits",
+          "https://www.hsbc.bank.in/credit-cards/products/travelone/"
+        ],
+        [
+          "HSBC Rewards Programme terms",
+          "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/hsbc-rewards-tcs.pdf"
+        ],
+        [
+          "HSBC TravelOne transfer partners and ratios",
+          "https://www.hsbc.bank.in/credit-cards/products/travelone/rewards/"
+        ],
+        [
+          "HSBC TravelOne service guide",
+          "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/aw-travel-one-sevice-guide-11-12-2025.pdf"
+        ],
+        [
+          "HSBC Key Fact Statement",
+          "https://www.accountopening.hsbc.bank.in/credit-cards-application/assets/pdf/kfs_mitc_rocket_statements.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "HSBC TravelOne + HSBC Live+",
+          "fee": "₹5,998 combined annual fees before GST or waivers",
+          "reason": "Use TravelOne for eligible airline and aggregator bookings. Allocate eligible dining and grocery purchases to Live+ only while the cashback bucket has room.",
+          "cardId": "hsbc-live-plus"
+        },
+        {
+          "combo": "HSBC TravelOne + Amazon Pay ICICI",
+          "fee": "₹4,999 combined annual fees before GST or waivers",
+          "reason": "Compare Amazon shopping cashback at your Prime tier with the value of the TravelOne base points you would earn.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "HSBC TravelOne + Scapia",
+          "fee": "₹4,999 combined annual fees before GST or waivers",
+          "reason": "Compare Scapia’s zero bank forex markup with the usable value of TravelOne points after its 3.5% fee. Airport access follows each card’s separate conditions.",
+          "cardId": "scapia"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which airlines and hotels can I transfer points to?",
+          "a": "HSBC lists 1:1 for Singapore KrisFlyer, British Airways, Air India, IHG and Marriott among others. United and Turkish are 2:1, and Shangri-La is 5:1. Check the current HSBC partner list."
+        },
+        {
+          "q": "What is the minimum points transfer?",
+          "a": "Check the HSBC India app for the minimum quantity or increment for your chosen partner. The published ratio describes conversion. Once accepted, a transfer cannot be reversed."
+        },
+        {
+          "q": "How does TravelOne compare with HDFC Regalia?",
+          "a": "Compare the exact Regalia variant, its eligible redemption route, lounge requirements and renewal fee with TravelOne’s transfer ratio and the trip you can actually book."
+        },
+        {
+          "q": "Do I need an HSBC savings account to apply?",
+          "a": "HSBC offers an online application and publishes age, income, residency and city requirements. Check issuer eligibility and the applicable application route."
+        },
+        {
+          "q": "When do TravelOne points expire?",
+          "a": "Three years from the end of the month in which the points were earned. Redeeming uses the oldest HSBC points first."
+        },
+        {
+          "q": "How do domestic and international lounge visits work?",
+          "a": "HSBC lists six domestic visits via the Mastercard programme and four international visits via LoungeKey per year. Check participating lounges and any programme conditions before travelling."
+        },
+        {
+          "q": "Can I use TravelOne points for Singapore Airlines KrisFlyer?",
+          "a": "HSBC lists KrisFlyer at 1:1. Confirm award space, taxes and transfer timing before converting points, because accepted transfers are final."
+        },
+        {
+          "q": "Does booking a flight in foreign currency earn two bonuses?",
+          "a": "An eligible purchase in both categories earns one bonus tier. HSBC’s 4 points per ₹100 already include both base and bonus points."
+        }
+      ],
+      "capMath": {
+        "title": "The monthly ceiling is on bonus points",
+        "body": "On qualifying settled purchases, HSBC awards one base point per ₹50, plus one bonus point per ₹50 for eligible airline, travel aggregator and non-DCC foreign-currency purchases. A foreign-currency airline purchase qualifies for one bonus tier.\n\nAfter 50,000 bonus points in a calendar month, eligible purchases continue earning base points. HSBC carries eligible ₹50 transaction remainders forward. The renewal waiver and annual milestone each have their own eligible spend tests.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Eligible airline, aggregator or non-DCC foreign currency",
+              "2 base + 2 bonus points per ₹100",
+              "50,000 bonus points per calendar month"
+            ],
+            [
+              "Other eligible spend or eligible purchases after the bonus cap",
+              "2 base points per ₹100",
+              "Base points continue after the bonus cap"
+            ],
+            [
+              "Renewal waiver",
+              "More than ₹8 lakh eligible annual spend",
+              "Annual test"
+            ],
+            [
+              "10,000-point milestone",
+              "More than ₹12 lakh eligible annual spend",
+              "Separate annual test"
+            ]
+          ]
+        },
+        "source": [
+          "HSBC Rewards Programme terms",
+          "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/hsbc-rewards-tcs.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Singapore Airlines KrisFlyer",
+          "reason": "Check the award seat and taxes first. HSBC currently publishes 1:1."
+        },
+        {
+          "category": "British Airways Avios",
+          "reason": "Check the route’s actual award availability, fees and current 1:1 conversion."
+        },
+        {
+          "category": "IHG and Marriott",
+          "reason": "Compare the points and cash prices for the same dates before transferring at the currently published 1:1 ratio."
+        },
+        {
+          "category": "Domestic and international airport lounges",
+          "reason": "Check the right network programme and participating lounge for each trip."
+        },
+        {
+          "category": "Saving points for a specific trip",
+          "reason": "Track the three-year expiry and account for surcharges, award availability and annual fees as you build a balance."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Simple statement cashback",
+          "reason": "The legacy HSBC Cashback review is useful for existing holders. Confirm availability and current terms with HSBC.",
+          "altCard": "hsbc-cashback"
+        },
+        {
+          "category": "Dining and grocery-heavy spending",
+          "reason": "Compare the eligible Live+ category cap with the value you get from TravelOne base points.",
+          "altCard": "hsbc-live-plus"
+        },
+        {
+          "category": "High-volume travel earning",
+          "reason": "Compare Atlas’s current eligible travel categories, caps, transfer tiers and annual fees.",
+          "altCard": "axis-atlas"
+        },
+        {
+          "category": "Air India award targets",
+          "reason": "TravelOne already lists Air India Maharaja Club at 1:1. Compare available seats and the actual rate from other eligible transfer routes.",
+          "altCard": "axis-atlas"
+        }
+      ]
+    },
+    "hsbc-platinum": {
+      "summary": "A ₹0-fee Visa card for occasional eligible spending and HSBC offers. Base points can be used for selected gifts, airline miles or hotel points. Fuel offers follow separate rules.",
+      "quickFacts": {
+        "waiver": "No joining or annual fee",
+        "lounge": "No complimentary visits published",
+        "network": "Visa Signature perks",
+        "rateLabel": "Eligible base purchases",
+        "rateValue": "2 pts / ₹150",
+        "rateNote": "Value depends on redemption"
+      },
+      "values": [
+        "Unsecured rewards credit card.",
+        "Visa. HSBC lists Visa Signature perks for this product.",
+        "N/A",
+        "N/A",
+        "HSBC lists minimum income of ₹6 lakh for salaried applicants or ₹12 lakh for self-employed applicants. Age, residency, city and approval requirements apply.",
+        "Check availability and conditions in the service guide.",
+        "₹0.",
+        "₹0.",
+        "N/A",
+        "No joining or annual fee on the published product.",
+        "3.5% on foreign-currency transactions.",
+        "Check the total INR quote and any applicable HSBC conversion fee.",
+        "See the issuer tariff for finance charges and late-payment rules.",
+        "2.5% of the amount withdrawn, minimum ₹500, plus applicable interest and tax.",
+        "Check statement dates and pay the total due by the due date.",
+        "HSBC Reward Points.",
+        "2 points per ₹150 on eligible purchases. HSBC carries forward the remainder below a ₹75 earning block.",
+        "Up to 6X on eligible Travel with Points purchases and 5X on eligible Apple purchases via HSBC Unicorn.",
+        "Portal offers have separate terms. Monthly fuel waiver and quarterly fuel cashback use separate limits.",
+        "Fuel, utilities, rent, insurance, tax, wallets, certain education and government purchases, EMI and other listed exclusions.",
+        "Reward points cannot be redeemed for cash or statement credit.",
+        "Check route-specific terms in the HSBC app. Travel with Points has a separate eligible earn offer.",
+        "Selected gift cards and merchandise available in the HSBC India app.",
+        "Selected airlines including Air India and KrisFlyer at 2 bank points to 1 mile. Other ratios apply.",
+        "Check the points and any charges shown in the app before accepting.",
+        "Three years from the end of the calendar month in which points were earned.",
+        "HSBC lists an app-login and qualifying-spend points offer. Check its eligibility and dates.",
+        "₹0 renewal fee.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "The published foreign-currency fee is 3.5%. Check the available redemption value before using it abroad.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check current District by Zomato offers and eligibility.",
+        "HSBC lists a conditional District cinema offer.",
+        "5X on eligible Apple purchases through the HSBC Unicorn portal.",
+        "Up to ₹250 per calendar month on qualifying ₹400–₹4,000 transactions. The separate contactless offer has its own requirements.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check Visa Signature partner offers, including the listed Times Prime promotion and its terms.",
+        "Supported on eligible contactless terminals.",
+        "Available on eligible transactions. Compare fees and taxes with the cash price.",
+        "Available on eligible balances with interest and processing terms.",
+        "Use the HSBC India app for statements and supported card controls.",
+        "The issuer lists lost-card protection subject to limits and reporting conditions.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "HSBC Visa Platinum product and fees",
+          "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/"
+        ],
+        [
+          "HSBC Visa Platinum service guide",
+          "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum-ser-guide.pdf"
+        ],
+        [
+          "HSBC Visa Platinum earn rates and transfer partners",
+          "https://www.hsbc.bank.in/credit-cards/products/visa-platinum/rewards/"
+        ],
+        [
+          "HSBC Rewards Programme terms",
+          "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/hsbc-rewards-tcs.pdf"
+        ],
+        [
+          "HSBC Visa Platinum contactless fuel offer terms",
+          "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/offers/visa-platinum-fuel-contactless-offer-terms-and-conditions.pdf"
+        ],
+        [
+          "HSBC Visa Platinum fee and charge schedule",
+          "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/platinum_mostimp_tnc.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "HSBC Visa Platinum + HSBC Live+",
+          "fee": "₹999 combined annual fees before GST or waivers",
+          "reason": "Check if both memberships are available to you. Use Live+ for qualifying household cashback while keeping Platinum for eligible issuer or Visa offers.",
+          "cardId": "hsbc-live-plus"
+        },
+        {
+          "combo": "HSBC Visa Platinum + Amazon Pay ICICI",
+          "fee": "₹0 combined annual fees",
+          "reason": "Use the applicable Prime cashback tier for eligible Amazon orders. Keep Platinum for eligible HSBC offers and purchases where its points are useful.",
+          "cardId": "amazon-icici"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is a ₹999 annual fee justified if I do not bank with HSBC?",
+          "a": "HSBC lists ₹0 joining and annual fees for this Visa Platinum product. Verify the exact variant and tariff if an offer shows a charge."
+        },
+        {
+          "q": "Does Platinum need a spending-based fee waiver?",
+          "a": "The published product has no annual fee, so there is no spend target for a waiver."
+        },
+        {
+          "q": "Should I close Platinum when moving to Live+?",
+          "a": "Ask HSBC whether it is a conversion or a separate application. Check the treatment of accumulated points and the existing account before deciding."
+        },
+        {
+          "q": "Can I upgrade to Live+ or TravelOne?",
+          "a": "Check the conversion or application choices HSBC offers for your account. Confirm any fee and how existing points would be treated before accepting."
+        },
+        {
+          "q": "Which EMI offers are worth checking?",
+          "a": "Compare the eligible EMI checkout price, processing fee, tax and any lost rewards or upfront discount with the price for paying in full."
+        },
+        {
+          "q": "Does HSBC Visa Platinum include airport lounge visits?",
+          "a": "The product page lists Visa Signature offers, but HSBC does not publish a complimentary airport lounge allowance for this card."
+        },
+        {
+          "q": "How long do the points last?",
+          "a": "Three years from the end of the calendar month they were earned. Check the HSBC app for the expiry and available redemption routes."
+        }
+      ],
+      "capMath": {
+        "title": "The two fuel benefits have different limits",
+        "body": "Fuel earns no ordinary points. HSBC lists a monthly surcharge waiver on eligible transactions. Its separate contactless offer pays ₹250 for a qualifying calendar quarter after ₹10,000 of eligible fuel spending and runs through 31 December 2026. Check the offer and waiver independently before counting either. Portal bonus offers and base points follow their own terms.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Fuel surcharge waiver",
+              "Qualifying purchases of ₹400–₹4,000",
+              "Up to ₹250 per calendar month"
+            ],
+            [
+              "Contactless fuel offer",
+              "₹10,000 qualifying domestic spend in the quarter, in eligible ₹1,000–₹5,000 transactions",
+              "₹250 per qualifying calendar quarter through 31 December 2026"
+            ],
+            [
+              "Base points",
+              "1 point per qualifying ₹75 block, with eligible remainder carried forward",
+              "Fuel and other listed purchases excluded"
+            ]
+          ]
+        },
+        "source": [
+          "HSBC Visa Platinum contactless fuel offer terms",
+          "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/offers/visa-platinum-fuel-contactless-offer-terms-and-conditions.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "A backup card without an annual fee",
+          "reason": "Check acceptance and keep track of any recurring charges or renewal notices."
+        },
+        {
+          "category": "HSBC offer and EMI purchases",
+          "reason": "Check the total cost and current terms for the exact merchant and payment route."
+        },
+        {
+          "category": "Keeping an existing credit account",
+          "reason": "Compare the effects of a conversion or closure on your overall credit profile. A particular score change is not guaranteed."
+        },
+        {
+          "category": "Occasional travellers",
+          "reason": "Check eligible Visa partner offers, travel portal prices and transfer ratios. The product does not list standard complimentary airport lounge visits."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Dining and food delivery",
+          "reason": "Compare Live+’s qualifying categories, shared ₹1,200 cap and annual fee.",
+          "altCard": "hsbc-live-plus"
+        },
+        {
+          "category": "Everyday retail and cashback",
+          "reason": "Compare AU’s milestone terms and fee against the points value you can redeem on Platinum.",
+          "altCard": "au-xcite-ace"
+        },
+        {
+          "category": "Travel and airport lounge access",
+          "reason": "Compare the exact Ashva lounge thresholds, fees and airport coverage.",
+          "altCard": "idfc-ashva"
+        },
+        {
+          "category": "A first card for building credit",
+          "reason": "Compare account fees and eligibility, and choose a product whose bill you can pay in full. AU Xcite ACE charges a membership fee.",
+          "altCard": "au-xcite-ace"
+        }
+      ]
+    },
+    "au-xcite-ace": {
+      "summary": "AU advertises up to 3% cashback through monthly spend milestones. The ₹749 fee, cashback milestones and airport lounge access each have a separate spend test.",
+      "quickFacts": {
+        "waiver": "₹2 lakh eligible prior-year retail spend",
+        "lounge": "2 domestic airport visits per eligible quarter",
+        "network": "Visa or RuPay lounge terms",
+        "rateLabel": "Monthly milestone cashback",
+        "rateValue": "Up to 3%",
+        "rateNote": "Eligibility and limits apply"
+      },
+      "values": [
+        "Unsecured spend-milestone cashback credit card.",
+        "Confirm the network on the issued card. AU’s airport lounge rules cover eligible Visa and RuPay cards.",
+        "N/A",
+        "Confirm that AU has issued a supported RuPay variant before counting on UPI use.",
+        "Resident Indian. AU lists ages 21–60 for salaried and 25–65 for self-employed applicants, subject to approval.",
+        "AU lists add-on eligibility for adults over 18. Airport access is for the primary cardholder.",
+        "₹749 plus GST in AU’s general fee schedule. Confirm any personalised offer.",
+        "₹749 plus GST.",
+        "From year two after ₹2 lakh of eligible retail spend in the previous anniversary year.",
+        "No standard benefit verified.",
+        "3.49% per AU’s general tariff for the Xcite series.",
+        "Check AU’s cross-currency tariff and the merchant’s INR price.",
+        "See the AU Key Fact Statement for finance charges and late fees.",
+        "2.5% of the withdrawal or ₹500, whichever is higher, plus applicable interest and tax.",
+        "Depends on the billing date and full payment of statement dues.",
+        "Milestone cashback in rupees.",
+        "The public product page does not list a guaranteed flat rate.",
+        "AU advertises up to 3% through monthly spend milestones.",
+        "Ask AU for the current tier thresholds and maximum eligible cashback for your account.",
+        "Check which purchases count towards the milestone. Treat fuel surcharge waivers separately.",
+        "Check the cashback entry and posting terms on the statement or with AU.",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "N/A",
+        "No standard benefit verified.",
+        "Renewal waiver can apply from year two.",
+        "Cashback milestones and the ₹2 lakh renewal-waiver test use separate periods.",
+        "Two visits per eligible quarter. The primary cardholder must spend ₹50,000 in eligible net retail in the preceding calendar quarter.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Eight visits a year, up to two per calendar quarter, at participating railway stations.",
+        "Check AU’s 3.49% markup and the card’s conditions before using it abroad.",
+        "AU lists ₹50 lakh air-accident cover subject to policy terms.",
+        "No standard benefit verified.",
+        "Check current AU partner deals separately from cashback milestones.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "1% waiver on eligible ₹400–₹5,000 fuel transactions, up to ₹100 per statement cycle.",
+        "No standard benefit verified.",
+        "AU lists global concierge assistance.",
+        "No standard benefit verified.",
+        "Supported on eligible contactless terminals.",
+        "Xpress EMI on eligible purchases of ₹500 or more, with at least ₹2,000 total selected. Check cost and cashback treatment.",
+        "Check availability and the published AU balance-transfer charges.",
+        "Use AU 0101 for statements and supported card controls.",
+        "Use AU’s reporting channels promptly. Liability depends on the terms.",
+        "AU lists device protection for qualifying mobile phones.",
+        "AU lists a one-year extended warranty for selected devices and appliances."
+      ],
+      "sources": [
+        [
+          "AU Xcite ACE card benefits and terms",
+          "https://www.au.bank.in/personal-banking/credit-cards/swipeup-program/xcite-ace-credit-card"
+        ],
+        [
+          "AU credit card Key Fact Statement",
+          "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf"
+        ],
+        [
+          "AU April 2026 airport lounge eligibility update",
+          "https://www.au.bank.in/bn/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf"
+        ],
+        [
+          "AU participating railway lounges",
+          "https://www.au.bank.in/pdf/railway-lounges.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "AU Xcite ACE + Amazon Pay ICICI",
+          "fee": "₹749 combined annual fees before GST or waivers",
+          "reason": "Compare the eligible Amazon Prime rate with how moving purchases affects your AU monthly cashback and waiver eligibility.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "AU Xcite ACE + HSBC Live+",
+          "fee": "₹1,748 combined annual fees before GST or waivers",
+          "reason": "Use Live+ for qualifying household categories when its cap has room. Check if the remaining eligible AU spend still meets the milestones.",
+          "cardId": "hsbc-live-plus"
+        },
+        {
+          "combo": "AU Xcite ACE + Scapia",
+          "fee": "₹749 combined annual fees before GST or waivers",
+          "reason": "Compare Scapia’s zero bank forex markup and separate domestic airport benefits. AU’s airport spend condition applies independently.",
+          "cardId": "scapia"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is AU Xcite ACE lifetime free?",
+          "a": "AU publishes a ₹749 membership fee before GST. The renewal waiver from year two requires ₹2 lakh of eligible retail spending in the previous card anniversary year."
+        },
+        {
+          "q": "What income is required?",
+          "a": "AU’s public card page lists age and residency rules. Check the current SwipeUp offer and AU’s assessment for any income or existing-card eligibility condition."
+        },
+        {
+          "q": "Can I hold both Xcite ACE and ixigo AU?",
+          "a": "Ask AU whether it will issue both products for your account and whether any limit is shared. Product availability does not guarantee approval for a second card."
+        },
+        {
+          "q": "Does the headline cashback rate apply to fuel?",
+          "a": "Do not count fuel at the headline cashback rate. AU separately lists a 1% fuel surcharge waiver on qualifying ₹400–₹5,000 purchases, capped at ₹100 per statement cycle."
+        },
+        {
+          "q": "When is cashback credited?",
+          "a": "Confirm the programme’s posting schedule and eligible statement transactions with AU. The product headline describes monthly milestones but does not show complete posting rules."
+        },
+        {
+          "q": "Who issues Xcite ACE and where can I report a problem?",
+          "a": "AU Small Finance Bank issues the card. Use AU’s published customer support and dispute channels for charge or account questions."
+        },
+        {
+          "q": "Are railway lounge visits subject to the airport spending test?",
+          "a": "AU describes a separate railway benefit, up to two visits per calendar quarter and eight annually. Check the participating station and railway programme terms."
+        }
+      ],
+      "capMath": {
+        "title": "Track the cashback, fuel and lounge limits separately",
+        "body": "AU’s public page advertises up to 3% as monthly milestones are reached. It does not show the full tier schedule or a rupee limit for cashback in its published text. Verify those details with AU before assigning a return to a spending amount. Airport eligibility, railway visits and the fuel waiver have separately published periods.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Cashback",
+              "Up to 3% as eligible milestones are met",
+              "Confirm your monthly thresholds and cashback limit with AU"
+            ],
+            [
+              "Fuel surcharge waiver",
+              "1% on eligible ₹400–₹5,000 transactions",
+              "₹100 per statement cycle"
+            ],
+            [
+              "Domestic airport lounges",
+              "₹50,000 prior calendar quarter in eligible net retail spend",
+              "Two visits in the next eligible quarter for the primary cardholder"
+            ],
+            [
+              "Railway lounges",
+              "Use a participating station lounge",
+              "Two per calendar quarter and eight per year"
+            ],
+            [
+              "Fee waiver",
+              "₹2 lakh eligible retail in the previous anniversary year",
+              "From year two"
+            ]
+          ]
+        },
+        "source": [
+          "AU Xcite ACE card benefits and terms",
+          "https://www.au.bank.in/personal-banking/credit-cards/swipeup-program/xcite-ace-credit-card"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Online shopping outside Amazon",
+          "reason": "Check merchant eligibility and the actual cashback tier before routing purchases."
+        },
+        {
+          "category": "Offline retail and supermarkets",
+          "reason": "Track qualifying net spending towards the monthly offer and annual waiver separately."
+        },
+        {
+          "category": "Dining and delivery",
+          "reason": "Check what counts as eligible retail, especially if moving spend after a different card reaches its cap."
+        },
+        {
+          "category": "Subscriptions and recurring charges",
+          "reason": "Check how the merchant is classified and whether the payment counts towards the offer."
+        },
+        {
+          "category": "Backup card use",
+          "reason": "Factor in the annual fee if irregular use is unlikely to reach the renewal threshold."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Amazon shopping",
+          "reason": "Compare eligible Amazon Pay cashback and Prime requirements.",
+          "altCard": "amazon-icici"
+        },
+        {
+          "category": "Dining and food delivery",
+          "reason": "Compare Live+’s eligible category and remaining shared cap.",
+          "altCard": "hsbc-live-plus"
+        },
+        {
+          "category": "Travel and lounge access",
+          "reason": "Compare ixigo AU’s current terms and cross-check access for your travel dates.",
+          "altCard": "au-ixigo"
+        },
+        {
+          "category": "High spending or fuel-heavy budgets",
+          "reason": "Check whether each additional purchase increases cashback. For regular eligible HPCL purchases separately compare the fuel-specific Power+ limits.",
+          "altCard": "idfc-power-plus"
+        }
+      ]
     }
   }
 }

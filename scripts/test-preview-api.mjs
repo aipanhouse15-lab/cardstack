@@ -309,7 +309,7 @@ assert.ok(!hdfcMillenniaPage.includes('Eligible individual transactions must be 
 const changes=await (await fetch(base+'/whats-changed')).text();
 assert.ok(changes.includes('not a fixed ₹250 amount'));
 const scapia=await json('/api/cards/scapia');
-assert.equal(scapia.reviewedAt,'2 October 2026');
+assert.equal(scapia.reviewedAt,'2 December 2026');
 assert.equal(scapia.estimateReady,false);
 assert.equal(scapia.rewards,null);
 assert.equal(scapia.insights,null);
