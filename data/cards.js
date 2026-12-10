@@ -1685,33 +1685,33 @@ Other eligible purchases earn 1 point per ₹100. A separate BookMyShow offer gi
     cons: ["Annual fee applies unless waiver condition is met", "Cashback depends on monthly spend milestones", "Airport lounge access requires ₹50K previous-quarter spend"],
     network: "Confirm issued variant", lounge: "2 domestic/quarter after ₹50K previous-quarter retail spend; 8 railway visits/year" },
 
-  { id: "au-ixigo", name: "AU Ixigo Credit Card", bank: "AU Bank", img: "🧳", color: "#f59e0b", fee: 0, feeWaiver: "Currently offered lifetime-free for a limited period", type: "Travel", verified: true, reviewedAt: "September 2026", sourceUrl: "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card",
+  { id: "au-ixigo", name: "AU Ixigo Credit Card", bank: "AU Bank", img: "🧳", color: "#f59e0b", fee: 0, joiningFee: 0, feeWaiver: "Currently offered lifetime-free for a limited period", type: "Travel", verified: true, reviewedAt: "3 December 2026", sourceUrl: "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card",
     rewards: { dining: 1.25, travel: 1.25, online: 1.25, groceries: 1.25, fuel: 0, utilities: 1.25, entertainment: 1.25, shopping: 1.25, default: 1.25 },
     caps: { capAppliesTo: ["travel"] },
     partnerRates: [
       { name: "ixigo flight, bus and hotel offers", rate: "Up to 10% off; offer-specific terms and caps apply" },
       { name: "Quarterly spend milestone", rate: "5,000 bonus Reward Points on ₹75,000 eligible calendar-quarter spend" },
     ],
-    pointsInfo: "The co-brand page lists 5 Reward Points/₹200 on eligible online, offline and QR-UPI purchases. AU's marketing uses a different headline illustration; no universal cash percentage is assigned. International purchases earn no points. The member agreement limits ixigo/LIT earning to 10,000 points per statement cycle and has category exclusions/reduced earn. Travel offers are separate discounts.",
-    estimateUnavailableReason: "Current co-brand earning and AU marketing illustrations do not establish a matched redemption value. Category/transaction limits and the 10,000-point statement cap also need a dedicated model; the legacy 1.25% estimate is withdrawn.",
+    pointsInfo: "ixigo lists 5 Reward Points per ₹200 on eligible standard online and offline payments. Its public pages describe different rates for RuPay UPI routes. International purchases earn no points. AU’s agreement lists 10,000 points per statement cycle and category restrictions. Travel booking discounts are separate.",
+    estimateUnavailableReason: "UPI rates vary across published sources. Eligible categories, route-specific redemption values and fees, and the 10,000-point statement cap need a dedicated model.",
     highlights: ["Lifetime free (current offer)", "Zero forex markup; overseas spend earns no reward points", "Up to 10% ixigo flight, bus and hotel offers", "Airport lounge access has spend eligibility"],
     pros: ["Zero forex markup", "ixigo travel offers and zero train-booking PG fee on eligible platforms", "Railway and international lounge benefits"],
     cons: ["Domestic airport lounge access requires ₹50K previous-quarter spend", "Travel discounts vary by offer", "International spend does not earn reward points"],
-    network: "Visa/RuPay", lounge: "2 domestic airport + 2 railway visits/quarter (domestic airport after ₹50K previous-quarter spend); 1 international visit/year" },
+    network: "Visa/RuPay", lounge: "2 domestic airport + 2 railway visits/quarter (domestic airport after ₹50K previous-quarter spend); 1 international Priority Pass visit/year on Visa" },
 
   // ═══ YES BANK ═══
 
-  { id: "yes-kiwi", name: "Kiwi YES Bank Credit Card", bank: "YES Bank", img: "🥝", color: "#16a34a", fee: 0, feeWaiver: "Lifetime free", type: "UPI Cashback", verified: true, reviewedAt: "September 2026", sourceUrl: "https://www.gokiwi.in/cards/yesbank/",
+  { id: "yes-kiwi", name: "Kiwi YES Bank Credit Card", bank: "YES Bank", img: "🥝", color: "#16a34a", fee: 0, joiningFee: 0, feeWaiver: "Lifetime free", type: "UPI Cashback", verified: true, reviewedAt: "3 December 2026", sourceUrl: "https://www.gokiwi.in/cards/yesbank/",
     rewards: { dining: 0.5, travel: 0.5, online: 0.5, groceries: 0.5, fuel: 0, utilities: 0.5, entertainment: 0.5, shopping: 0.5, default: 0.5 },
     partnerRates: [
       { name: "UPI scan & pay via Kiwi", rate: "1.5% cashback" },
       { name: "Eligible online spends", rate: "0.5% cashback" },
     ],
-    pointsInfo: "Non-Neon cards issued since 4 July 2024: 1.5% eligible Kiwi scan-and-pay; 0.5% eligible online. Older cards earn 1% scan-and-pay. Kiwis accrue only on ₹100 transaction multiples, each worth ₹0.25; monthly Kiwis are capped at 1% of the card's credit limit. Utilities, fuel, insurance, government, education and other listed MCCs are excluded. Paid memberships and promotions have separate rules.",
-    estimateUnavailableReason: "The monthly limit is expressed in Kiwis as 1% of the credit limit, and rewards round down per ₹100 transaction. Issuance date, membership, channel, credit limit and transaction sizes are not inputs here; a flat uncapped 0.5% model would overstate returns.",
+    pointsInfo: "Non-Neon cards issued since 4 July 2024: 1.5% eligible Kiwi scan-and-pay; 0.5% eligible online. Older cards earn 1% scan-and-pay. Kiwis accrue only on ₹100 transaction multiples, each worth ₹0.25; the monthly cap is credit-limit based and Kiwi’s policy and help centre describe the units differently. Utilities, fuel, insurance, government, education and other listed MCCs are excluded. Paid memberships and promotions have separate rules.",
+    estimateUnavailableReason: "The Kiwi policy and help centre describe the units of the monthly limit differently. Rewards round down per ₹100 transaction. Issuance date, membership, channel, credit limit and transaction sizes are not inputs here; a flat uncapped 0.5% model would overstate returns.",
     highlights: ["1.5% on UPI scan & pay", "0.5% on online spends", "Lifetime free", "Cashback transfers to bank account"],
     pros: ["Useful UPI cashback", "No joining or annual fee", "Cashback has direct monetary value"],
-    cons: ["Best rate requires paying through Kiwi", "Only 0.5% on online card spends", "Premium Neon benefits require a paid membership"],
+    cons: ["Best rate requires paying through Kiwi", "Only 0.5% on eligible online Kiwi UPI on the free plan", "Premium Neon benefits require a paid membership"],
     redemptionNote: "1 Kiwi = ₹0.25, redeemable to the linked account in multiples of 500 Kiwis after accumulating at least 500. See the rewards policy for excluded MCCs, issuance-date differences and credit-limit-based monthly ceiling. Neon/Boost are separate memberships, not this free-plan baseline.",
     rewardSourceUrl: "https://gokiwi.in/rewards-policy-v2/",
     network: "RuPay", lounge: "None on free plan" },
@@ -1728,15 +1728,16 @@ Other eligible purchases earn 1 point per ₹100. A separate BookMyShow offer gi
 
   // ═══ OTHERS ═══
 
-  { id: "slice", name: "slice UPI Credit Card", bank: "Slice", img: "🍕", color: "#6d28d9", fee: 0, feeWaiver: "No joining or annual fee listed", type: "UPI Cashback", verified: true, reviewedAt: "1 October 2026", sourceUrl: "https://slice.bank.in/credit-card/",
+  { id: "slice", name: "slice UPI Credit Card", bank: "Slice", img: "🍕", color: "#6d28d9", fee: 0, joiningFee: 0, feeWaiver: "No joining or annual fee", type: "UPI Cashback", verified: true, reviewedAt: "3 December 2026", sourceUrl: "https://slice.bank.in/credit-card/", rewardSourceUrl: "https://slice.bank.in/cc-mitc/",
     rewards: { dining: 0, travel: 0, online: 0, groceries: 0, fuel: 0, utilities: 0, entertainment: 0, shopping: 0, default: 0 },
-    partnerRates: [{ name: "Issuer-advertised UPI/card cashback", rate: "Up to 3%; not a guaranteed flat earning rate" }],
-    pointsInfo: "Current slice UPI credit-card page advertises up to 3% cashback, no joining/annual fees and zero forex charges. The historical Slice-points valuation is not applicable to this current product record. Detailed cashback eligibility, caps and offer allocation are not established by the landing page.",
-    highlights: ["No joining or annual fee listed", "UPI credit-card payments", "Up to 3% advertised cashback; eligibility not modelled", "Zero forex charges advertised"],
-    pros: ["No listed membership fee", "UPI-focused payments"],
-    cons: ["Up-to cashback is not a flat 3% on every category", "Cashback rules need a matched current programme table"],
-    estimateUnavailableReason: "The current issuer advertises up to 3% cashback, but the landing page does not establish a flat earn table, caps or allocation rules. Legacy Slice-point percentages have been removed.",
-    network: "UPI-linked credit-card product; check issued network", lounge: "No complimentary entitlement established by this source" },
+    partnerRates: [{ name: "Spark merchant offers", rate: "Check in-app activation, qualifying routes and offer-specific caps" }],
+    pointsInfo: "Eligible card and UPI spend earns one monies per ₹1. Redemption converts the balance at 1%, 1.5% or 2%, with 3% reserved for qualifying high monies balances and at least ₹5 lakh average slice savings balance over the prior 90 days. International purchases, EMI, fuel and other listed categories earn no monies. Spark offers have separate limits.",
+    redemptionNote: "Ordinary monies redeem to the linked slice savings account. Check the balance and conversion shown before redeeming.",
+    highlights: ["No joining or annual fee", "UPI credit-card payments", "Balance-tiered conversion from 1% to 3%", "Zero issuer forex or DCC markup"],
+    pros: ["No membership fee", "Merchant UPI and zero issuer forex markup"],
+    cons: ["3% requires both qualifying monies and savings balances", "International purchases and other excluded categories earn no monies"],
+    estimateUnavailableReason: "The conversion depends on the existing monies balance and, for the top tier, the 90-day average savings balance. Generic category inputs cannot establish those balances or eligibility.",
+    network: "RuPay", lounge: "No complimentary lounge access verified" },
 
   { id: "roarbank-unity", name: "Roarbank Unity Credit Card", bank: "Unity SF", img: "🦁", color: "#f97316", fee: 0, feeWaiver: "No joining or annual fee listed", type: "UPI Cashback", verified: true, reviewedAt: "1 October 2026", sourceUrl: "https://roar.unity.bank.in/en/credit-card",
     rewards: { dining: 0, travel: 0, online: 0, groceries: 0, fuel: 0, utilities: 0, entertainment: 0, shopping: 0, default: 0 },
@@ -2038,10 +2039,10 @@ firstMillennia.joiningFee = 0;
 firstMillennia.rewardSourceUrl = 'https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Millennia-Credit-Card-Communication-May-26.pdf';
 firstMillennia.pointsInfo += ' The bank’s 13 September follow-up says card-specific rewards continue on eligible international purchases alongside zero forex markup. The issuer lists 10X on qualifying international spend. Optional personalised cards/add-ons and FIRST Digital have separate charges.';
 const uni = CARDS.find(c=>c.id==='yes-uni');
-uni.reviewedAt = '1 October 2026';
+uni.reviewedAt = '3 December 2026';
 uni.joiningFee = 0;
 uni.rewardSourceUrl = 'https://webcdn.uni.cards/nxwave/docs/CC_YesBank_MITC.pdf';
-uni.pointsInfo = 'YES BANK June 23, 2026 MITC lists the standard Uni variant with no joining fee, ₹499 annual fee and ₹50,000 preceding-12-month waiver. Uni RuPay Virtual is a separate zero-fee row. Uni now markets GoldX and digital-gold rewards; its general landing page does not establish the same reward table or redemption route for this standard YES BANK variant.';
+uni.pointsInfo = 'YES BANK June 23, 2026 MITC lists the standard Uni variant with no joining fee, ₹499 annual fee and ₹50,000 preceding-12-month waiver. Uni RuPay Virtual is a separate zero-fee row. YES Bank advertises 1% in Uni Coins. Check the exact standard card’s exclusions and conversion in your account. GoldX digital-gold terms are separate.';
 uni.highlights = ['Standard Uni: no joining fee; ₹499 annual fee', 'Annual fee waiver at ₹50,000 eligible retail spend', 'Zero foreign-currency conversion charge in the issuer MITC', 'Uni RuPay Virtual has a separate zero-fee schedule'];
 uni.pros = ['Standard fee and waiver are documented in the issuer MITC', 'Zero foreign-currency conversion charge', 'Separate no-fee virtual RuPay variant listed'];
 uni.pointsInfo += ' The same MITC exempts Uni from issuer foreign-currency and dynamic-currency conversion charges; merchant conversion rates and ATM costs are separate. Eligible non-UPI fuel surcharge waiver is capped at ₹500 per statement cycle, for transactions up to ₹7,500; surcharge tax is not waived.';

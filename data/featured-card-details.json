@@ -10647,6 +10647,869 @@
           "altCard": "idfc-power-plus"
         }
       ]
+    },
+    "au-ixigo": {
+      "summary": "A no-fee travel card with separate ixigo booking discounts and quarterly rewards. The Visa variant adds Priority Pass, while RuPay supports merchant UPI.",
+      "quickFacts": {
+        "waiver": "No annual fee on the published offer",
+        "lounge": "2 domestic airport visits per eligible quarter",
+        "network": "Visa / RuPay",
+        "rateLabel": "Eligible standard spends",
+        "rateValue": "5 pts / ₹200",
+        "rateNote": "Check route and variant"
+      },
+      "values": [
+        "Co-branded travel rewards credit card.",
+        "Visa or RuPay.",
+        "N/A",
+        "Merchant UPI on RuPay. Confirm earn for the payment route.",
+        "Issuer underwriting and current application requirements apply.",
+        "ixigo lists no add-on fee. Domestic airport access is for the primary cardholder.",
+        "₹0 under the published offer.",
+        "₹0 under the published offer.",
+        "N/A",
+        "AU and ixigo list zero joining and annual fees.",
+        "Zero issuer markup on qualifying foreign purchases as published by AU. Confirm acceptance for the network.",
+        "Compare any merchant or ATM conversion quote and applicable fees.",
+        "See the issuer’s fee schedule for finance charges and overdue fees.",
+        "Check the issuer tariff and card variant for cash availability and charges.",
+        "Check statement dates and pay the full amount by the due date.",
+        "AU Reward Points and separate promotional ixigo Money.",
+        "ixigo shows 5 points per ₹200 on eligible standard online and offline card spend.",
+        "Separate ixigo flight, hotel and bus offers. Confirm UPI rates because ixigo’s published pages differ.",
+        "10,000 points per statement cycle under AU’s member agreement. The ₹75,000 quarterly milestone is tracked separately.",
+        "Overseas purchases earn no points. Check issuer terms for excluded or reduced-earn categories.",
+        "Check eligible redemption routes and fees in AU 0101 or the ixigo app.",
+        "Check the price and terms shown in the ixigo redemption route.",
+        "Selected redemption options in ixigo or AU 0101. ixigo lists ₹0.20 per point on e-vouchers.",
+        "No standard benefit verified.",
+        "₹99 plus GST per successful redemption, with minimum 200 points per ixigo’s guide.",
+        "ixigo lists two years. Check the balance and dates in your account.",
+        "AU lists 1,000 points and 1,000 ixigo Money subject to the current joining offer.",
+        "No standard benefit verified.",
+        "5,000 bonus points after ₹75,000 or more in eligible calendar-quarter spend.",
+        "Two after ₹50,000 in eligible prior-calendar-quarter net retail spend.",
+        "One annual Priority Pass visit on Visa, subject to programme terms.",
+        "No standard benefit verified.",
+        "Up to two eligible visits per quarter.",
+        "Zero applicable bank forex markup. No overseas reward points.",
+        "ixigo lists up to ₹2 lakh travel-accident cover for RuPay subject to terms.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Flight, hotel and bus discounts have separate offer terms and limits.",
+        "1% on eligible ₹400–₹5,000 purchases, up to ₹250 per statement month.",
+        "No standard benefit verified.",
+        "ixigo lists concierge on RuPay.",
+        "Check Priority Pass enrolment on Visa.",
+        "Contactless available on eligible terminals.",
+        "AU lists EMI on eligible purchases. Check the total cost before converting.",
+        "Check available offers and charges with AU.",
+        "Use AU 0101 for statements and card controls.",
+        "Report loss or unauthorised use promptly. Issuer terms apply.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "AU product, fees and benefits",
+          "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card"
+        ],
+        [
+          "ixigo Visa and RuPay comparison",
+          "https://www.ixigo.com/travel-credit-card/compare-visa-rupay"
+        ],
+        [
+          "ixigo earn and redemption FAQs",
+          "https://www.ixigo.com/support/faqs/au-credit-card"
+        ],
+        [
+          "AU cardmember agreement and statement cap",
+          "https://www.au.bank.in/pdf/xpress-loan/credit-card-member-agreement.pdf"
+        ],
+        [
+          "AU domestic airport lounge change",
+          "https://www.au.bank.in/pdfs/revision-of-ixigo-au-credit-card-usage-tnc_Lounge.pdf"
+        ],
+        [
+          "AU Key Fact Statement",
+          "https://www.au.bank.in/pdf/credit-card/Schedule-of-Charges-CC.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "ixigo AU + Amazon Pay ICICI",
+          "fee": "₹0 advertised combined annual fees",
+          "reason": "Use ixigo for eligible bookings and check the applicable Amazon cashback tier for eligible orders.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "ixigo AU + Scapia",
+          "fee": "₹0 advertised combined annual fees",
+          "reason": "Compare total booking prices, overseas acceptance and each card’s airport spend condition before picking a route.",
+          "cardId": "scapia"
+        },
+        {
+          "combo": "ixigo AU + HSBC Cashback",
+          "fee": "ixigo AU ₹0 under its public offer; HSBC Cashback is a legacy listing",
+          "reason": "Existing holders can check the terms on their specific card. Compare HSBC Live+ if looking for HSBC’s current product.",
+          "cardId": "hsbc-cashback"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I need to spend before using an airport lounge?",
+          "a": "For two domestic airport visits, AU requires ₹50,000 in eligible net retail spend in the prior calendar quarter. Railway and eligible Visa Priority Pass visits have separate rules."
+        },
+        {
+          "q": "How do I use the lounge benefit?",
+          "a": "Use your eligible card for domestic access and follow Priority Pass instructions for the Visa international visit. Confirm eligibility before travelling."
+        },
+        {
+          "q": "Which airports or stations are covered?",
+          "a": "Check the participating list linked from the issuer terms and confirm coverage for your terminal or station."
+        },
+        {
+          "q": "Do ixigo bookings earn extra points?",
+          "a": "Compare the ordinary points rate with the separate checkout discount. Check the offer terms for the booking type, offer cap and date."
+        },
+        {
+          "q": "Can I apply if I rarely use ixigo?",
+          "a": "Check AU’s application requirements. Booking discounts are useful only on eligible purchases through ixigo."
+        },
+        {
+          "q": "How should I use the international lounge visit?",
+          "a": "Check your Visa Priority Pass membership, the participating lounge and charges for any visit beyond your allocation or for guests."
+        },
+        {
+          "q": "How does it compare with Niyo or other travel cards?",
+          "a": "Compare the exact issuer and variant, forex markup, ATM and currency conversion charges, and whether any lounge benefit fits your itinerary."
+        }
+      ],
+      "capMath": {
+        "title": "Points, airport access and booking discounts use different limits",
+        "body": "AU lists a 10,000-point statement-cycle cap. Its calendar-quarter 5,000-point milestone requires ₹75,000 in eligible spending. The domestic airport spend test uses ₹50,000 in the preceding calendar quarter. Booking discounts are subject to offer terms, so check the eligible price and cap before counting savings.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Ordinary reward points",
+              "Eligible spending earns by route",
+              "10,000 points per statement cycle"
+            ],
+            [
+              "Quarterly bonus",
+              "₹75,000 or more in eligible spending",
+              "5,000 points per qualifying calendar quarter"
+            ],
+            [
+              "Domestic airport lounges",
+              "₹50,000 eligible net retail in the prior calendar quarter",
+              "Two visits in the next qualifying quarter"
+            ],
+            [
+              "Railway lounges",
+              "Participating railway lounges",
+              "Two visits per quarter"
+            ],
+            [
+              "Visa Priority Pass",
+              "Eligible international lounges",
+              "One complimentary visit per year"
+            ]
+          ]
+        },
+        "source": [
+          "AU cardmember agreement and statement cap",
+          "https://www.au.bank.in/pdf/xpress-loan/credit-card-member-agreement.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Domestic airport lounges",
+          "reason": "Plan around qualifying spend in the prior calendar quarter."
+        },
+        {
+          "category": "International airport lounges",
+          "reason": "Use the Visa Priority Pass benefit for one eligible visit."
+        },
+        {
+          "category": "ixigo bookings",
+          "reason": "Compare checkout prices for flights, hotels and buses, including cancellation terms."
+        },
+        {
+          "category": "Rail trips",
+          "reason": "Check participating lounges and eligible train payment-gateway fee waivers."
+        },
+        {
+          "category": "Foreign-currency purchases",
+          "reason": "The issuer lists zero markup on eligible purchases. Check merchant acceptance and any separate conversion charges."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Dining and grocery cashback",
+          "reason": "Compare the qualifying categories and shared cashback limit on HSBC Live+.",
+          "altCard": "hsbc-live-plus"
+        },
+        {
+          "category": "Amazon shopping",
+          "reason": "Compare available Prime and non-Prime purchase rates.",
+          "altCard": "amazon-icici"
+        },
+        {
+          "category": "Different overseas payment needs",
+          "reason": "Compare Scapia’s issued network, eligibility and costs for your trip.",
+          "altCard": "scapia"
+        },
+        {
+          "category": "More international lounge visits",
+          "reason": "Power+ is a fuel-focused alternative for HPCL purchases. For lounge frequency, compare each programme’s actual international allowance separately.",
+          "altCard": "idfc-power-plus"
+        }
+      ]
+    },
+    "yes-kiwi": {
+      "summary": "The free YES Bank Klick plan earns 1.5% on eligible Kiwi QR payments for newer cards and 0.5% on eligible online Kiwi UPI. Rewards use complete ₹100 blocks per transaction.",
+      "quickFacts": {
+        "waiver": "No joining or annual card fee",
+        "lounge": "None on the free plan",
+        "network": "RuPay",
+        "rateLabel": "Eligible Kiwi scan and pay",
+        "rateValue": "1.5%",
+        "rateNote": "Cards issued since 4 July 2024, before limits"
+      },
+      "values": [
+        "Virtual YES Bank Klick RuPay credit card issued through Kiwi.",
+        "RuPay.",
+        "N/A",
+        "Eligible merchant UPI only. Personal transfers cannot use the card.",
+        "Approval and your offered limit are set by YES Bank. Check the Kiwi application route.",
+        "Check issuer availability. The published product guide describes a virtual card.",
+        "₹0 for the base card.",
+        "₹0 for the base card.",
+        "N/A",
+        "YES Bank lists no membership fee for Klick. Kiwi paid plans are separate.",
+        "YES Bank’s tariff lists 3.5% for eligible foreign-currency purchases. Check transaction availability.",
+        "YES Bank lists 1% for applicable overseas INR conversion transactions. Merchant quotes may differ.",
+        "See the issuer’s fee schedule for finance charges and overdue fees.",
+        "Check the issuer tariff and card variant for cash availability and charges.",
+        "Check statement dates and pay the full amount by the due date.",
+        "Kiwis worth ₹0.25 each.",
+        "0.5% on eligible online Kiwi UPI before limits.",
+        "1.5% eligible Kiwi scan and pay for cards issued since 4 July 2024, or 1% for older cards.",
+        "Complete ₹100 transaction blocks. Kiwi’s policy and help centre describe the monthly cap units differently. Confirm the displayed limit in app.",
+        "Fuel, utilities, rent-related, insurance, education, government and other excluded merchant codes.",
+        "Redeem in 500-Kiwi increments to the linked bank account.",
+        "N/A",
+        "N/A",
+        "N/A",
+        "See Kiwi’s app and current redemption policy.",
+        "Check expiry or account requirements shown in the app.",
+        "Check in-app welcome offers and eligibility.",
+        "No renewal fee on the base card.",
+        "Neon has separate ₹50,000, ₹1 lakh and ₹1.5 lakh eligible membership-year milestones.",
+        "None on the free plan. Separate eligible Neon milestone lounge passes.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check YES Bank’s conversion tariff and network acceptance.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check Kiwi’s current merchant offers separately.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Optional paid Neon and Boost programmes have separate prices and terms.",
+        "N/A",
+        "Kiwi lists eligible EMI on UPI. Check offer conditions and cashback treatment.",
+        "Check eligibility and fees with YES Bank.",
+        "Use Kiwi for the linked card and YES Bank channels for account servicing.",
+        "Report unauthorised payments promptly to YES Bank and Kiwi.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "Kiwi YES Bank Klick product",
+          "https://www.gokiwi.in/cards/yesbank/"
+        ],
+        [
+          "Kiwi Rewards Policy",
+          "https://gokiwi.in/rewards-policy-v2/"
+        ],
+        [
+          "Kiwi monthly limit help article",
+          "https://gokiwi.in/helpcenter/rewards/6a6/"
+        ],
+        [
+          "Kiwi Neon membership terms",
+          "https://gokiwi.in/neon/neon2/"
+        ],
+        [
+          "YES Bank Klick card guide",
+          "https://www.yes.bank.in/content/published/api/v1.1/assets/CONTEC25C9A4B18F4AA7BA64228D65B6F8F6/native/ybl_user_guide_klick_rupay_credit_card.pdf?channelToken=21f7ccfa2fc3401091938f541a6f8f2a&download=false"
+        ],
+        [
+          "YES Bank Card Key Fact Statement",
+          "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT07A77C257C7A4BDD85DB97E51D2B5B8F/native/yesbank_key_fact_statement.pdf"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "Kiwi YES Bank + AU Xcite ACE",
+          "fee": "₹749 combined annual card fees before GST or waivers",
+          "reason": "Use Kiwi for eligible merchant QR payments and compare AU’s milestone rules for other eligible spending. Account for AU’s fee and any Kiwi membership separately.",
+          "cardId": "au-xcite-ace"
+        },
+        {
+          "combo": "Kiwi YES Bank + Amazon Pay ICICI",
+          "fee": "₹0 combined annual card fees on base plans",
+          "reason": "Compare the Amazon Prime and non-Prime terms for eligible orders. Keep Kiwi for eligible merchant UPI payments where the card is supported.",
+          "cardId": "amazon-icici"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should I close Kiwi if I get another card?",
+          "a": "Consider the fees, payment habits and account history together. Check your balance and redeem any eligible Kiwis before closing."
+        },
+        {
+          "q": "Who handles servicing and disputes?",
+          "a": "YES Bank issues the Klick card. Kiwi handles its app and programme rewards. Contact the appropriate support team for card charges or cashback questions."
+        },
+        {
+          "q": "Can I convert Klick to another YES Bank card?",
+          "a": "Ask YES Bank which conversion or application options are available and how the existing card and rewards would be handled."
+        },
+        {
+          "q": "What credit limit will YES Bank offer?",
+          "a": "Use the limit shown in your offer or statement. Kiwi’s monthly reward ceiling depends on the card limit and its programme rules."
+        },
+        {
+          "q": "Does Kiwi have a welcome benefit?",
+          "a": "Check the Kiwi app for a current eligible offer. Welcome offers and paid memberships have separate terms."
+        },
+        {
+          "q": "How do I use Kiwi as my only card?",
+          "a": "Use it for eligible merchant UPI purchases, check the statement, and pay the full bill by the due date."
+        },
+        {
+          "q": "Does Kiwi have partner boosts or special rates?",
+          "a": "The base rates depend on the payment route, issue date and exclusions. Merchant campaigns and paid Neon or Boost are separate."
+        }
+      ],
+      "capMath": {
+        "title": "Check both transaction rounding and the monthly limit",
+        "body": "Each eligible purchase earns on complete ₹100 blocks. The standard monthly allowance resets on the first of the month. Kiwi’s policy describes the 1% limit in Kiwis, while its help centre uses a rupee example. Confirm the applicable limit in the app before projecting monthly returns. Neon milestone top-ups are tracked separately.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Standard Kiwi scan and pay",
+              "1.5% for cards issued since 4 July 2024, or 1% for older cards",
+              "Complete ₹100 blocks per transaction"
+            ],
+            [
+              "Eligible online Kiwi UPI",
+              "0.5% on the free plan",
+              "Complete ₹100 blocks per transaction"
+            ],
+            [
+              "Monthly rewards",
+              "Linked to your credit limit",
+              "Confirm the applicable allowance in the app"
+            ],
+            [
+              "Redemption",
+              "1 Kiwi = ₹0.25",
+              "At least 500 Kiwis, then redeem in multiples of 500"
+            ],
+            [
+              "Paid Neon milestones",
+              "Separate top-ups on eligible membership-year spending",
+              "Check the paid plan’s exclusions and spend tests"
+            ]
+          ]
+        },
+        "source": [
+          "Kiwi Rewards Policy",
+          "https://gokiwi.in/rewards-policy-v2/"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "First credit card and small merchant purchases",
+          "reason": "Check whether the shop accepts card-funded UPI, and pay the full bill by the due date."
+        },
+        {
+          "category": "Holding an older fee-free account",
+          "reason": "Review your actual use and account history. A particular credit-score change is not guaranteed."
+        },
+        {
+          "category": "Occasional eligible online payments",
+          "reason": "Check the eligible payment route and transaction blocks before counting the published 0.5%."
+        },
+        {
+          "category": "QR payments at supported merchants",
+          "reason": "Compare the base plan and any separately priced membership using the spending you already do."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "General purchases outside Kiwi",
+          "reason": "Compare AU Xcite ACE’s qualifying retail milestones, cap and fee.",
+          "altCard": "au-xcite-ace"
+        },
+        {
+          "category": "Amazon-heavy shopping",
+          "reason": "Check the eligible Amazon Pay ICICI rate for your Prime status.",
+          "altCard": "amazon-icici"
+        },
+        {
+          "category": "Dedicated travel and lounges",
+          "reason": "Compare the Visa and RuPay benefits of ixigo AU, including lounge eligibility.",
+          "altCard": "au-ixigo"
+        },
+        {
+          "category": "International purchases",
+          "reason": "Compare Scapia’s network acceptance and foreign currency terms.",
+          "altCard": "scapia"
+        }
+      ]
+    },
+    "yes-uni": {
+      "summary": "YES Bank lists a ₹499 renewal fee on standard Uni and a separate ₹0-fee virtual RuPay variant. Check your exact card’s earning and redemption terms before valuing the advertised Uni Coins.",
+      "quickFacts": {
+        "waiver": "₹50,000 eligible retail in the preceding 12 months",
+        "lounge": "No published complimentary access",
+        "network": "Standard and virtual RuPay variants",
+        "rateLabel": "Published reward headline",
+        "rateValue": "1% in Uni Coins",
+        "rateNote": "Check the exact programme and redemption route"
+      },
+      "values": [
+        "Co-branded rewards credit card. This review focuses on standard YES Bank Uni.",
+        "Confirm the network on your card. YES Bank lists a separate Uni RuPay Virtual variant.",
+        "N/A",
+        "Eligible merchant UPI is a feature of the RuPay variant.",
+        "Issuer eligibility and the exact account offer apply.",
+        "Check eligibility and fees with YES Bank.",
+        "₹0 on standard Uni and virtual RuPay under the published schedule.",
+        "₹499 plus GST on standard Uni. ₹0 on separately listed Uni RuPay Virtual.",
+        "Standard Uni: ₹50,000 eligible retail spend in the preceding 12 months.",
+        "YES Bank separately lists virtual RuPay as zero fee.",
+        "The YES Bank tariff exempts Uni and Uni RuPay Virtual from issuer forex markup.",
+        "YES Bank lists zero issuer DCC markup for these variants. Check the merchant’s exchange rate.",
+        "See YES Bank’s fee schedule for finance charges and late-payment terms.",
+        "Check cash availability and fees on your exact variant.",
+        "See your billing cycle and applicable interest-free purchase terms.",
+        "Uni Coins.",
+        "YES Bank advertises 1% in Uni Coins for eligible purchases. Verify the precise terms for your variant.",
+        "Check the offers in Uni. GoldX marketing has separate programme terms.",
+        "Confirm your account’s applicable earning and redemption limits in the Uni app.",
+        "Confirm excluded categories in the exact reward terms. Do not count wallets, rent, utility bills or overseas purchases as assured earn.",
+        "Check your account’s redemption options before assuming a statement credit.",
+        "No standard benefit verified.",
+        "Use the catalogue shown for your variant, if available.",
+        "No standard benefit verified.",
+        "Check the app and exact issuer terms for the redemption you choose.",
+        "Check expiry shown in the app.",
+        "Check your application offer.",
+        "Standard renewal waiver is spend-based. Virtual RuPay has a separate fee schedule.",
+        "₹50,000 in eligible retail spend for the standard renewal waiver.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Zero issuer forex and DCC markups in YES Bank’s tariff. Network and merchant acceptance apply.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check whether partner vouchers apply to the exact Uni product.",
+        "1% on eligible non-UPI fuel transactions up to ₹7,500. ₹500 per statement cycle. GST on surcharge is excluded.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Confirm contactless support and transaction controls for your issued card.",
+        "Check costs and reward treatment in the offer before converting a payment.",
+        "Check availability and fees with YES Bank.",
+        "Use the supported Uni or YES Bank channels for card controls and statements.",
+        "Report unauthorised activity to the issuer promptly.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "YES Bank Uni card listing",
+          "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/uni-credit-card"
+        ],
+        [
+          "YES Bank standard Uni and Uni RuPay catalogue",
+          "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards"
+        ],
+        [
+          "YES Bank Uni card terms and fee schedule",
+          "https://webcdn.uni.cards/nxwave/docs/CC_YesBank_MITC.pdf"
+        ],
+        [
+          "YES Bank Key Fact Statement",
+          "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT07A77C257C7A4BDD85DB97E51D2B5B8F/native/yesbank_key_fact_statement.pdf"
+        ],
+        [
+          "Uni GoldX product details",
+          "https://www.uni.cards/landing/yesbank-credit-card/"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "YES Bank Uni + Amazon Pay ICICI",
+          "fee": "₹499 combined standard annual fees before GST or waivers",
+          "reason": "Compare the applicable Prime or non-Prime rate for eligible Amazon purchases. Confirm the Uni variant’s rewards for your other spend.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "YES Bank Uni + Standard Chartered Smart",
+          "fee": "Check both published fee schedules and spend waivers",
+          "reason": "Compare Smart’s eligible cashback categories and cap. Use Uni where its fee, network or eligible foreign-currency terms work for you.",
+          "cardId": "sc-smart"
+        },
+        {
+          "combo": "YES Bank Uni + Amex MRCC",
+          "fee": "Check the Amex first-year and renewal fees separately",
+          "reason": "MRCC’s eligible transaction milestones are separate. Check which merchants accept each network and the rewards you can actually redeem.",
+          "cardId": "amex-mrcc"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is one Uni Coin worth ₹1?",
+          "a": "YES Bank’s headline is stated in Uni Coins. Use the conversion quoted for your actual card and redemption. GoldX’s digital-gold terms do not establish the standard card’s conversion."
+        },
+        {
+          "q": "Is there a minimum balance before I can redeem?",
+          "a": "Check the redemption screen for eligible routes and any minimum for your variant before counting its value."
+        },
+        {
+          "q": "Will this card work at all Visa terminals?",
+          "a": "Check your issued network, enabled transaction settings and the merchant’s acceptance. The separate virtual RuPay variant has its own payment options."
+        },
+        {
+          "q": "Can I use YES Bank Uni internationally?",
+          "a": "YES Bank lists zero issuer forex markup and DCC markup for Uni. Check that overseas use is enabled on your network and compare merchant conversions and any ATM fees."
+        },
+        {
+          "q": "Does it make sense as my only card?",
+          "a": "Compare where it works, what purchases qualify and the variant’s renewal fee. A no-fee virtual RuPay card and a standard Uni card have different conditions."
+        },
+        {
+          "q": "Does YES Bank publish a minimum credit limit?",
+          "a": "The bank sets your approved credit limit. Check the actual offer and statement."
+        }
+      ],
+      "capMath": {
+        "title": "Track the annual fee waiver and the monthly fuel limit separately",
+        "body": "Standard Uni’s ₹499 renewal charge can be waived after ₹50,000 in eligible retail purchases in the preceding 12 months. Virtual RuPay has its own zero-fee schedule. YES Bank’s non-UPI fuel surcharge waiver uses a separate statement-cycle limit. Check the Uni app for the applicable coin rules and limits before estimating a return.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Standard renewal waiver",
+              "₹50,000 qualifying prior-12-month retail spend",
+              "Annual"
+            ],
+            [
+              "Virtual RuPay membership",
+              "₹0 joining and renewal fees in the separate issuer row",
+              "No spend test for membership fee"
+            ],
+            [
+              "Eligible non-UPI fuel surcharge waiver",
+              "1% on eligible transactions up to ₹7,500",
+              "₹500 per statement cycle"
+            ],
+            [
+              "Uni Coins",
+              "Check the variant’s earn and redemption terms",
+              "Confirm any limit in the app"
+            ]
+          ]
+        },
+        "source": [
+          "YES Bank Uni card terms and fee schedule",
+          "https://webcdn.uni.cards/nxwave/docs/CC_YesBank_MITC.pdf"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Utilities and bills",
+          "reason": "Check whether the exact bill type earns rewards before paying by card. Fee waiver eligibility and earning are separate."
+        },
+        {
+          "category": "Wallets and merchant UPI",
+          "reason": "Check wallet exclusions. On virtual RuPay, use the supported merchant UPI route."
+        },
+        {
+          "category": "Everyday offline payments",
+          "reason": "Confirm the issued network and eligible reward terms before comparing spending categories."
+        },
+        {
+          "category": "Keeping an existing credit account",
+          "reason": "Consider the standard annual fee and the effect of closure on your own credit profile. A particular score change is not guaranteed."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Online shopping",
+          "reason": "Compare Amazon Pay ICICI’s current eligible Amazon rates.",
+          "altCard": "amazon-icici"
+        },
+        {
+          "category": "Dining and other eligible cashback",
+          "reason": "Check Standard Chartered Smart’s current terms and category limits.",
+          "altCard": "sc-smart"
+        },
+        {
+          "category": "Fuel",
+          "reason": "Compare eligible BPCL spending with the Uni surcharge waiver and separate exclusions."
+        },
+        {
+          "category": "Travel and lounge access",
+          "reason": "Compare the published World Safari terms and the airport benefits you can use.",
+          "altCard": "rbl-world-safari"
+        }
+      ]
+    },
+    "slice": {
+      "summary": "slice earns one monies per ₹1 of eligible card or UPI spend. The cash conversion depends on your monies balance, and the 3% tier also requires a qualifying slice savings balance.",
+      "quickFacts": {
+        "waiver": "₹0 joining and annual fees",
+        "lounge": "No complimentary access verified",
+        "network": "RuPay",
+        "rateLabel": "Monies redemption",
+        "rateValue": "Up to 3%",
+        "rateNote": "Balance tiers apply. Top tier also requires savings."
+      },
+      "values": [
+        "Bank-issued UPI credit card from slice Small Finance Bank.",
+        "RuPay. slice says RuPay Select benefits are unavailable.",
+        "N/A",
+        "Use eligible merchant UPI payments.",
+        "Approval and the credit limit depend on the bank’s credit assessment.",
+        "Check availability with slice.",
+        "₹0.",
+        "₹0.",
+        "N/A",
+        "No joining or annual fee.",
+        "Zero issuer forex markup under the card tariff.",
+        "Zero DCC markup charged by slice. Compare any merchant conversion rate.",
+        "See the MITC for revolving interest and late fees.",
+        "Eligible credit-limit bank transfer costs 2.5%, minimum ₹25, plus GST. Check cash access separately.",
+        "Up to 46 days under the published terms, depending on statement and repayment dates.",
+        "monies, redeemable into a slice savings account.",
+        "One monies per ₹1 of eligible direct card or UPI spending.",
+        "Cash conversion depends on the balance tier. Spark merchant offers have separate terms.",
+        "1% up to 3 lakh monies, 1.5% through 5 lakh and 2% above 5 lakh. The 3% tier also requires a qualifying average savings balance.",
+        "Fuel, rent, EMI, wallets, insurance, education, tax, gaming, overseas purchases and other listed exclusions.",
+        "Standard monies redeem to slice savings. Eligible Spark offers post to the card account.",
+        "N/A",
+        "N/A",
+        "N/A",
+        "Confirm the displayed conversion and applicable terms in the app.",
+        "Review closure and inactivity terms. Refunds or late payment can also reverse monies.",
+        "Check any welcome offer shown in the app.",
+        "No standard benefit verified.",
+        "The 3% conversion additionally requires ₹5 lakh average savings balance over the preceding 90 days.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "The bank charges zero forex markup. International purchases earn no monies.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check active Spark offers and required merchant routes.",
+        "No standard benefit verified.",
+        "Spark has separate activation, spend and cashback limits.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "No standard benefit verified.",
+        "Check supported contactless settings and limits on your card.",
+        "Eligible slicing requires at least ₹2,000 and current account status. Review tenure and pricing in the app.",
+        "Check whether your account offers balance transfers. A credit-limit transfer to your bank account is a separate paid feature.",
+        "Manage transactions, offers and statements in the slice app.",
+        "Report loss and unauthorised activity promptly to slice.",
+        "No standard benefit verified.",
+        "No standard benefit verified."
+      ],
+      "sources": [
+        [
+          "slice UPI credit card product",
+          "https://slice.bank.in/credit-card/"
+        ],
+        [
+          "slice MITC and monies tiers",
+          "https://slice.bank.in/cc-mitc/"
+        ],
+        [
+          "slice cardholder agreement",
+          "https://slice.bank.in/cc-terms/"
+        ],
+        [
+          "slice spark offer terms",
+          "https://slice.bank.in/T%26C/"
+        ],
+        [
+          "slice RuPay Select help article",
+          "https://help.slice.bank.in/support/solutions/articles/84000399760-does-the-slice-upi-credit-card-offer-rupay-select-benefits-"
+        ],
+        [
+          "slice credit card help centre",
+          "https://help.slice.bank.in/support/solutions/84000211204"
+        ]
+      ],
+      "pairWith": [
+        {
+          "combo": "slice + Amazon Pay ICICI",
+          "fee": "₹0 combined annual fees on the published products",
+          "reason": "Compare Amazon-order cashback with the slice conversion tier. Keep merchant UPI and any eligible slicing offers separate.",
+          "cardId": "amazon-icici"
+        },
+        {
+          "combo": "slice + Amex MRCC",
+          "fee": "slice ₹0. Check MRCC joining and renewal fees separately.",
+          "reason": "Use qualifying MRCC purchases for its own milestones. Check slice where the merchant accepts its network or where an eligible Spark offer is available.",
+          "cardId": "amex-mrcc"
+        },
+        {
+          "combo": "slice + AU Xcite ACE",
+          "fee": "₹749 combined standard annual fees before GST or waivers",
+          "reason": "Use each programme only where it qualifies. Compare slice’s current redemption tier with AU’s spend milestones and fee.",
+          "cardId": "au-xcite-ace"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What cashback rate can I actually get?",
+          "a": "The bank awards one monies per ₹1 of eligible spending. Cash conversion follows its published balance tiers. The 3% tier also requires a qualifying average savings balance."
+        },
+        {
+          "q": "Can I split every purchase into no-cost EMI?",
+          "a": "Eligible transactions start at ₹2,000 and require the applicable account status. Check app pricing and tenure before accepting. Sliced transactions earn no monies."
+        },
+        {
+          "q": "Who issues and services the current card?",
+          "a": "slice Small Finance Bank issues the current UPI credit card. Older prepaid accounts and their rewards followed a separate programme."
+        },
+        {
+          "q": "How fast will my card be issued?",
+          "a": "Check the application and verification status in the app. Issuance time depends on approval and onboarding."
+        },
+        {
+          "q": "Will slice approve me if my credit score is low?",
+          "a": "The issuer assesses credit history, income, existing obligations and other criteria. No particular score guarantees approval."
+        },
+        {
+          "q": "Should I close it when I get another card?",
+          "a": "Review usage, outstanding dues and unused monies. Check the rules for redeeming your balance before requesting closure."
+        }
+      ],
+      "capMath": {
+        "title": "The 3% rate depends on two balances",
+        "body": "Eligible spending earns one monies per ₹1. The published table converts the accumulated balance at tiered rates. The 3% tier also requires at least ₹5 lakh in average daily slice savings balance over the prior 90 days. Spark cashback has its own in-app activation and offer caps. International spend and transactions converted to EMI earn no monies.",
+        "examples": {
+          "columns": [
+            "Spend or benefit",
+            "Rule",
+            "Limit or period"
+          ],
+          "rows": [
+            [
+              "Up to 3 lakh monies",
+              "1% cash conversion",
+              "Balance tier"
+            ],
+            [
+              "3,00,001 to 5 lakh monies",
+              "1.5% cash conversion",
+              "Balance tier"
+            ],
+            [
+              "Above 5 lakh monies",
+              "2% cash conversion under the ordinary tier",
+              "Balance tier"
+            ],
+            [
+              "Top conversion tier",
+              "3% with a qualifying monies balance and at least ₹5 lakh average slice savings balance",
+              "Prior 90 days for the savings test"
+            ],
+            [
+              "Spark offers",
+              "Separate qualifying merchant, payment, and activation conditions",
+              "Offer-specific limits"
+            ]
+          ]
+        },
+        "source": [
+          "slice MITC and monies tiers",
+          "https://slice.bank.in/cc-mitc/"
+        ]
+      },
+      "bestFor": [
+        {
+          "category": "Eligible instalment purchases",
+          "reason": "Check total cost in the app. Slicing is limited to qualifying amounts and account conditions."
+        },
+        {
+          "category": "First-card use",
+          "reason": "Eligibility is subject to the bank’s assessment. Pay the full bill by the due date."
+        },
+        {
+          "category": "Budgeting and tracking",
+          "reason": "Use the app to check posted transactions, statements and reward balances."
+        },
+        {
+          "category": "Merchant payments where another card is unavailable",
+          "reason": "Check the merchant’s acceptance and the relevant UPI or card controls."
+        }
+      ],
+      "avoidFor": [
+        {
+          "category": "Grocery and supermarket shopping",
+          "reason": "Compare AU Xcite ACE’s qualifying milestones and fee against your current slice conversion tier.",
+          "altCard": "au-xcite-ace"
+        },
+        {
+          "category": "Marketplace orders",
+          "reason": "Compare the applicable Amazon Pay ICICI rate and issuer exclusions.",
+          "altCard": "amazon-icici"
+        },
+        {
+          "category": "Dining and restaurants",
+          "reason": "Check Standard Chartered Smart’s current eligible categories and limits.",
+          "altCard": "sc-smart"
+        },
+        {
+          "category": "Fuel",
+          "reason": "slice excludes fuel from monies. Compare eligible fuel rewards separately, including BPCL SBI’s terms."
+        }
+      ]
     }
   }
 }

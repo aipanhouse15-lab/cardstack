@@ -2,6 +2,42 @@ import Link from "next/link";
 import details from "@/data/featured-card-details.json";
 
 export function CardCashbackExample({ cardId }) {
+  if (cardId === "yes-uni") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What the standard card costs at renewal</h2>
+        <p>At ₹45,000 of qualifying retail spend in the preceding 12 months, the standard card falls short of the waiver threshold. The ₹499 renewal fee comes to <strong>₹588.82</strong> at 18% GST.</p>
+        <p>At ₹50,000 of qualifying spend, the standard fee is waived. YES Bank separately lists zero annual fees for Uni RuPay Virtual without this spending requirement.</p>
+      </section>
+    );
+  }
+  if (cardId === "slice") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What ₹10,000 of eligible spend turns into</h2>
+        <p>₹10,000 of qualifying purchases earns 10,000 monies. If that is your full balance, redeeming in the published 1% tier gives <strong>₹100</strong>.</p>
+        <p>Check the conversion in the app before redeeming. The 3% tier requires both a much higher monies balance and a qualifying average savings balance.</p>
+      </section>
+    );
+  }
+  if (cardId === "au-ixigo") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What a redemption fee does to 1,000 points</h2>
+        <p>On a route offering ₹0.25 per point, 1,000 points cover <strong>₹250</strong> before fees. At ₹99 plus 18% GST for one redemption, the value after that fee is about ₹133.</p>
+        <p>The same balance is worth ₹200 before fees on the ₹0.20 e-voucher route. Check the actual price, point value and redemption fee before redeeming.</p>
+      </section>
+    );
+  }
+  if (cardId === "yes-kiwi") {
+    return (
+      <section id="cashback-example" className="side-box">
+        <h2 className="card-review-heading">What two ₹199 QR purchases earn</h2>
+        <p>On the newer free plan, two separate eligible ₹199 purchases each earn 6 Kiwis on their first ₹100. That’s <strong>12 Kiwis worth ₹3</strong> on ₹398 of spending, assuming room under the monthly limit.</p>
+        <p>A single eligible ₹398 purchase earns on three complete ₹100 blocks, for 18 Kiwis worth ₹4.50. To withdraw rewards, build a balance of at least 500 Kiwis.</p>
+      </section>
+    );
+  }
   if (cardId === "hsbc-platinum") {
     return (
       <section id="cashback-example" className="side-box">
